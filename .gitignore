@@ -14,3 +14,15 @@ CLAUDE.md
 .local-research/
 .venv/
 __pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# Browser automation logs and screenshots (may show account details)
+.playwright-mcp/
+
+# Benchmark embedding cache (GBs; rebuilt by strategies_bench.py)
+emb_cache/
+
+tomorrow-meeting-research-brief.md
