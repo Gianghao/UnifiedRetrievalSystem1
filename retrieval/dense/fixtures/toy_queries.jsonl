@@ -1,0 +1,10 @@
+{"query_id":"q_001","text":"How does the robot move?","query_type":"paraphrase","authorized_conversation_ids":["conv_A"]}
+{"query_id":"q_002","text":"What middleware version is used?","query_type":"exact-term","authorized_conversation_ids":["conv_A"]}
+{"query_id":"q_003","text":"What does ERR_4012 mean?","query_type":"exact-term","authorized_conversation_ids":["conv_A"]}
+{"query_id":"q_004","text":"When was the navigation test conducted?","query_type":"paraphrase","authorized_conversation_ids":["conv_A"]}
+{"query_id":"q_005","text":"When was firmware v2.3.1 installed?","query_type":"exact-term","authorized_conversation_ids":["conv_A"]}
+{"query_id":"q_006","text":"What does the robot do when someone walks in front of it?","query_type":"paraphrase","authorized_conversation_ids":["conv_A"]}
+{"query_id":"q_007","text":"When does ERR_4012 show up in the field test, and how do we fix it?","query_type":"cross-source","authorized_conversation_ids":["conv_A"]}
+{"query_id":"q_008","text":"How many routes failed in the navigation test, and which map was used?","query_type":"cross-source","authorized_conversation_ids":["conv_A"]}
+{"query_id":"q_009","text":"Robot chạy được bao lâu sau mỗi lần sạc pin?","query_type":"cross-lingual","authorized_conversation_ids":["conv_A"]}
+{"query_id":"q_010","text":"Where is the emergency stop button?","query_type":"cross-lingual","authorized_conversation_ids":["conv_A"]}
