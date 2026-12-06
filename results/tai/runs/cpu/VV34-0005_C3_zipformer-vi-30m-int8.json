@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0005",
+  "source_file": "VV34-0005_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "5a9ca816e3a98c30e25ed5e5c801799b12c7c7dea444e850b062951865b78a08",
+  "original_source_sha256": "48afb42e4c8003721e48572a05da8f6d90acca61ad299787a3da9e4c79c26109",
+  "condition": "C3",
+  "duration_seconds": 61.2,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "CÁC TÁC PHẨM TRONG CUỘC THI VẼ TRANH NGÔI NHÀ MƠ ƯỚC NĂM HAI NGHÌN KHÔNG TRĂM HAI MƯƠI SÁU CHỦ ĐỀ HƯƠNG VỊ XANH HẠNH PHÚC CỦA HỌC SINH TRƯỜNG TIỂU HỌC BÙI QUỐC KHÁNH THẬT SỰ ĐA DẠNG VỀ MÀU SẮC VÀ HÌNH THỨC THỂ HIỆN CẬU EM CHỌN CÁC VẼ GIẢN DỊ CHỈ MỘT NỒI CƠM MẸ NẤU GỢI LÊN SỰ ẤM ÁP HẠNH PHÚC CỦA GIA ĐÌNH CÒN EM LẠI KHẮC HỌA DÒNG SÔNG DU LỊCH TẠI TRƯỜNG NƯỚC TRONG XANH HAI BÊN BỜ GIẤC BÓNG CÂY NHƯ MỘT MƠ ƯỚC VỚI MỘT TRƯỜNG SẠCH ĐẸP NHỮNG ƯỚC VẼ HỒN NHIÊN ẤY PHẢN KHÁNG PHẢN ÁNH KHÁT VỌNG CHÂN THÀNH CỦA TRẺ THƠ VỀ MỘT ĐÔ THỊ XANH AN TOÀN VÀ HẠNH PHÚC HIỆU TRƯỞNG TRƯỜNG TIỂU HỌC BÙI QUỐC KHÁI NỮ HỌA SĨ NGUYỄN THỊ THÚY HƯƠNG CHO BIẾT BUỔI GIAO LƯU NGHỆ THUẬT QUỐC TẾ LÀ CƠ HỘI QUÝ BÁU ĐỂ HỌC SINH HOÀNG VIỆT ĐƯỢC TIẾP XÚC TRỰC TIẾP VỚI NHỮNG TÊN TUỔI LỚN CỦA HỘI HỌA VÀ ÂM NHẠC VIỆT NAM CŨNG NHƯ THẾ GIỚI ĐÂY KHÔNG CHỈ LÀ DỊP CÁC EM MỞ RỘNG TẦM NHÌN NUÔI DƯỠNG TÌNH YÊU NGHỆ THUẬT MÀ CÒN GÓP PHẦN GIÁO DỤC CÁC EM TÌNH YÊU THƯƠNG TRƯỜNG LỚP VÀ QUÊ HƯƠNG",
+  "segments": [
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.6,
+      "text": "CÁC"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0002",
+      "start_seconds": 1.04,
+      "end_seconds": 12.6,
+      "text": "TÁC PHẨM TRONG CUỘC THI VẼ TRANH NGÔI NHÀ MƠ ƯỚC NĂM HAI NGHÌN KHÔNG TRĂM HAI MƯƠI SÁU CHỦ ĐỀ HƯƠNG VỊ XANH HẠNH PHÚC CỦA HỌC SINH TRƯỜNG TIỂU HỌC BÙI QUỐC KHÁNH THẬT SỰ ĐA DẠNG VỀ MÀU SẮC VÀ HÌNH THỨC THỂ HIỆN"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0003",
+      "start_seconds": 13.28,
+      "end_seconds": 28.44,
+      "text": "CẬU EM CHỌN CÁC VẼ GIẢN DỊ CHỈ MỘT NỒI CƠM MẸ NẤU GỢI LÊN SỰ ẤM ÁP HẠNH PHÚC CỦA GIA ĐÌNH CÒN EM LẠI KHẮC HỌA DÒNG SÔNG DU LỊCH TẠI TRƯỜNG NƯỚC TRONG XANH HAI BÊN BỜ GIẤC BÓNG CÂY NHƯ MỘT MƠ ƯỚC VỚI MỘT TRƯỜNG SẠCH ĐẸP NHỮNG ƯỚC VẼ HỒN NHIÊN ẤY PHẢN"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0004",
+      "start_seconds": 28.44,
+      "end_seconds": 43.52,
+      "text": "KHÁNG PHẢN ÁNH KHÁT VỌNG CHÂN THÀNH CỦA TRẺ THƠ VỀ MỘT ĐÔ THỊ XANH AN TOÀN VÀ HẠNH PHÚC HIỆU TRƯỞNG TRƯỜNG TIỂU HỌC BÙI QUỐC KHÁI NỮ HỌA SĨ NGUYỄN THỊ THÚY HƯƠNG CHO BIẾT BUỔI GIAO LƯU NGHỆ THUẬT QUỐC TẾ LÀ CƠ HỘI"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0005",
+      "start_seconds": 43.52,
+      "end_seconds": 50.2,
+      "text": "QUÝ BÁU ĐỂ HỌC SINH HOÀNG VIỆT ĐƯỢC TIẾP XÚC TRỰC TIẾP VỚI NHỮNG TÊN TUỔI LỚN CỦA HỘI HỌA VÀ ÂM NHẠC VIỆT NAM"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0006",
+      "start_seconds": 50.68,
+      "end_seconds": 51.92,
+      "text": "CŨNG NHƯ THẾ GIỚI"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0007",
+      "start_seconds": 52.48,
+      "end_seconds": 61.04,
+      "text": "ĐÂY KHÔNG CHỈ LÀ DỊP CÁC EM MỞ RỘNG TẦM NHÌN NUÔI DƯỠNG TÌNH YÊU NGHỆ THUẬT MÀ CÒN GÓP PHẦN GIÁO DỤC CÁC EM TÌNH YÊU THƯƠNG TRƯỜNG LỚP VÀ QUÊ HƯƠNG"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.466
+  }
+}

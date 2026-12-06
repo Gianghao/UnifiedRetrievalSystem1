@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0000",
+  "source_file": "VV34-0000_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "ec2e6f1e7f016f4ca0c8aa6b9f1a7a096b1749bfb1f358a9d8944c763a9f10b7",
+  "original_source_sha256": "4e8ef8b2b379e36bef2b662b677102489f0c10365bb5c43e6dbaae33c9d4b73a",
+  "condition": "C4",
+  "duration_seconds": 45.3,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Ý tưởng cuộc hẹn xuất hiện xuyên suốt chương trình, trong đó nổi bật là cuộc hẹn với Táo Quân Chương trình có sự xuất hiện của dạng Táo trong chương trình gặp nhau cuối năm Táo Quân, thân quen như nghệ sĩ nhân dân Quốc Khánh, nghệ sĩ Sân Sân, Tự Long, nghệ sĩ yếu tố Trí Trung, nghệ sĩ yếu tố Quan Thắng, nghệ sĩ Vân Dung và nghệ sĩ Trưng Rồi Đây đều là những nghệ sĩ thường xuyên mặt trong rất nhiều chương trình, bộ phim của Đài truyền hình Việt Nam Đặc biệt là trên kênh VTV3",
+  "segments": [
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.12,
+      "text": "Ý tưởng cuộc hẹn xuất hiện xuyên suốt chương trình, trong đó nổi bật là cuộc hẹn với Táo Quân"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0002",
+      "start_seconds": 8.12,
+      "end_seconds": 13.42,
+      "text": "Chương trình có sự xuất hiện của dạng Táo trong chương trình gặp nhau cuối năm"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0003",
+      "start_seconds": 13.42,
+      "end_seconds": 28.66,
+      "text": "Táo Quân, thân quen như nghệ sĩ nhân dân Quốc Khánh, nghệ sĩ Sân Sân, Tự Long, nghệ sĩ yếu tố Trí Trung, nghệ sĩ yếu tố Quan Thắng, nghệ sĩ Vân Dung và nghệ sĩ Trưng Rồi"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0004",
+      "start_seconds": 28.66,
+      "end_seconds": 39.64,
+      "text": "Đây đều là những nghệ sĩ thường xuyên mặt trong rất nhiều chương trình, bộ phim của Đài truyền hình Việt Nam"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0005",
+      "start_seconds": 39.64,
+      "end_seconds": 44.26,
+      "text": "Đặc biệt là trên kênh VTV3"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 1.63
+  }
+}

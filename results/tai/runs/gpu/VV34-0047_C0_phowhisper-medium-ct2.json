@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0047",
+  "source_file": "VV34-0047_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "c0dffcafdfd665bd63aade9ec8aa46361a3857c43c5698069ccce4f9492696e1",
+  "original_source_sha256": "50f1e3d777f8805aff9e27a71e539cc49c2ffa37966963d534ea1e270184ff06",
+  "condition": "C0",
+  "duration_seconds": 54.24,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "đó là điều em trăn trở nhất nhưng nếu cứ giữ khư khư cách hát cũ e rằng các bạn cùng trang lứa sẽ khó tiếp nhận em phối lại trên nền nhạc lô phi để tạo cảm giác gần gũi chi một chút nhưng phần luyến láy kỹ thuật vang rền nền nảy thì em tuyệt đối giữ đúng chuẩn mực của các cụ chuyển lại vông em muốn chứng minh rằng còn họ có thể sống trong tai nghe của người trẻ hàng ngày chứ không chỉ ở trên sàn. sân khấu hội hè lúc đầu các cụ cũng hơi ngạc nhiên có cụ còn bảo sao lại đưa tiếng trống tiếng đàn lạ lẫm thế này vào nhưng khi nghe kỹ thế em vẫn giữ được cái tình của con họ các cụ lại ủng hộ tại làng diềm mọi người bây giờ cũng cởi mở hơn nhiều con họ là tình người tình đất dù đi đâu thế cảnh người ta tụ họp đông đảo em lại nhớ về tiếng hát giữa các liền anh liền chị quê mình.",
+  "segments": [
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "đó là điều em trăn trở nhất nhưng nếu cứ giữ khư khư cách hát cũ e rằng các bạn cùng trang lứa sẽ khó tiếp nhận em phối lại trên nền nhạc lô phi để tạo cảm giác gần gũi chi một chút nhưng phần luyến láy kỹ thuật vang rền nền nảy thì em tuyệt đối giữ đúng chuẩn mực của các cụ chuyển lại vông em muốn chứng minh rằng còn họ có thể sống trong tai nghe của người trẻ hàng ngày chứ không chỉ ở trên sàn."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 54.24,
+      "text": "sân khấu hội hè lúc đầu các cụ cũng hơi ngạc nhiên có cụ còn bảo sao lại đưa tiếng trống tiếng đàn lạ lẫm thế này vào nhưng khi nghe kỹ thế em vẫn giữ được cái tình của con họ các cụ lại ủng hộ tại làng diềm mọi người bây giờ cũng cởi mở hơn nhiều con họ là tình người tình đất dù đi đâu thế cảnh người ta tụ họp đông đảo em lại nhớ về tiếng hát giữa các liền anh liền chị quê mình."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 5.24
+  }
+}

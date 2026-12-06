@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0006",
+  "source_file": "VV34-0006_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "126b0e4a6bd5841a753cc9918de6d886ad3541079ee423d20e921b0fd65fe8e7",
+  "original_source_sha256": "7192889703bf501d5fc7706589db0d9b69b71bc9a334afb79d769f87f5f448f6",
+  "condition": "C5",
+  "duration_seconds": 48.8775,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Với sự đối tư bài bản trong công tác, bảo tồn và FBG xã, là cổ hồng nuôi đã trở thêm ở hương địch cộng đồng tiếm thu hút người được phép vào ngày mức mỗi năm, thượng thức, hát soan, thang quan và trình hiện hoạt động ở năm. Lịch trình không thể thiếu, cộng mối bản thích của người đất tổ, đặc biệt vì dị phụ tổ hủy quân hoa linh gần. Công phí là cộng hủy nô, cả tươi mình dụng nhộn nhiệm có bao giờ hết. Bãi đẹp của kiên trúc cổ, giữa tâm hiệm uống người dân, hổng như vã trị bên hóa phi, cũng phải đặc sắc đang trở đứng trước kênh tất phức về thang hoan, trải nghiệm.",
+  "segments": [
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 23.0,
+      "text": "Với sự đối tư bài bản trong công tác, bảo tồn và FBG xã, là cổ hồng nuôi đã trở thêm ở hương địch cộng đồng tiếm thu hút người được phép vào ngày mức mỗi năm, thượng thức, hát soan, thang quan và trình hiện hoạt động ở năm."
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0002",
+      "start_seconds": 23.0,
+      "end_seconds": 31.0,
+      "text": "Lịch trình không thể thiếu, cộng mối bản thích của người đất tổ, đặc biệt vì dị phụ tổ hủy quân hoa linh gần."
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0003",
+      "start_seconds": 31.0,
+      "end_seconds": 37.0,
+      "text": "Công phí là cộng hủy nô, cả tươi mình dụng nhộn nhiệm có bao giờ hết."
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0004",
+      "start_seconds": 37.0,
+      "end_seconds": 43.0,
+      "text": "Bãi đẹp của kiên trúc cổ, giữa tâm hiệm uống người dân, hổng như vã trị bên hóa phi,"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0005",
+      "start_seconds": 43.0,
+      "end_seconds": 48.0,
+      "text": "cũng phải đặc sắc đang trở đứng trước kênh tất phức về thang hoan, trải nghiệm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.457
+  }
+}

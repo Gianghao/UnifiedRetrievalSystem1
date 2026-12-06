@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0008",
+  "source_file": "VV34-0008_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "9b8ee227f98f8b75271f21014632b12951aa7a0a555b5030b6e7a58b8dbc41e8",
+  "original_source_sha256": "ad5488d657b29424c777825342f7421ad9d4bbf8a680d8c3e7bca41f967176dd",
+  "condition": "C2",
+  "duration_seconds": 62.005,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "mùa đông nền trời nhẹ nhõm mạt mê mỗi lúc một mẩu gió đang bỗng lên trải vào ấm áp không hay bỏ ai nhưng dường như cả thành phố đều biết niêm cơ bác hồ nghị tại trường học của nữ sinh trong ngõ nghị nên bác bon kêu đến hềm lợn khi bác xuống kỳ ngoài sân đá đúc gọi tin người bố trợt mấy hồi lộn lần tiếp gọi là con gái. nguyễn ái đến đoàn chủ nhà pháo nồi đặt ngôi âm ấn thân trong đoàn huyện đình trung dâng. đối tượng là công nhân được tân dương tự do để kết hợp tổ quốc gia có thể gửi gìn nhiều chu ước công tác dạy bỏ vô tội không cơ sở thế nào rồi đó mổ xui qua bởi chuyện bà cổ dặn chính phủ ta đi thăm và đàm phán với chính phủ pháp khi nói chuyện bác bâu khẳng định về sức mạnh của các dân tộc và nhiều mọi người do sự sản xuất gánh tiết kiệm nâng cao cảnh giác trong những âm mưu kỳ thú.",
+  "segments": [
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "mùa đông nền trời nhẹ nhõm mạt mê mỗi lúc một mẩu gió đang bỗng lên trải vào ấm áp không hay bỏ ai nhưng dường như cả thành phố đều biết niêm cơ bác hồ nghị tại trường học của nữ sinh trong ngõ nghị nên bác bon kêu đến hềm lợn khi bác xuống kỳ ngoài sân đá đúc gọi tin người bố trợt mấy hồi lộn lần tiếp gọi là con gái."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 36.24,
+      "text": "nguyễn ái đến đoàn chủ nhà pháo nồi đặt ngôi âm ấn thân trong đoàn huyện đình trung dâng."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0003",
+      "start_seconds": 36.24,
+      "end_seconds": 62.0,
+      "text": "đối tượng là công nhân được tân dương tự do để kết hợp tổ quốc gia có thể gửi gìn nhiều chu ước công tác dạy bỏ vô tội không cơ sở thế nào rồi đó mổ xui qua bởi chuyện bà cổ dặn chính phủ ta đi thăm và đàm phán với chính phủ pháp khi nói chuyện bác bâu khẳng định về sức mạnh của các dân tộc và nhiều mọi người do sự sản xuất gánh tiết kiệm nâng cao cảnh giác trong những âm mưu kỳ thú."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 6.403
+  }
+}

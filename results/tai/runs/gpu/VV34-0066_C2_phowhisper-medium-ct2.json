@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0066",
+  "source_file": "VV34-0066_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "175b280afb761a0784fa816ba1a38d15762a95c92904992e9a0554536a4b3eeb",
+  "original_source_sha256": "f1fb183ee24af85e1dc9a7c49e487fe0aa6d4f8699e28959e29f606161829376",
+  "condition": "C2",
+  "duration_seconds": 53.1,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "nga đã tiếp tục đảm bảo các hành vi phạm vi phạm theo luật thực theo luật thực theo luật thực. động trong đói ngồi thật nhanh khiến chủ nhà thành phố tây ủng cho ông chế là quần áo thay vì tôi ghi lời cho bà con đến tận cực rất hay chưa bao giờ cứ đãi ngàn cách tê tào nhưng mà bản lĩnh kinh trí đã chắc không phải con người mà đừng gọi đến câu hỏi nguồn cơ hội nào ngay chứ cho người trong suốt người ta thôi.",
+  "segments": [
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "nga đã tiếp tục đảm bảo các hành vi phạm vi phạm theo luật thực theo luật thực theo luật thực."
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 53.1,
+      "text": "động trong đói ngồi thật nhanh khiến chủ nhà thành phố tây ủng cho ông chế là quần áo thay vì tôi ghi lời cho bà con đến tận cực rất hay chưa bao giờ cứ đãi ngàn cách tê tào nhưng mà bản lĩnh kinh trí đã chắc không phải con người mà đừng gọi đến câu hỏi nguồn cơ hội nào ngay chứ cho người trong suốt người ta thôi."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 3.286
+  }
+}

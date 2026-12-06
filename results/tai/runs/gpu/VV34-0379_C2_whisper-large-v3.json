@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0379",
+  "source_file": "VV34-0379_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "e5e54218d627c0898fff2cb95deb7cddb6572bd7470dbcc8b38b5e13afbf23c7",
+  "original_source_sha256": "c46d15343af6f849e5045b4e3354b1e90750a13bc97996bad9aaaab4967db40d",
+  "condition": "C2",
+  "duration_seconds": 76.115,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Tuấn có thấy mạnh mảng thơ nên khi chuyển sang địa hạt bao xuây, câu chữ của anh cũng bay bỏng, bay bỏng như những từ thơ, mưa bụi phơi phới bay trên mái đầu, trên tá áo mẹ nhưng không hề gớt đầu gớt áo, ôi thử tiếng mưa, riêng hai là sương hay khói, mỗi bước mẹ đi khói, non, mật mỏng nho nhói dưới chân, mình dạy thân lưng bay theo gió thổ, Tùng cứ tưởng về thật cả đôi dòng, riêng hộp biên hợp, biên bồi, biên nhớ, biên thương, thiên túng trèo đêm xuân, với những câu tả về tựa chư, đêm hồ lông ở bãng viên, ban dài thật dài như sợi trị, khâu tấm đệm, ghiền lau, mở núi, Hồi xưa, xẹp xuống như gọn nữ thiếu nữ, với sáu gầy ngọt của lo âu, đẹp bông lo đẹp đỏ, làm miễn thị thôi trang với những chuyện ngắn rất chữ tình, trẻ chu. Hòa nhìn xính lặng kể về ước mơ của gia đình của hai đứa ngày nào, trái tim hòa như được sửa ấm bệnh, cải mặt tràn bằng sơn của xính. Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn",
+  "segments": [
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 26.62,
+      "text": "Tuấn có thấy mạnh mảng thơ nên khi chuyển sang địa hạt bao xuây, câu chữ của anh cũng bay bỏng, bay bỏng như những từ thơ, mưa bụi phơi phới bay trên mái đầu, trên tá áo mẹ nhưng không hề gớt đầu gớt áo, ôi thử tiếng mưa, riêng hai là sương hay khói, mỗi bước mẹ đi khói, non, mật mỏng nho nhói dưới chân, mình dạy thân lưng bay theo gió thổ,"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0002",
+      "start_seconds": 26.62,
+      "end_seconds": 46.74,
+      "text": "Tùng cứ tưởng về thật cả đôi dòng, riêng hộp biên hợp, biên bồi, biên nhớ, biên thương, thiên túng trèo đêm xuân, với những câu tả về tựa chư, đêm hồ lông ở bãng viên, ban dài thật dài như sợi trị, khâu tấm đệm, ghiền lau, mở núi,"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0003",
+      "start_seconds": 46.74,
+      "end_seconds": 56.74,
+      "text": "Hồi xưa, xẹp xuống như gọn nữ thiếu nữ, với sáu gầy ngọt của lo âu, đẹp bông lo đẹp đỏ,"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0004",
+      "start_seconds": 56.74,
+      "end_seconds": 61.74,
+      "text": "làm miễn thị thôi trang với những chuyện ngắn rất chữ tình, trẻ chu."
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0005",
+      "start_seconds": 61.74,
+      "end_seconds": 64.74,
+      "text": "Hòa nhìn xính lặng kể về ước mơ của gia đình của hai đứa ngày nào,"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0006",
+      "start_seconds": 64.74,
+      "end_seconds": 68.74,
+      "text": "trái tim hòa như được sửa ấm bệnh, cải mặt tràn bằng sơn của xính."
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0007",
+      "start_seconds": 68.74,
+      "end_seconds": 76.115,
+      "text": "Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 10.629
+  }
+}

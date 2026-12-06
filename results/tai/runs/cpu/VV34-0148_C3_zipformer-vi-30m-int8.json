@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0148",
+  "source_file": "VV34-0148_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "5eaa1e764ccea6ef0d96b16d959ff4cd464d3b49c4ee25614a2bf2e5270d995c",
+  "original_source_sha256": "c6606e144dd34569959b65376faef68b89b6b1ced2b07216ff00648dbb392fc9",
+  "condition": "C3",
+  "duration_seconds": 47.3,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "LÀNG LỘC CÁI LÀNG QUÊ LỢN NÓI BÁM QUANH VIỀN NÚI TRÂM MA LÀNG TRƯỚC ĐỔI MỚI DIỄN RA CÀNG DỮ DỘI HƠN ĐƯỢC XEM LÀ ĐIỂM NÓNG VỚI NHỮNG BIẾN ĐỘNG XUNG ĐỘT SAI LẦM ĐẦY THÁCH THỨC CAM GO CỦA CÔNG CUỘC CẢI CÁCH RUỘNG ĐẤT CÙNG VỚI NHỮNG BIẾN CHỨNG CỦA CĂN BỆNH QUAN LIÊU CỬA QUYỀN GÂY BỂ KẾT CÁNH CỦA MỘT SỐ NGƯỜI NHÂN DANH ĐẢNG LỢI DỤNG UY TÍN CỦA ĐẢNG CỦA TẬP THỂ ĐỂ MƯU CẦU DANH LỢI RIÊNG CHO CHÍNH MÌNH VỚI NHỮNG TOAN TÍNH THANH TRỪNG LẪN NHAU GIỮA CÁC CHI PHÁI DÒNG HỌ ĐỂ TRANH GIÀNH QUYỀN LỢI MÂM TRÊN MÂM DƯỚI CHO DÒNG HỌ NGƯỜI THÂN VÀ GIA ĐÌNH ĐÃ KHIẾN CHO CUỘC SỐNG CỦA NGƯỜI DÂN NƠI ĐÂY CÀNG KHỐN KHỔ HƠN RƠI VÀO BI KỊCH",
+  "segments": [
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.68,
+      "text": "LÀNG"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0002",
+      "start_seconds": 1.16,
+      "end_seconds": 16.24,
+      "text": "LỘC CÁI LÀNG QUÊ LỢN NÓI BÁM QUANH VIỀN NÚI TRÂM MA LÀNG TRƯỚC ĐỔI MỚI DIỄN RA CÀNG DỮ DỘI HƠN ĐƯỢC XEM LÀ ĐIỂM NÓNG VỚI NHỮNG BIẾN ĐỘNG XUNG ĐỘT SAI LẦM ĐẦY THÁCH THỨC CAM GO CỦA"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0003",
+      "start_seconds": 16.24,
+      "end_seconds": 31.44,
+      "text": "CÔNG CUỘC CẢI CÁCH RUỘNG ĐẤT CÙNG VỚI NHỮNG BIẾN CHỨNG CỦA CĂN BỆNH QUAN LIÊU CỬA QUYỀN GÂY BỂ KẾT CÁNH CỦA MỘT SỐ NGƯỜI NHÂN DANH ĐẢNG LỢI DỤNG UY TÍN CỦA ĐẢNG CỦA TẬP THỂ ĐỂ MƯU CẦU DANH LỢI RIÊNG CHO CHÍNH MÌNH VỚI"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0004",
+      "start_seconds": 31.44,
+      "end_seconds": 46.6,
+      "text": "NHỮNG TOAN TÍNH THANH TRỪNG LẪN NHAU GIỮA CÁC CHI PHÁI DÒNG HỌ ĐỂ TRANH GIÀNH QUYỀN LỢI MÂM TRÊN MÂM DƯỚI CHO DÒNG HỌ NGƯỜI THÂN VÀ GIA ĐÌNH ĐÃ KHIẾN CHO CUỘC SỐNG CỦA NGƯỜI DÂN NƠI ĐÂY CÀNG KHỐN KHỔ HƠN RƠI VÀO BI"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0005",
+      "start_seconds": 46.6,
+      "end_seconds": 47.2,
+      "text": "KỊCH"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 1.481
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0006",
+  "source_file": "VV34-0006_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "77c0a25c3d8f3a8da121e80d04cac2241c771659d0089cb4bad2a084343ecf43",
+  "original_source_sha256": "7192889703bf501d5fc7706589db0d9b69b71bc9a334afb79d769f87f5f448f6",
+  "condition": "C4",
+  "duration_seconds": 48.8775,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Với sự đầu tư bài bản trong công tác bảo tồn và phát huy di sản Làng Cổ Hùng Lô đã trở thành những du lịch cộng đồng tiến Thu hút hàng nghìn lượt khách vào ngoài nước mỗi năm Thưởng thức hát xoan, tham quan và trải nghiệm nhiều hoạt động ở làng nghề Đã trở thành một lịch trình không thể thiếu của mỗi đoàn khách về miền đất tổ Đặc biệt khi dịp thuốc tổ Hùng Vương đang đến gần Thông khí, làng, cổ Hùng Lô càng trở nên nhộn nhịp hơn bao giờ hết Vẻ đẹp của kiến trúc cổ, sự thân thiện của người dân Cùng những giá trị văn hóa phi vật thể đặc sắc Đang chờ đến du khách thập phương về tham quan, trải nghiệm",
+  "segments": [
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 6.66,
+      "text": "Với sự đầu tư bài bản trong công tác bảo tồn và phát huy di sản"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0002",
+      "start_seconds": 6.66,
+      "end_seconds": 12.66,
+      "text": "Làng Cổ Hùng Lô đã trở thành những du lịch cộng đồng tiến"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0003",
+      "start_seconds": 12.66,
+      "end_seconds": 15.94,
+      "text": "Thu hút hàng nghìn lượt khách vào ngoài nước mỗi năm"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0004",
+      "start_seconds": 15.94,
+      "end_seconds": 22.94,
+      "text": "Thưởng thức hát xoan, tham quan và trải nghiệm nhiều hoạt động ở làng nghề"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0005",
+      "start_seconds": 22.94,
+      "end_seconds": 27.58,
+      "text": "Đã trở thành một lịch trình không thể thiếu của mỗi đoàn khách về miền đất tổ"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0006",
+      "start_seconds": 27.58,
+      "end_seconds": 30.86,
+      "text": "Đặc biệt khi dịp thuốc tổ Hùng Vương đang đến gần"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0007",
+      "start_seconds": 30.86,
+      "end_seconds": 36.7,
+      "text": "Thông khí, làng, cổ Hùng Lô càng trở nên nhộn nhịp hơn bao giờ hết"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0008",
+      "start_seconds": 36.7,
+      "end_seconds": 41.02,
+      "text": "Vẻ đẹp của kiến trúc cổ, sự thân thiện của người dân"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0009",
+      "start_seconds": 41.02,
+      "end_seconds": 43.88,
+      "text": "Cùng những giá trị văn hóa phi vật thể đặc sắc"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0010",
+      "start_seconds": 43.88,
+      "end_seconds": 47.3,
+      "text": "Đang chờ đến du khách thập phương về tham quan, trải nghiệm"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 5.864
+  }
+}

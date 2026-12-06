@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0293",
+  "source_file": "VV34-0293_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "4591c023359cf8803987aa1aad1dc4eb55602f65149f48ad58e1087482e6cd03",
+  "original_source_sha256": "be169b5d2b6477c246c9646e0f065aeea2c68a06fc49bebb0cee90dc52646310",
+  "condition": "C1",
+  "duration_seconds": 45.0725,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "hắn vừa lao khẩu phật vừa nghiêng miên tai lặng ngáy tiếng nhai đường đổ cốc của bộ chiến sĩ gương mặt thừa thuận phát của ông phạm ức một nụ cười triều nguyễn của mình cha cũng chợt dừng tay lao xuống hỏi trong bộ em gọi em có biết ngôi lầu thang lưới vĩnh không già em bừng sịt vòi nước bọt và ngầm nhai viếng đường pèn vào một bên bả trả lời em có thuộc đường trong khu vực hốt hoẻ minh không dạ thuật lao lao. bịt mắt là em buông trong đó em cũng thường đường ra bởi trong khu vực này nhiều cây bụng lắm trong vườn nhà hàng độ cũng có hai cây bụng rất cao mấy lần em đã trèo qua rằng tắc nẹt chui vô vừa trèo lên một cây.",
+  "segments": [
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "hắn vừa lao khẩu phật vừa nghiêng miên tai lặng ngáy tiếng nhai đường đổ cốc của bộ chiến sĩ gương mặt thừa thuận phát của ông phạm ức một nụ cười triều nguyễn của mình cha cũng chợt dừng tay lao xuống hỏi trong bộ em gọi em có biết ngôi lầu thang lưới vĩnh không già em bừng sịt vòi nước bọt và ngầm nhai viếng đường pèn vào một bên bả trả lời em có thuộc đường trong khu vực hốt hoẻ minh không dạ thuật lao lao."
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 30.06,
+      "text": "bịt mắt là em buông trong đó em cũng thường đường ra bởi trong khu vực này nhiều cây bụng lắm trong vườn nhà hàng độ cũng có hai cây bụng rất cao mấy lần em đã trèo qua rằng tắc nẹt chui vô vừa trèo lên một cây."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 5.323
+  }
+}

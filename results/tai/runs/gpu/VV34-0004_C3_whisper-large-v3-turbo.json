@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0004",
+  "source_file": "VV34-0004_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "612bb408038c051027f87c208a9e9d7255c91a8b5210332710f786d112053e60",
+  "original_source_sha256": "1fcbceec8bb64af7a8e8ab9854c979deb1ae59f6f3801dbbccca3bc4e4fdde19",
+  "condition": "C3",
+  "duration_seconds": 46.5,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Đồng bào, chiến sĩ Hải Phòng cũng như cả miền Dân Hải đã đoàn kết, kỷ luật, siết chặt hàng ngũ, chấp thành nhiên chỉnh lệnh của Chính phủ, ủng hộ Hội Liên Hiệp Quốc dân Việt Nam, Hàng Hái thực hành đời sống mới, thành nhiên nam nữ Hàng Hái công tác diệt giặc rốt, diệt giặc đói, sẵn sàng đối phó với giặc ngoại sâm, đã có phong trào tập tành và rèn luyện thân thể, khỏe vì nước, kiến thiết quốc gia, như thế là tốt. Bắc nhiệt điện biểu dương các tầng lớp nhân dân thành phố đã hăng hái thực hiện được 6 việc có kết giả tương đối rõ là ra sức ủng hộ chính phủ Đoàn kết theo chỉ đạo của Liên hiệp quốc dân, kỷ luật, mùa màng khá, tránh khỏi đói, đê điều giúp được vững, khỏi lụt, hăng hái cho đời sống mới",
+  "segments": [
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 12.04,
+      "text": "Đồng bào, chiến sĩ Hải Phòng cũng như cả miền Dân Hải đã đoàn kết, kỷ luật, siết chặt hàng ngũ, chấp thành nhiên chỉnh lệnh của Chính phủ, ủng hộ Hội Liên Hiệp Quốc dân Việt Nam,"
+    },
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0002",
+      "start_seconds": 12.24,
+      "end_seconds": 25.18,
+      "text": "Hàng Hái thực hành đời sống mới, thành nhiên nam nữ Hàng Hái công tác diệt giặc rốt, diệt giặc đói, sẵn sàng đối phó với giặc ngoại sâm, đã có phong trào tập tành và rèn luyện thân thể, khỏe vì nước, kiến thiết quốc gia, như thế là tốt."
+    },
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0003",
+      "start_seconds": 25.18,
+      "end_seconds": 33.78,
+      "text": "Bắc nhiệt điện biểu dương các tầng lớp nhân dân thành phố đã hăng hái thực hiện được 6 việc có kết giả tương đối rõ là ra sức ủng hộ chính phủ"
+    },
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0004",
+      "start_seconds": 33.78,
+      "end_seconds": 45.64,
+      "text": "Đoàn kết theo chỉ đạo của Liên hiệp quốc dân, kỷ luật, mùa màng khá, tránh khỏi đói, đê điều giúp được vững, khỏi lụt, hăng hái cho đời sống mới"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 1.937
+  }
+}

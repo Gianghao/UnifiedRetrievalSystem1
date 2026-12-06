@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0006",
+  "source_file": "VV34-0006_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "99e1593797bf3a412257a982b056283d791ad81929bd764b0db9574a9416c30d",
+  "original_source_sha256": "7192889703bf501d5fc7706589db0d9b69b71bc9a334afb79d769f87f5f448f6",
+  "condition": "C0",
+  "duration_seconds": 48.8775,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "VỚI SỰ ĐẦU TƯ BÀI BẢN TRONG CÔNG TÁC BẢO TỒN VÀ PHÁT HUY DI SẢN LÀNG CỔ HÙNG LÔ ĐÃ TRỞ THÀNH ĐIỂM DU LỊCH CỘNG ĐỒNG NỔI TIẾNG THU HÚT HÀNG NGHÌN LƯỢT KHÁCH TRONG VÀ NGOÀI NƯỚC MỖI NĂM THƯỞNG THỨC HÁT XOAN THAM QUAN VÀ TRẢI NGHIỆM NHIỀU HOẠT ĐỘNG Ở LÀNG NGHỀ ĐÃ TRỞ THÀNH MỘT LỊCH TRÌNH KHÔNG THỂ THIẾU CỦA MỖI ĐOÀN KHÁCH KHI TRỞ VỀ MIỀN ĐẤT TỔ ĐẶC BIỆT KHI DỊP VŨ TỔ HÙNG VƯƠNG ĐANG ĐẾN GẦN KHÔNG KHÍ LÀNG CỔ HÙNG LÔ CÀNG TRỞ NÊN NHỘN NHỊP HƠN BAO GIỜ HẾT VẺ ĐẸP CỦA KIẾN TRÚC CỔ SỰ THÂN THIỆN CỦA NGƯỜI DÂN CÙNG NHỮNG GIÁ TRỊ VĂN HÓA PHI VẬT THỂ ĐẶC SẮC ĐANG CHỜ ĐÔNG DU KHÁCH THẬP PHƯƠNG VỀ THAM QUAN TRẢI NGHIỆM",
+  "segments": [
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.6,
+      "text": "VỚI"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0002",
+      "start_seconds": 1.76,
+      "end_seconds": 16.48,
+      "text": "SỰ ĐẦU TƯ BÀI BẢN TRONG CÔNG TÁC BẢO TỒN VÀ PHÁT HUY DI SẢN LÀNG CỔ HÙNG LÔ ĐÃ TRỞ THÀNH ĐIỂM DU LỊCH CỘNG ĐỒNG NỔI TIẾNG THU HÚT HÀNG NGHÌN LƯỢT KHÁCH TRONG VÀ NGOÀI NƯỚC MỖI NĂM"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0003",
+      "start_seconds": 18.0,
+      "end_seconds": 33.24,
+      "text": "THƯỞNG THỨC HÁT XOAN THAM QUAN VÀ TRẢI NGHIỆM NHIỀU HOẠT ĐỘNG Ở LÀNG NGHỀ ĐÃ TRỞ THÀNH MỘT LỊCH TRÌNH KHÔNG THỂ THIẾU CỦA MỖI ĐOÀN KHÁCH KHI TRỞ VỀ MIỀN ĐẤT TỔ ĐẶC BIỆT KHI DỊP VŨ TỔ HÙNG VƯƠNG ĐANG ĐẾN GẦN KHÔNG KHÍ LÀNG"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0004",
+      "start_seconds": 33.28,
+      "end_seconds": 47.76,
+      "text": "CỔ HÙNG LÔ CÀNG TRỞ NÊN NHỘN NHỊP HƠN BAO GIỜ HẾT VẺ ĐẸP CỦA KIẾN TRÚC CỔ SỰ THÂN THIỆN CỦA NGƯỜI DÂN CÙNG NHỮNG GIÁ TRỊ VĂN HÓA PHI VẬT THỂ ĐẶC SẮC ĐANG CHỜ ĐÔNG DU KHÁCH THẬP PHƯƠNG VỀ THAM QUAN TRẢI NGHIỆM"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 1.6
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0053",
+  "source_file": "VV34-0053_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "f030d99dcd17a26a7d56c55e879e0086376a5f9231f9f4aa41d1443b5ee39c88",
+  "original_source_sha256": "42df897a84bebad906eb57274e2435e69d6ecd079d8f17bb1f05f579815bc1d8",
+  "condition": "C5",
+  "duration_seconds": 80.2735,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "gặp mối đền thượng hàng ngàn người dân thời khắp mọi miền vũ cũng đã bắt được đúng lần với năm công tác công chức năm nay mới trong việc phân luồng và giúp thực tế thị ảo hành dẫn đến từ mười tám năm đến bốn tới bác lớn tuổi tên là hùng mời dâng gốc việt trì xin chào cháu chuẩn bị chia sẻ dù lễ tưng cần tự tay mình chuẩn bị kính chân nhà tôi có bánh chưng. đã đánh giá đến tầm sáng làm cẩn thận này đã cũng mới chính là con cháu và cô vừa nói vừa chỉ tay về để những can thiệp chinh phục sản phẩm địa phương xem những cái nón trại kia đều được lướt bằng tre gà rắn và mộc mạc cùng chu du cây bướm quê xôi nó tạo ra như từng người việt hình vậy mà phú thọ không chỉ gọi thôi còn những nắp xoan bên máy thổ nắp xoan. di sản văn hóa không là thỉnh thoảng mà phải thuộc khắp đầm lặng vừa đây hồi xưa mạnh mẽ các người sang gốc như an thái ngay không bao giờ trở thành ông em nhỏ mười tuổi đã có tay trịnh chân tình cực như tiếng điệu.",
+  "segments": [
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "gặp mối đền thượng hàng ngàn người dân thời khắp mọi miền vũ cũng đã bắt được đúng lần với năm công tác công chức năm nay mới trong việc phân luồng và giúp thực tế thị ảo hành dẫn đến từ mười tám năm đến bốn tới bác lớn tuổi tên là hùng mời dâng gốc việt trì xin chào cháu chuẩn bị chia sẻ dù lễ tưng cần tự tay mình chuẩn bị kính chân nhà tôi có bánh chưng."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "đã đánh giá đến tầm sáng làm cẩn thận này đã cũng mới chính là con cháu và cô vừa nói vừa chỉ tay về để những can thiệp chinh phục sản phẩm địa phương xem những cái nón trại kia đều được lướt bằng tre gà rắn và mộc mạc cùng chu du cây bướm quê xôi nó tạo ra như từng người việt hình vậy mà phú thọ không chỉ gọi thôi còn những nắp xoan bên máy thổ nắp xoan."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 80.27,
+      "text": "di sản văn hóa không là thỉnh thoảng mà phải thuộc khắp đầm lặng vừa đây hồi xưa mạnh mẽ các người sang gốc như an thái ngay không bao giờ trở thành ông em nhỏ mười tuổi đã có tay trịnh chân tình cực như tiếng điệu."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 6.78
+  }
+}

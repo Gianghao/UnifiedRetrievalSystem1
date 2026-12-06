@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0010",
+  "source_file": "VV34-0010_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "140f01cce0506531b1aa7ee6564782f24ada65930a9213b051d612a2b79b3da8",
+  "original_source_sha256": "88afb13a08137771347cde5c747b3947b934875b6babccddd8f42973594f102e",
+  "condition": "C5",
+  "duration_seconds": 47.1725,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "VIỆC NÀY HƠN NGOÀI HAI ÔNG BẦU RA THÌ CÓ ANH VÀ EM THÔI EM ÍT TUỔI HƠN ANH LÀM VIỆC ANH LÀM VIỆC KHÁC VÀ HÃY XEM EM KHÓC BA TRIỆU TRƯỚC KIA CÁCH SẮP XẾP VẬY THÌ DÙ CÓ TRONG BỤNG CHỈ HUY TO RƯỢU NHỎ NHỮNG THỨ NGON NÀY VỪA DẺO VỪA THƠM VÀ NGỌT KHI MÀ LẠI HỢP TUỔI TIỀN CỦA ANH EM MÌNH CÓ RẤT NHIỀU THỨC ĂN TƯƠI NGON CHIỀU MẤT CẢ TRÍ VÀ CHIỀU ĐỂ HỌC CÁCH LÀM MÓN ĂN CỦA BA CÁC CHỊ SẼ ĐƯỢC ĂN NGON MIỆNG MÀ LÀ KHÔNG TỐN TIỀN ĐẶC BIỆT CÓ MÓN CÁ BỐNG KHO LẮP TIÊU ĂN VÀ CAI NGHIẾN CHO TẬP TÀNG Ạ",
+  "segments": [
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0001",
+      "start_seconds": 0.04,
+      "end_seconds": 0.64,
+      "text": "VIỆC"
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0002",
+      "start_seconds": 2.8,
+      "end_seconds": 3.4,
+      "text": "NÀY"
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0003",
+      "start_seconds": 4.0,
+      "end_seconds": 16.12,
+      "text": "HƠN NGOÀI HAI ÔNG BẦU RA THÌ CÓ ANH VÀ EM THÔI EM ÍT TUỔI HƠN ANH LÀM VIỆC ANH LÀM VIỆC KHÁC VÀ HÃY XEM EM KHÓC BA TRIỆU TRƯỚC KIA"
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0004",
+      "start_seconds": 17.08,
+      "end_seconds": 19.68,
+      "text": "CÁCH SẮP XẾP VẬY THÌ DÙ CÓ TRONG"
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0005",
+      "start_seconds": 22.88,
+      "end_seconds": 24.12,
+      "text": "BỤNG CHỈ HUY"
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0006",
+      "start_seconds": 24.68,
+      "end_seconds": 39.76,
+      "text": "TO RƯỢU NHỎ NHỮNG THỨ NGON NÀY VỪA DẺO VỪA THƠM VÀ NGỌT KHI MÀ LẠI HỢP TUỔI TIỀN CỦA ANH EM MÌNH CÓ RẤT NHIỀU THỨC ĂN TƯƠI NGON CHIỀU MẤT CẢ TRÍ VÀ CHIỀU ĐỂ HỌC CÁCH LÀM MÓN ĂN CỦA BA CÁC CHỊ SẼ ĐƯỢC ĂN NGON MIỆNG"
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0007",
+      "start_seconds": 39.76,
+      "end_seconds": 46.8,
+      "text": "MÀ LÀ KHÔNG TỐN TIỀN ĐẶC BIỆT CÓ MÓN CÁ BỐNG KHO LẮP TIÊU ĂN VÀ CAI NGHIẾN CHO TẬP TÀNG Ạ"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 1.337
+  }
+}

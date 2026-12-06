@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0016",
+  "source_file": "VV34-0016_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "15c7c150af9fa5a1d56c2644979972eec342d60aded0d27a214d501f7f79430d",
+  "original_source_sha256": "4b20164bc170634645f9b813a1d55ed1c31c9e9eef19cdb06e443df20a0b0280",
+  "condition": "C5",
+  "duration_seconds": 56.58,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "nước nước rượu mốt khi cháu thai nhiệt tình có thể đổ lòng ngay lập tức cháu ngoài nơi đi qua khi tiếp tục cố gọi có là lấy đi rồi hát cho bà con lên giọng cho đến cùng đêm thời la mẹ cháu vẫn chưa thực sự còn cảm động ra đường chẳng hạn cháu còn thích giấc mộng em lại hay mộng tài chẳng hỏi cho miệng thì làm cháu lao lao cũng ra mùi và thơ với cơ thấy to. cái mòi ray đa nổi nổi với cánh đồng đa xứ sông đồng gọi mò vật lên mặt như bọt vẹt át thú vĩnh cửu hiện đàn bầu béo vắt tay theo lời ca của ông lộc đến đánh chứa ngựa trả lời ca ông lộc từng hai mắt vỡ vẹt khi bố mẹ đọc nghe thiền như ra nóng đỏ người tươi nghe cách tiếng ảnh đôi thị trung trong lời ca bâu đậm chứa ngon.",
+  "segments": [
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "nước nước rượu mốt khi cháu thai nhiệt tình có thể đổ lòng ngay lập tức cháu ngoài nơi đi qua khi tiếp tục cố gọi có là lấy đi rồi hát cho bà con lên giọng cho đến cùng đêm thời la mẹ cháu vẫn chưa thực sự còn cảm động ra đường chẳng hạn cháu còn thích giấc mộng em lại hay mộng tài chẳng hỏi cho miệng thì làm cháu lao lao cũng ra mùi và thơ với cơ thấy to."
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 56.58,
+      "text": "cái mòi ray đa nổi nổi với cánh đồng đa xứ sông đồng gọi mò vật lên mặt như bọt vẹt át thú vĩnh cửu hiện đàn bầu béo vắt tay theo lời ca của ông lộc đến đánh chứa ngựa trả lời ca ông lộc từng hai mắt vỡ vẹt khi bố mẹ đọc nghe thiền như ra nóng đỏ người tươi nghe cách tiếng ảnh đôi thị trung trong lời ca bâu đậm chứa ngon."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 5.911
+  }
+}

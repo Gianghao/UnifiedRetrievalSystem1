@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0379",
+  "source_file": "VV34-0379_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "a1d50679a96bf55c9e1b1ed074592651bb0cba1436aef95e0e372a24db2e9759",
+  "original_source_sha256": "c46d15343af6f849e5045b4e3354b1e90750a13bc97996bad9aaaab4967db40d",
+  "condition": "C0",
+  "duration_seconds": 76.115,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "TUẦN CÓ THẾ MẠNH BẢNG THƠ NÊN KHI CHUYỂN SANG ĐỊA HẠT VĂN XUÔI CÂU CHỮ CỦA ANH CŨNG BAY BỔNG BAY BỔNG NHƯ NHỮNG TỨ THƠ MƯA BỤI PHƠI PHỚI BAY TRÊN MÁI ĐẦU TRÊN TÀ ÁO MẸ NHƯNG KHÔNG HỀ GẤT ĐẦU ƯỚT ÁO ÔI THỨ TIẾNG MƯA RIÊNG HAI LÀ SƯƠNG HAY KHÓI MỖI BƯỚC MẸ ĐI CỎ NON BẬT MẦM NHO NHÓI DƯỚI CHÂN NHÌN DẢI THẮT LƯNG BAY THEO GIÓ THỔI TÙNG CỨ TƯỞNG MẸ THẮT CẢ ĐÔI DÒNG DIÊM HỘ BÊN LỞ BÊN BỒI BÊN NHỚ BÊN THƯƠNG TIẾNG TRÈO ĐÊM XUÂN VỚI NHỮNG CÂU TẢ ĐẦY HÌNH TƯỢNG NHƯ ĐÊM MÙA ĐÔNG Ở BẢN PHIÊN BAN DÀI THẬT DÀI NHƯ SỢI CHỈ KHÂU TẤM ĐỆM BÔNG LAU NÚI HỒI XƯA XẸP XUỐNG NHƯ GÒ NGỰC THIẾU NỮ MƯỜI SÁU GẦY GÒ VÀ LO ÂU ĐỆM BÔNG LAU NẸP ĐỎ LÀ NGUYỄN THỊ THU TRANG VỚI NHỮNG CHUYỆN NGẮN RẤT TRỮ TÌNH TRẺ TRUNG HÒA NHÌN SÍNH ĐANG KỂ VỀ ƯỚC MƠ VÀ DỰ ĐỊNH CỦA HAI ĐỨA NGÀY NÀO TRÁI TIM HÒA NHƯ ĐƯỢC SƯỞI ẤM BỞI NỤ CƯỜI NGẬP TRÀN NẮNG SƠN CỦA XÍNH ANH KHẼ VUỐT MẤY SỢI TÓC MAI BĂNG BAY CỦA CÔ NHẶT CÁNH HOA ĐÀO RƠI TRÊN VAI CÔ",
+  "segments": [
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0001",
+      "start_seconds": 0.04,
+      "end_seconds": 0.64,
+      "text": "TUẦN"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0002",
+      "start_seconds": 4.16,
+      "end_seconds": 19.52,
+      "text": "CÓ THẾ MẠNH BẢNG THƠ NÊN KHI CHUYỂN SANG ĐỊA HẠT VĂN XUÔI CÂU CHỮ CỦA ANH CŨNG BAY BỔNG BAY BỔNG NHƯ NHỮNG TỨ THƠ MƯA BỤI PHƠI PHỚI BAY TRÊN MÁI ĐẦU TRÊN TÀ ÁO MẸ NHƯNG KHÔNG HỀ GẤT ĐẦU ƯỚT ÁO ÔI THỨ TIẾNG MƯA RIÊNG HAI LÀ"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0003",
+      "start_seconds": 19.52,
+      "end_seconds": 34.88,
+      "text": "SƯƠNG HAY KHÓI MỖI BƯỚC MẸ ĐI CỎ NON BẬT MẦM NHO NHÓI DƯỚI CHÂN NHÌN DẢI THẮT LƯNG BAY THEO GIÓ THỔI TÙNG CỨ TƯỞNG MẸ THẮT CẢ ĐÔI DÒNG DIÊM HỘ BÊN LỞ BÊN BỒI BÊN NHỚ BÊN THƯƠNG TIẾNG"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0004",
+      "start_seconds": 35.28,
+      "end_seconds": 40.92,
+      "text": "TRÈO ĐÊM XUÂN VỚI NHỮNG CÂU TẢ ĐẦY HÌNH TƯỢNG NHƯ ĐÊM MÙA ĐÔNG Ở BẢN PHIÊN"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0005",
+      "start_seconds": 41.4,
+      "end_seconds": 45.76,
+      "text": "BAN DÀI THẬT DÀI NHƯ SỢI CHỈ KHÂU TẤM ĐỆM BÔNG LAU"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0006",
+      "start_seconds": 46.36,
+      "end_seconds": 46.96,
+      "text": "NÚI"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0007",
+      "start_seconds": 49.0,
+      "end_seconds": 54.32,
+      "text": "HỒI XƯA XẸP XUỐNG NHƯ GÒ NGỰC THIẾU NỮ MƯỜI SÁU GẦY GÒ VÀ LO ÂU"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0008",
+      "start_seconds": 54.8,
+      "end_seconds": 70.0,
+      "text": "ĐỆM BÔNG LAU NẸP ĐỎ LÀ NGUYỄN THỊ THU TRANG VỚI NHỮNG CHUYỆN NGẮN RẤT TRỮ TÌNH TRẺ TRUNG HÒA NHÌN SÍNH ĐANG KỂ VỀ ƯỚC MƠ VÀ DỰ ĐỊNH CỦA HAI ĐỨA NGÀY NÀO TRÁI TIM HÒA NHƯ ĐƯỢC SƯỞI ẤM BỞI NỤ CƯỜI NGẬP TRÀN NẮNG SƠN CỦA XÍNH ANH KHẼ"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0009",
+      "start_seconds": 70.0,
+      "end_seconds": 75.6,
+      "text": "VUỐT MẤY SỢI TÓC MAI BĂNG BAY CỦA CÔ NHẶT CÁNH HOA ĐÀO RƠI TRÊN VAI CÔ"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.715
+  }
+}

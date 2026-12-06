@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0016",
+  "source_file": "VV34-0016_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "de17556098473952484225582dca65e3b2e08cdaab4d1e4cd160950c1905eaa9",
+  "original_source_sha256": "4b20164bc170634645f9b813a1d55ed1c31c9e9eef19cdb06e443df20a0b0280",
+  "condition": "C2",
+  "duration_seconds": 56.58,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn",
+  "segments": [
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 29.98,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 56.58,
+      "text": "Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 1.141
+  }
+}

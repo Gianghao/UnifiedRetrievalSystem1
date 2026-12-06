@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0024",
+  "source_file": "VV34-0024_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "8340f2bf27729e5de2ff7bd7d434aef532862908ce1d89c21cf0539ccf8a951f",
+  "original_source_sha256": "db8cd1548de326ed90b7253cb93b85c4d8064385aaae5bf1a01603398e14e440",
+  "condition": "C2",
+  "duration_seconds": 50.4,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "anh còn có khoảng thời gian nuôi sau trận đắng này lo chuyện vượt con đi em ạ đừng kén chọn làm gì cho giường trời mẹ lo cho em lắm cứ mỗi lần ngủ xuống ở hàng tầng mẹ lại trở dài chết chúa anh từng đau khổ với tình vậy mà anh lại muốn tôi yên ở sao anh muốn có đứa nhóc tóc tư cho mẹ thật gần trưa anh chứa cho mình sự dưới bò và sẽ chấp nhận những đau lòng anh viết thư cho tôi thật dài. tôi nào tin anh nhận được thái thư giành cô như vậy thời đó người ta có mỹ có tình anh tự quản lý khác trai thư điệp hứng ít anh bạo sĩ trường mách từng nghỉ mừng vài ngày để ủng hộ cho anh em về phía sau anh đền trịnh tâm trời có màu nên anh cũng ra lối trịnh tâm chọn chén.",
+  "segments": [
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 29.36,
+      "text": "anh còn có khoảng thời gian nuôi sau trận đắng này lo chuyện vượt con đi em ạ đừng kén chọn làm gì cho giường trời mẹ lo cho em lắm cứ mỗi lần ngủ xuống ở hàng tầng mẹ lại trở dài chết chúa anh từng đau khổ với tình vậy mà anh lại muốn tôi yên ở sao anh muốn có đứa nhóc tóc tư cho mẹ thật gần trưa anh chứa cho mình sự dưới bò và sẽ chấp nhận những đau lòng anh viết thư cho tôi thật dài."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 30.26,
+      "text": "tôi nào tin anh nhận được thái thư giành cô như vậy thời đó người ta có mỹ có tình anh tự quản lý khác trai thư điệp hứng ít anh bạo sĩ trường mách từng nghỉ mừng vài ngày để ủng hộ cho anh em về phía sau anh đền trịnh tâm trời có màu nên anh cũng ra lối trịnh tâm chọn chén."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 4.523
+  }
+}

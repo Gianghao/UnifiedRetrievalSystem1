@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0053",
+  "source_file": "VV34-0053_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "a1f4b1c5777a8e4caeefd6319f9cf4e3e85aaf2701e5977c27a6ca3914123499",
+  "original_source_sha256": "42df897a84bebad906eb57274e2435e69d6ecd079d8f17bb1f05f579815bc1d8",
+  "condition": "C3",
+  "duration_seconds": 80.2735,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "dọc theo lối đền thượng hàng ngàn người dân từ khắp mọi miền tổ quốc đã bắt đầu được về khác với mọi năm các công tác tổ chức năm nay có nhiều điểm mới trong việc phân luồng và ứng dụng thực thể ảo để người dân tìm hiểu lịch sử mười tám là vua hùng chúng tôi gặp bác lớn tuổi tên là hùng một người dân gốc việt trì đang uốn tráo chuẩn bị mâm lễ bác chia sẻ đồ lễ dâng lên tổ tiên phải tự tay mình chuẩn bị thì mới hành tâm nhà tôi có bánh chưng. ra đánh giày từ từ mười sáng đã làm cẩn thận vậy đã cũng mới xứng trong làm sáng một con cháu bác hùng vừa nói vừa chỉ tay về phía những gian hàng chưng với sản phẩm địa phương anh xem những cái lán trại kia đều được dưỡng bằng chai bương già chắc chắn sẽ mộc mạc dưỡng chất bùng xung du cây bương quê tôi nó tràn ra như sức sống của người việt mình vậy văn hoá phú thọ không chỉ có lễ hội mà còn những đêm áp xoan bên mái đinh cổ áp xoan. di sản văn hoá phi vật thể gần bà gậy khẩn cấp của nhà lợn giờ đây đã nổi sinh mạnh mẽ tại các vùng xoan gốc như an thái hồ đức tiếng hát không bao giờ dứt những em nhỏ mười tuổi đã có thể uốn tay nhịp chân thuần thục theo những điệu cách.",
+  "segments": [
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "dọc theo lối đền thượng hàng ngàn người dân từ khắp mọi miền tổ quốc đã bắt đầu được về khác với mọi năm các công tác tổ chức năm nay có nhiều điểm mới trong việc phân luồng và ứng dụng thực thể ảo để người dân tìm hiểu lịch sử mười tám là vua hùng chúng tôi gặp bác lớn tuổi tên là hùng một người dân gốc việt trì đang uốn tráo chuẩn bị mâm lễ bác chia sẻ đồ lễ dâng lên tổ tiên phải tự tay mình chuẩn bị thì mới hành tâm nhà tôi có bánh chưng."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "ra đánh giày từ từ mười sáng đã làm cẩn thận vậy đã cũng mới xứng trong làm sáng một con cháu bác hùng vừa nói vừa chỉ tay về phía những gian hàng chưng với sản phẩm địa phương anh xem những cái lán trại kia đều được dưỡng bằng chai bương già chắc chắn sẽ mộc mạc dưỡng chất bùng xung du cây bương quê tôi nó tràn ra như sức sống của người việt mình vậy văn hoá phú thọ không chỉ có lễ hội mà còn những đêm áp xoan bên mái đinh cổ áp xoan."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 80.27,
+      "text": "di sản văn hoá phi vật thể gần bà gậy khẩn cấp của nhà lợn giờ đây đã nổi sinh mạnh mẽ tại các vùng xoan gốc như an thái hồ đức tiếng hát không bao giờ dứt những em nhỏ mười tuổi đã có thể uốn tay nhịp chân thuần thục theo những điệu cách."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 7.528
+  }
+}

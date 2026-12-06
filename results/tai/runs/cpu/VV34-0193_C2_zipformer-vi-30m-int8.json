@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0193",
+  "source_file": "VV34-0193_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "6045b3ce98d337724e6d98192d9c206af17a0c9e2bd8f6bf7f2327a3698ffd27",
+  "original_source_sha256": "362602036e4852b8c1082e469ad0544dfa21b10c78be5d1d877b881315f9ea56",
+  "condition": "C2",
+  "duration_seconds": 73.94,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "LẠI NÓI NHỮNG CON CUỐC CHẾT VÌ TÌNH NGƯỜI TA BẢO SINH CỦA NÓ LÀ MÙA YÊU RẤT NGHIỆP ĐỐT LÊN THÀNH THAN NHÚNG MỘT TÍ VÀO NƯỚC CHO ĐỐI TƯỢNG BUÔNG THẾ LÀ CỨ THEO KHÔNG ÔNG BỐ QUYẾT CÚ VỚT CÁI THÂN THỂ CHO CẬU CẢ BẰNG CON ĐƯỜNG VUI MÊ THUỐC LŨ NÀY TỐI NÀO ÔNG CŨNG LẦM MÒ ĐI NGHE VUỐC KÊU MẶT LŨI NHỚT NHÁT NHƯ NGƯỜI ĐÃ QUÁ DỞ TRONG THẾ RỒI CHƯA TÌM THẤY CON KHỔ VÌ TIM THÌ CHÍNH ÔNG ĐÃ THỬ ÔNG CHẾT NHẸ NHƯ ĐÙA ĐỂ NẰM NHƯ THẾ RỒI ÔNG KHÔNG THẤY NỮA TỪ ĐẤY GIA CẢNH SÁT CŨNG CẢ DÙNG CÁI XƯƠNG CƠ BẮP CỦA MÌNH ĐI LÀM THUÊ LÀM KIẾM ĂN LÀM NHƯ TRÂU NHƯNG CHẲNG BIẾT MÀ CẢ VÒI VĨNH PHÚC VÌ THẾ AI CÓ VIỆC GÌ THƯƠNG MƯỢN CẬU VÀ AI CŨNG CÓ QUYỀN ĐÙA BỚT CẬU NGAY CẢ CÁI TÊN QUYỀN ĐẸP ĐẼ BUỘC NGƯỜI TA CŨNG BIẾT BÁO THÀNH QUYỀN CẬU QUÊN VÀ BÂY GIỜ SẼ BỖNG LÀ LÃNG QUÊN",
+  "segments": [
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0001",
+      "start_seconds": 2.88,
+      "end_seconds": 17.56,
+      "text": "LẠI NÓI NHỮNG CON CUỐC CHẾT VÌ TÌNH NGƯỜI TA BẢO SINH CỦA NÓ LÀ MÙA YÊU RẤT NGHIỆP ĐỐT LÊN THÀNH THAN NHÚNG MỘT TÍ VÀO NƯỚC CHO ĐỐI TƯỢNG BUÔNG THẾ LÀ CỨ THEO KHÔNG"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0002",
+      "start_seconds": 17.96,
+      "end_seconds": 28.76,
+      "text": "ÔNG BỐ QUYẾT CÚ VỚT CÁI THÂN THỂ CHO CẬU CẢ BẰNG CON ĐƯỜNG VUI MÊ THUỐC LŨ NÀY TỐI NÀO ÔNG CŨNG LẦM MÒ ĐI NGHE VUỐC KÊU"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0003",
+      "start_seconds": 29.16,
+      "end_seconds": 44.04,
+      "text": "MẶT LŨI NHỚT NHÁT NHƯ NGƯỜI ĐÃ QUÁ DỞ TRONG THẾ RỒI CHƯA TÌM THẤY CON KHỔ VÌ TIM THÌ CHÍNH ÔNG ĐÃ THỬ ÔNG CHẾT NHẸ NHƯ ĐÙA ĐỂ NẰM NHƯ THẾ RỒI ÔNG KHÔNG THẤY NỮA"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0004",
+      "start_seconds": 44.28,
+      "end_seconds": 59.24,
+      "text": "TỪ ĐẤY GIA CẢNH SÁT CŨNG CẢ DÙNG CÁI XƯƠNG CƠ BẮP CỦA MÌNH ĐI LÀM THUÊ LÀM KIẾM ĂN LÀM NHƯ TRÂU NHƯNG CHẲNG BIẾT MÀ CẢ VÒI VĨNH PHÚC VÌ THẾ AI CÓ VIỆC GÌ THƯƠNG MƯỢN CẬU"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0005",
+      "start_seconds": 59.52,
+      "end_seconds": 68.68,
+      "text": "VÀ AI CŨNG CÓ QUYỀN ĐÙA BỚT CẬU NGAY CẢ CÁI TÊN QUYỀN ĐẸP ĐẼ BUỘC NGƯỜI TA CŨNG BIẾT BÁO THÀNH QUYỀN CẬU QUÊN"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0006",
+      "start_seconds": 69.48,
+      "end_seconds": 72.68,
+      "text": "VÀ BÂY GIỜ SẼ BỖNG LÀ LÃNG QUÊN"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 3.935
+  }
+}

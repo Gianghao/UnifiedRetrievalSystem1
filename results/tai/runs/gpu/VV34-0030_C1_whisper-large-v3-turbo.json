@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0030",
+  "source_file": "VV34-0030_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "07245d80090d608df614a4e8d71fdc52b4e0144a9ae242fbede0c7658945916e",
+  "original_source_sha256": "0d51e479b48ba6a158b5d061953f4fced35e14a739cd7f2c351fdc25642ca5dc",
+  "condition": "C1",
+  "duration_seconds": 72.48,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "phố hiến xưa kia là thương cả xã bốt thứ nhất kinh kỳ thứ nhì phố hiến sự giáo thoa văn hóa giữa người Việt người Hoa và người Nhật đã tạo nên một cách riêng Việt cho người dân hữu yên bản cụ khéo léo nhưng cũng rất chọc với nguyên tỉnh văn hóa trà nhãn chè xe không chỉ là món ăn mà làm ý thức tiếp đây, khách quý người hương nhiên tự hào về đặc sản quý hương mình bao nhiêu thì lại có, ý thức xây dựng bấy nhiêu hiện nay hàng trong một nông dân đã áp dụng công nghệ Việt khác và ngăn máy QR, duy sát hoàn tốc cho tầng hốc cây, nét luôn chỉ tiêu thúc trong nước mà còn vụ đẩn thế giới sang cả châu Âu, Mỹ, Nhật Bản, bên cạnh gây nhãn như là miệng điệu trào tàu, các chống quân cũng đang được hồi sinh mạch Tại các câu là bộ thanh niên, hình như em đôi tuổi theo họng, xung sinh trong cáo dài, nhất đẹp những câu hát cổ. Tôi tin rằng, ngầm văn hoá của mình phục đất đều, những nhiệt kiện này sẽ không bao giờ cạn. Khi tốt buổi chiều về dòng sông luật, đừng oanh thay hết, như nhắc nhở chúng ta về một mình quê yên bình, ngờ mà giá trị của chuyện thứ một, đằng liền đằng đầu xong rồi chảy vốn.",
+  "segments": [
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 7.92,
+      "text": "phố hiến xưa kia là thương cả xã bốt thứ nhất kinh kỳ thứ nhì phố hiến"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0002",
+      "start_seconds": 7.92,
+      "end_seconds": 16.68,
+      "text": "sự giáo thoa văn hóa giữa người Việt người Hoa và người Nhật đã tạo nên một cách riêng Việt"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0003",
+      "start_seconds": 16.68,
+      "end_seconds": 24.12,
+      "text": "cho người dân hữu yên bản cụ khéo léo nhưng cũng rất chọc với nguyên tỉnh văn hóa trà nhãn chè xe"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0004",
+      "start_seconds": 24.12,
+      "end_seconds": 29.88,
+      "text": "không chỉ là món ăn mà làm ý thức tiếp đây, khách quý người hương nhiên tự hào về đặc sản quý hương mình"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0005",
+      "start_seconds": 29.88,
+      "end_seconds": 35.32,
+      "text": "bao nhiêu thì lại có, ý thức xây dựng bấy nhiêu hiện nay hàng trong một nông dân đã áp dụng công nghệ Việt"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0006",
+      "start_seconds": 35.32,
+      "end_seconds": 41.56,
+      "text": "khác và ngăn máy QR, duy sát hoàn tốc cho tầng hốc cây, nét luôn chỉ tiêu thúc trong nước mà còn vụ đẩn thế giới"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0007",
+      "start_seconds": 41.56,
+      "end_seconds": 48.6,
+      "text": "sang cả châu Âu, Mỹ, Nhật Bản, bên cạnh gây nhãn như là miệng điệu trào tàu, các chống quân cũng đang được hồi sinh mạch"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0008",
+      "start_seconds": 48.6,
+      "end_seconds": 55.2,
+      "text": "Tại các câu là bộ thanh niên, hình như em đôi tuổi theo họng, xung sinh trong cáo dài, nhất đẹp những câu hát cổ."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0009",
+      "start_seconds": 55.2,
+      "end_seconds": 60.0,
+      "text": "Tôi tin rằng, ngầm văn hoá của mình phục đất đều, những nhiệt kiện này sẽ không bao giờ cạn."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0010",
+      "start_seconds": 60.0,
+      "end_seconds": 68.56,
+      "text": "Khi tốt buổi chiều về dòng sông luật, đừng oanh thay hết, như nhắc nhở chúng ta về một mình quê yên bình,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0011",
+      "start_seconds": 68.56,
+      "end_seconds": 72.48,
+      "text": "ngờ mà giá trị của chuyện thứ một, đằng liền đằng đầu xong rồi chảy vốn."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 3.732
+  }
+}

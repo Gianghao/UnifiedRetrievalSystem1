@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0005",
+  "source_file": "VV34-0005_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "21bcd4d258feebe5064004e10336641437fc7678dcac1489214cc4f4ba0c1185",
+  "original_source_sha256": "48afb42e4c8003721e48572a05da8f6d90acca61ad299787a3da9e4c79c26109",
+  "condition": "C5",
+  "duration_seconds": 61.2,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "các vườn trồng thú vẽ trên mặt bờ nhà mướn nằm ngổn ngổn trên mặt bờ sông hàn sài gòn............................................................................................................................ ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao khát vọng chân thành của trẻ con người mặc áo dài xanh an toàn hạnh phúc lẫn trẻ nhỏ lẫn trẻ trung học nồng quá cái nghệ sĩ nguyễn thị chế hương với giao lưu nghệ thuật quốc tế cổ kỷ báu học sinh hoan nghênh được tiếp xúc trực tiếp với tiền thẻ thơ của họ. vui lòng vui lòng.",
+  "segments": [
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "các vườn trồng thú vẽ trên mặt bờ nhà mướn nằm ngổn ngổn trên mặt bờ sông hàn sài gòn............................................................................................................................ ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao ao"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "khát vọng chân thành của trẻ con người mặc áo dài xanh an toàn hạnh phúc lẫn trẻ nhỏ lẫn trẻ trung học nồng quá cái nghệ sĩ nguyễn thị chế hương với giao lưu nghệ thuật quốc tế cổ kỷ báu học sinh hoan nghênh được tiếp xúc trực tiếp với tiền thẻ thơ của họ."
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 61.2,
+      "text": "vui lòng vui lòng."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 5.449
+  }
+}

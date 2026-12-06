@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0021",
+  "source_file": "VV34-0021_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "111b6f412203638af26a68769246bd85295779c80331a0eee995934bc45237d8",
+  "original_source_sha256": "321c9844bf8459eb2ed4c69e0f487bd9c6d91db65f0e0c18c657cd4de6da455f",
+  "condition": "C5",
+  "duration_seconds": 57.6575,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Xin chào quý vị khán giả của bản tin Đô thị 24h, tôi đang đứng tại nút rau vành đen đứng, nơi chính thức hành thành hệ thống nằm đường tiên cho xe điện tự hành và xe đạp. Đây là một điều quan trọng trong lộ trình đưa hàng hội chủ tài hóa. Vào lúc hôm 30 sáng nay, thời tiết hàng hội chủ tài hóa đặc trưng của những ngày cuối xuân, một bác cao tuổi đang đi đào trên đường thẻ dưới lát đào để đặt hướng lệ. Cái dài này mà xe đi bắt bố thì đúng là nhất Thật vậy, sự thay đổi không chỉ nằm ở hạng Mà còn ở khóa quen của người dân Theo ghi nhận của chúng tôi Lưu lượng xe cá nhân xăng tại khu vực Ludo đã đạt 15% so với năm ngoái Theo gọi đó, hệ thống Skyline Tạo điện trên cao tuyển số 3 đã đạt tổng phức phục tối đa vào cao điểm Để hiểu rõ hơn về cảm nhận của người dân Chúng tôi đã có cuộc trò chuyện với ông Nguyễn Văn Tú Cảm ơn các bạn đã theo dõi và hẹn gặp lại.",
+  "segments": [
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 11.14,
+      "text": "Xin chào quý vị khán giả của bản tin Đô thị 24h, tôi đang đứng tại nút rau vành đen đứng, nơi chính thức hành thành hệ thống nằm đường tiên cho xe điện tự hành và xe đạp."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0002",
+      "start_seconds": 11.72,
+      "end_seconds": 14.92,
+      "text": "Đây là một điều quan trọng trong lộ trình đưa hàng hội chủ tài hóa."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0003",
+      "start_seconds": 15.98,
+      "end_seconds": 25.88,
+      "text": "Vào lúc hôm 30 sáng nay, thời tiết hàng hội chủ tài hóa đặc trưng của những ngày cuối xuân, một bác cao tuổi đang đi đào trên đường thẻ dưới lát đào để đặt hướng lệ."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0004",
+      "start_seconds": 25.88,
+      "end_seconds": 30.18,
+      "text": "Cái dài này mà xe đi bắt bố thì đúng là nhất"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0005",
+      "start_seconds": 30.18,
+      "end_seconds": 32.96,
+      "text": "Thật vậy, sự thay đổi không chỉ nằm ở hạng"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0006",
+      "start_seconds": 32.96,
+      "end_seconds": 34.54,
+      "text": "Mà còn ở khóa quen của người dân"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0007",
+      "start_seconds": 34.54,
+      "end_seconds": 36.32,
+      "text": "Theo ghi nhận của chúng tôi"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0008",
+      "start_seconds": 36.32,
+      "end_seconds": 41.66,
+      "text": "Lưu lượng xe cá nhân xăng tại khu vực Ludo đã đạt 15% so với năm ngoái"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0009",
+      "start_seconds": 41.66,
+      "end_seconds": 44.2,
+      "text": "Theo gọi đó, hệ thống Skyline"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0010",
+      "start_seconds": 44.2,
+      "end_seconds": 48.8,
+      "text": "Tạo điện trên cao tuyển số 3 đã đạt tổng phức phục tối đa vào cao điểm"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0011",
+      "start_seconds": 48.8,
+      "end_seconds": 51.22,
+      "text": "Để hiểu rõ hơn về cảm nhận của người dân"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0012",
+      "start_seconds": 51.22,
+      "end_seconds": 54.22,
+      "text": "Chúng tôi đã có cuộc trò chuyện với ông Nguyễn Văn Tú"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0013",
+      "start_seconds": 54.22,
+      "end_seconds": 57.657,
+      "text": "Cảm ơn các bạn đã theo dõi và hẹn gặp lại."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 8.436
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0030",
+  "source_file": "VV34-0030_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "99223fed7e5c41c406918a90f7b7084e5321800fc9cd45c0fe91e4e8dfe01275",
+  "original_source_sha256": "0d51e479b48ba6a158b5d061953f4fced35e14a739cd7f2c351fdc25642ca5dc",
+  "condition": "C3",
+  "duration_seconds": 72.48,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "phổ hiến xưa kia là thương tạng xàm mốt, tối nhất kinh kỳ tối nhỉ phổ hiến. Sư giáo thương văn hóa rất là việt nhiều, em là người Nhật đã tạo nên một cách riêng bệnh cho người dân hương yên, thành cụ hợp lão nhưng cũng rất giọc với yên tỉnh văn hóa trả nhắn, trả xe nhắn lòng, không chỉ là món ăn mà là hình thức tiếp đói, khách quý, nguyên tửa về đoàn sạch quyêng hơn mình, bao nhiêu thứ ai có. Chỉ thức gì mới nhiều, hiện nay hả Trong? Ông Nông Dân Nha hấp dung công nghề Việt Pháp và ngắn quát quý rở, đi sất quản thức cho tầng lúc kênh. Nãy không chỉ tiêu thương trong nước mà còn những tầm biệt giới sang cả châu Âu Mỹ, Nhật Mạc, bên cây cây nhá, như là liệu trào tầu, các chống quân quân năng đảo hối xin lạnh mẽ, các câu là bộ tình niên. Chỉ những em đồ tuổi trào không? xung xin nhập báo xa hai ngân gãi đến câu hát cộng. Chứ bước đi ngầm văn hóa của phục đất đeo bí niên kiện này xong bao giờ khác. Cái túi một chỗ với rào xông lần. Ở ngoài ngay khác, đi nhắc nhạc chúng ta về... Một mình quên mình, nơi mà giá trí mình chặt thúng, tăng liền thẳng đồ, xong lòng chạy quá. Đấy là...",
+  "segments": [
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.2,
+      "text": "phổ hiến xưa kia là thương tạng xàm mốt, tối nhất kinh kỳ tối nhỉ phổ hiến."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0002",
+      "start_seconds": 8.2,
+      "end_seconds": 16.52,
+      "text": "Sư giáo thương văn hóa rất là việt nhiều, em là người Nhật đã tạo nên một cách riêng bệnh"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0003",
+      "start_seconds": 16.52,
+      "end_seconds": 23.36,
+      "text": "cho người dân hương yên, thành cụ hợp lão nhưng cũng rất giọc với yên tỉnh văn hóa trả nhắn,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0004",
+      "start_seconds": 23.36,
+      "end_seconds": 27.64,
+      "text": "trả xe nhắn lòng, không chỉ là món ăn mà là hình thức tiếp đói, khách quý,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0005",
+      "start_seconds": 27.64,
+      "end_seconds": 31.16,
+      "text": "nguyên tửa về đoàn sạch quyêng hơn mình, bao nhiêu thứ ai có."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0006",
+      "start_seconds": 31.16,
+      "end_seconds": 33.64,
+      "text": "Chỉ thức gì mới nhiều, hiện nay hả Trong?"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0007",
+      "start_seconds": 33.64,
+      "end_seconds": 37.16,
+      "text": "Ông Nông Dân Nha hấp dung công nghề Việt Pháp và ngắn quát quý rở,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0008",
+      "start_seconds": 37.16,
+      "end_seconds": 39.36,
+      "text": "đi sất quản thức cho tầng lúc kênh."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0009",
+      "start_seconds": 39.36,
+      "end_seconds": 43.2,
+      "text": "Nãy không chỉ tiêu thương trong nước mà còn những tầm biệt giới sang cả châu Âu Mỹ, Nhật Mạc,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0010",
+      "start_seconds": 43.2,
+      "end_seconds": 46.84,
+      "text": "bên cây cây nhá, như là liệu trào tầu,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0011",
+      "start_seconds": 46.84,
+      "end_seconds": 49.08,
+      "text": "các chống quân quân năng đảo hối xin lạnh mẽ,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0012",
+      "start_seconds": 49.08,
+      "end_seconds": 50.68,
+      "text": "các câu là bộ tình niên."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0013",
+      "start_seconds": 50.68,
+      "end_seconds": 52.32,
+      "text": "Chỉ những em đồ tuổi trào không?"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0014",
+      "start_seconds": 52.32,
+      "end_seconds": 55.08,
+      "text": "xung xin nhập báo xa hai ngân gãi đến câu hát cộng."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0015",
+      "start_seconds": 55.08,
+      "end_seconds": 59.88,
+      "text": "Chứ bước đi ngầm văn hóa của phục đất đeo bí niên kiện này xong bao giờ khác."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0016",
+      "start_seconds": 59.88,
+      "end_seconds": 61.76,
+      "text": "Cái túi một chỗ với rào xông lần."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0017",
+      "start_seconds": 61.76,
+      "end_seconds": 64.68,
+      "text": "Ở ngoài ngay khác, đi nhắc nhạc chúng ta về..."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0018",
+      "start_seconds": 66.92,
+      "end_seconds": 70.04,
+      "text": "Một mình quên mình, nơi mà giá trí mình chặt thúng,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0019",
+      "start_seconds": 70.04,
+      "end_seconds": 72.04,
+      "text": "tăng liền thẳng đồ, xong lòng chạy quá."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0020",
+      "start_seconds": 72.04,
+      "end_seconds": 72.48,
+      "text": "Đấy là..."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.751
+  }
+}

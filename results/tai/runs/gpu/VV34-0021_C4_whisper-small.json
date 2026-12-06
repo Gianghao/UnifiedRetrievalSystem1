@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0021",
+  "source_file": "VV34-0021_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "b67f2d7d1dbf76b845fbb08b3e0e3ff42ea4c87dc63d36c5352d4fa844e11090",
+  "original_source_sha256": "321c9844bf8459eb2ed4c69e0f487bd9c6d91db65f0e0c18c657cd4de6da455f",
+  "condition": "C4",
+  "duration_seconds": 57.6575,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Xin chào quý vị khán giác của bản tin Dô Thị 24h. Tôi đang đứng tại nút giao Vành Đay 4, nơi chính thức khánh thành hệ thống làn đường tiên cho xe điện tự hành và xe đạp trợ lực. Đây là một tiến quan trọng trong lựa chính đứa Hà Nội trở thành thành phủ xe bền vững vào năm 2030. Sáng nay, thời chức Hà Nội có trước xe nạnh đặc trưng của những ngày cuối xuân. Một ba cao tổ hải đang ghi giao trên rửa hẻ với lát đá tự nhiên đã thân lên. Cái rời này mà đường xe đi bắt phố thì đùa mắt ra nhất. Thật vậy, sự thay đổi không chỉ nằm ở hạn, mà còn ở thói quen của người dân. Theo ý nhận của chúng tôi, lưu luận xe cá nhân xăng tại khu vực lưu đô đã giảm 15% sau 1.5 kỷ lắm ngoái. Thay vào đó, hệ thống Skyline, tạo điện trên cao tuyển số 3 đã đạt công suất phục vụ tối đa vào gạo cao điểm. Để hở rõ hơn lại cảm nhận của người dân, chúng ta có cuộc trò chuyển ngắm với Ông Nguyên Mân Tu, một cứ dân gắn bò một phút cụ 60 năm.",
+  "segments": [
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 12.0,
+      "text": "Xin chào quý vị khán giác của bản tin Dô Thị 24h. Tôi đang đứng tại nút giao Vành Đay 4, nơi chính thức khánh thành hệ thống làn đường tiên cho xe điện tự hành và xe đạp trợ lực."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0002",
+      "start_seconds": 12.0,
+      "end_seconds": 18.0,
+      "text": "Đây là một tiến quan trọng trong lựa chính đứa Hà Nội trở thành thành phủ xe bền vững vào năm 2030."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0003",
+      "start_seconds": 18.0,
+      "end_seconds": 22.0,
+      "text": "Sáng nay, thời chức Hà Nội có trước xe nạnh đặc trưng của những ngày cuối xuân."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0004",
+      "start_seconds": 22.0,
+      "end_seconds": 26.0,
+      "text": "Một ba cao tổ hải đang ghi giao trên rửa hẻ với lát đá tự nhiên đã thân lên."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0005",
+      "start_seconds": 26.0,
+      "end_seconds": 35.0,
+      "text": "Cái rời này mà đường xe đi bắt phố thì đùa mắt ra nhất. Thật vậy, sự thay đổi không chỉ nằm ở hạn, mà còn ở thói quen của người dân."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0006",
+      "start_seconds": 35.0,
+      "end_seconds": 42.0,
+      "text": "Theo ý nhận của chúng tôi, lưu luận xe cá nhân xăng tại khu vực lưu đô đã giảm 15% sau 1.5 kỷ lắm ngoái."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0007",
+      "start_seconds": 42.0,
+      "end_seconds": 49.0,
+      "text": "Thay vào đó, hệ thống Skyline, tạo điện trên cao tuyển số 3 đã đạt công suất phục vụ tối đa vào gạo cao điểm."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0008",
+      "start_seconds": 49.0,
+      "end_seconds": 57.0,
+      "text": "Để hở rõ hơn lại cảm nhận của người dân, chúng ta có cuộc trò chuyển ngắm với Ông Nguyên Mân Tu, một cứ dân gắn bò một phút cụ 60 năm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.154
+  }
+}

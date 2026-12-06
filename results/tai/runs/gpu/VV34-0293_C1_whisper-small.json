@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0293",
+  "source_file": "VV34-0293_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "4591c023359cf8803987aa1aad1dc4eb55602f65149f48ad58e1087482e6cd03",
+  "original_source_sha256": "be169b5d2b6477c246c9646e0f065aeea2c68a06fc49bebb0cee90dc52646310",
+  "condition": "C1",
+  "duration_seconds": 45.0725,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Hạm vừa láu khổ và vừa nghĩa miếng tay là nghe tỷ nhái đường nỗng khóc của bụi chị Thứ mặt thử thường phạt của ông Phạm cất một người cười triều mẹ của người cha Ôm chồng chừng tay lấu sụng hỏi, trắng bộ em, và em bước điện ngôi lâu thằng lớp rị thông Và em bừng suyệt vồi được bọc Và ngầm nhái viên đưa fan vào một biến bạ trả lời Em gọi thuộc đường đóng khúc ngót quẻ miếng không? Và thuộc lao lao, bịt mắt hả em vô trong, đỏ em vô thêm đường gà, bởi trong vô cuộc ni, như cái buộc cuộc đoạn, trong vương nhà hàng đột, cũng có ai cái buộc của cất ca, bởi lần em đã trao qua, nào sẵn, lẹp dữ vô bường, cao lên một cây.",
+  "segments": [
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 6.0,
+      "text": "Hạm vừa láu khổ và vừa nghĩa miếng tay là nghe tỷ nhái đường nỗng khóc của bụi chị"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0002",
+      "start_seconds": 6.0,
+      "end_seconds": 11.0,
+      "text": "Thứ mặt thử thường phạt của ông Phạm cất một người cười triều mẹ của người cha"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0003",
+      "start_seconds": 11.0,
+      "end_seconds": 16.0,
+      "text": "Ôm chồng chừng tay lấu sụng hỏi, trắng bộ em, và em bước điện ngôi lâu thằng lớp rị thông"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0004",
+      "start_seconds": 16.0,
+      "end_seconds": 20.0,
+      "text": "Và em bừng suyệt vồi được bọc"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0005",
+      "start_seconds": 20.0,
+      "end_seconds": 25.0,
+      "text": "Và ngầm nhái viên đưa fan vào một biến bạ trả lời"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0006",
+      "start_seconds": 25.0,
+      "end_seconds": 28.0,
+      "text": "Em gọi thuộc đường đóng khúc ngót quẻ miếng không?"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0007",
+      "start_seconds": 28.0,
+      "end_seconds": 33.5,
+      "text": "Và thuộc lao lao, bịt mắt hả em vô trong, đỏ em vô thêm đường gà,"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0008",
+      "start_seconds": 33.5,
+      "end_seconds": 38.0,
+      "text": "bởi trong vô cuộc ni, như cái buộc cuộc đoạn, trong vương nhà hàng đột,"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0009",
+      "start_seconds": 38.0,
+      "end_seconds": 41.0,
+      "text": "cũng có ai cái buộc của cất ca, bởi lần em đã trao qua,"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0010",
+      "start_seconds": 41.0,
+      "end_seconds": 45.0,
+      "text": "nào sẵn, lẹp dữ vô bường, cao lên một cây."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 2.904
+  }
+}

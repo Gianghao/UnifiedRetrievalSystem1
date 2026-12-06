@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0193",
+  "source_file": "VV34-0193_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "6045b3ce98d337724e6d98192d9c206af17a0c9e2bd8f6bf7f2327a3698ffd27",
+  "original_source_sha256": "362602036e4852b8c1082e469ad0544dfa21b10c78be5d1d877b881315f9ea56",
+  "condition": "C2",
+  "duration_seconds": 73.94,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Lại nói những con cuốc chế tuyệt tình Người ta bảo sướng của nó là mùa yêu rất hiếm Đột lên thanh thán Nhũng một tí vào nước cho đôi người của Thế là cứ theo không chọc Ông bố biết cũng vớt cạnh thế cho cô cả Bác con đừng ngồi hề thổi lúc này Tối nào Ông cũng gần ngồi đi ngang cùng kêu Mắt người nhớ nhãn những người đã quản dựng trong thế rồi. Chưa chứng thấy con phụ tử phi tín. Thì chính ông đã dựng. Ông chỉ nghe những đùa. Đêm năm một thế rồi ông có thể nhớ. Từ đấy giá cảnh xa xuống. Cùng cả những cái sức cơ bắt của mình làm thế nào cũng kiếm án. Làm như đấu những tràng biển mà cả vôi vịt Vì thế ai có việc gì cũng muốn cầu Và ai cũng có quyền đua bận cầu Ngay cả cái tên quyền đẹp đẹp của một người tàu biển Bảo thân quên, cầu quên, đánh quên Và bây giờ sẽ bỗng la làm quên",
+  "segments": [
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 5.68,
+      "text": "Lại nói những con cuốc chế tuyệt tình"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0002",
+      "start_seconds": 5.68,
+      "end_seconds": 9.52,
+      "text": "Người ta bảo sướng của nó là mùa yêu rất hiếm"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0003",
+      "start_seconds": 9.52,
+      "end_seconds": 11.5,
+      "text": "Đột lên thanh thán"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0004",
+      "start_seconds": 11.5,
+      "end_seconds": 14.78,
+      "text": "Nhũng một tí vào nước cho đôi người của"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0005",
+      "start_seconds": 14.78,
+      "end_seconds": 17.44,
+      "text": "Thế là cứ theo không chọc"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0006",
+      "start_seconds": 17.44,
+      "end_seconds": 21.72,
+      "text": "Ông bố biết cũng vớt cạnh thế cho cô cả"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0007",
+      "start_seconds": 21.72,
+      "end_seconds": 24.62,
+      "text": "Bác con đừng ngồi hề thổi lúc này"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0008",
+      "start_seconds": 24.62,
+      "end_seconds": 25.74,
+      "text": "Tối nào"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0009",
+      "start_seconds": 25.74,
+      "end_seconds": 28.42,
+      "text": "Ông cũng gần ngồi đi ngang cùng kêu"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0010",
+      "start_seconds": 28.42,
+      "end_seconds": 51.12,
+      "text": "Mắt người nhớ nhãn những người đã quản dựng trong thế rồi. Chưa chứng thấy con phụ tử phi tín. Thì chính ông đã dựng. Ông chỉ nghe những đùa. Đêm năm một thế rồi ông có thể nhớ. Từ đấy giá cảnh xa xuống. Cùng cả những cái sức cơ bắt của mình làm thế nào cũng kiếm án."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0011",
+      "start_seconds": 51.12,
+      "end_seconds": 55.48,
+      "text": "Làm như đấu những tràng biển mà cả vôi vịt"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0012",
+      "start_seconds": 55.48,
+      "end_seconds": 58.82,
+      "text": "Vì thế ai có việc gì cũng muốn cầu"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0013",
+      "start_seconds": 58.82,
+      "end_seconds": 62.04,
+      "text": "Và ai cũng có quyền đua bận cầu"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0014",
+      "start_seconds": 62.04,
+      "end_seconds": 65.9,
+      "text": "Ngay cả cái tên quyền đẹp đẹp của một người tàu biển"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0015",
+      "start_seconds": 65.9,
+      "end_seconds": 69.12,
+      "text": "Bảo thân quên, cầu quên, đánh quên"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0016",
+      "start_seconds": 69.12,
+      "end_seconds": 72.3,
+      "text": "Và bây giờ sẽ bỗng la làm quên"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 9.183
+  }
+}

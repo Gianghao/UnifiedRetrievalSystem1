@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0193",
+  "source_file": "VV34-0193_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "5041fe4b88ddfa7152acb388442613765a97ebf9899d099800dca754d4731555",
+  "original_source_sha256": "362602036e4852b8c1082e469ad0544dfa21b10c78be5d1d877b881315f9ea56",
+  "condition": "C5",
+  "duration_seconds": 73.94,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "LẠI NÓI CON CUỐC CHẾT VÌ TÌNH NGƯỜI TA BẢO XƯƠNG CỦA NÓ LÀM BỒ YÊU RẤT NGHIỆP ĐỐT LÊN THÀNH THÁM NHÚNG MỘT TÍ VÀO NƯỚC CHO ĐỐI TƯỢNG UỐNG THẾ LÀ CỨ THEO KHÔNG ÔNG BỐ QUYẾT CỨU VỚT CÁI CUNG THỂ CHO CẬU CẢ BẰNG CON ĐƯỜNG BUỒN MÊ THUỐC LÚC NÀY TỐI NÀO ÔNG CŨNG LÂNG CÒ ĐI NGHE CUỘC KÊU MẶT MŨI NHỐN NHÁC NHƯ NGƯỜI ĐÃ QUÁ DỞ THẾ RỒI CHƯA TÌM THẤY CON CỐ TỰ VÌ TÌNH THÌ CHÍNH ÔNG ĐÃ THỬ ÔNG CHẾT NHẸ NHƯ ĐÙA ĐỂ LÀM NGU THẾ RỒI ÔNG KHÔNG THẤY NỮA TỪ ĐẤY LÁ CẢNH SA SÚT CẬU CẢ TUNG CÁI SỨC CƠ BẮP CỦA MÌNH ĐI LÀM THUÊ LÀM ĂN LÀM NHƯ TRÂU NHƯNG CHẲNG BIẾT MÀ CẢ VÒI VĨNH VÌ THẾ AI CÓ VIỆC GÌ CŨNG MƯỢN CẬU VÀ AI CŨNG CÓ QUYỀN ĐÙA BỠN CẦU NGAY CẢ CÁI TÊN QUYỀN ĐẸP ĐẺ CỦA BỐ NGƯỜI TA CŨNG BIẾT BÁO THÀNH QUÊN CẬU QUÊN EM QUÊN VÀ BÂY GIỜ SẼ BỖNG LÀ LÀM QUÊN",
+  "segments": [
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0001",
+      "start_seconds": 0.04,
+      "end_seconds": 0.64,
+      "text": "LẠI"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0002",
+      "start_seconds": 3.32,
+      "end_seconds": 18.36,
+      "text": "NÓI CON CUỐC CHẾT VÌ TÌNH NGƯỜI TA BẢO XƯƠNG CỦA NÓ LÀM BỒ YÊU RẤT NGHIỆP ĐỐT LÊN THÀNH THÁM NHÚNG MỘT TÍ VÀO NƯỚC CHO ĐỐI TƯỢNG UỐNG THẾ LÀ CỨ THEO KHÔNG ÔNG"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0003",
+      "start_seconds": 18.36,
+      "end_seconds": 28.76,
+      "text": "BỐ QUYẾT CỨU VỚT CÁI CUNG THỂ CHO CẬU CẢ BẰNG CON ĐƯỜNG BUỒN MÊ THUỐC LÚC NÀY TỐI NÀO ÔNG CŨNG LÂNG CÒ ĐI NGHE CUỘC KÊU"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0004",
+      "start_seconds": 29.16,
+      "end_seconds": 32.36,
+      "text": "MẶT MŨI NHỐN NHÁC NHƯ NGƯỜI ĐÃ QUÁ DỞ"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0005",
+      "start_seconds": 32.84,
+      "end_seconds": 48.12,
+      "text": "THẾ RỒI CHƯA TÌM THẤY CON CỐ TỰ VÌ TÌNH THÌ CHÍNH ÔNG ĐÃ THỬ ÔNG CHẾT NHẸ NHƯ ĐÙA ĐỂ LÀM NGU THẾ RỒI ÔNG KHÔNG THẤY NỮA TỪ ĐẤY LÁ CẢNH SA SÚT CẬU CẢ TUNG CÁI SỨC"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0006",
+      "start_seconds": 48.12,
+      "end_seconds": 63.32,
+      "text": "CƠ BẮP CỦA MÌNH ĐI LÀM THUÊ LÀM ĂN LÀM NHƯ TRÂU NHƯNG CHẲNG BIẾT MÀ CẢ VÒI VĨNH VÌ THẾ AI CÓ VIỆC GÌ CŨNG MƯỢN CẬU VÀ AI CŨNG CÓ QUYỀN ĐÙA BỠN CẦU NGAY CẢ CÁI"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0007",
+      "start_seconds": 63.32,
+      "end_seconds": 72.68,
+      "text": "TÊN QUYỀN ĐẸP ĐẺ CỦA BỐ NGƯỜI TA CŨNG BIẾT BÁO THÀNH QUÊN CẬU QUÊN EM QUÊN VÀ BÂY GIỜ SẼ BỖNG LÀ LÀM QUÊN"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 3.134
+  }
+}

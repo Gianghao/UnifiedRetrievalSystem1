@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0016",
+  "source_file": "VV34-0016_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "89e12307a781e9a24515106f9477ce042ee1b2db757ae499d4e3657079cf2838",
+  "original_source_sha256": "4b20164bc170634645f9b813a1d55ed1c31c9e9eef19cdb06e443df20a0b0280",
+  "condition": "C4",
+  "duration_seconds": 56.58,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Ngứa được mối từ chào thanh, khốn gài nâu lông của anh, chi ngã sắp, chậu ngoài thể thủ hoang thi, tôi nội cỏ la làm chi, đi rôi hạp chỗ bác khốn hờn đấy và chào thanh cũng nghe chữ. Vì đa mê chậu vần chứa ở cử, con đi tâm đồng xa được, trừ chậu thích được bộng em, vài hai bộng em trái, nở chóng biệt để hạt mân chậu nào. Cũng ra mùa gật đâu miền cười, trái thò, thái mò đến giấy đàn, mời người ngồi, khánh góc đã sụm xí đến đóng sầm, mời con bò và đẹp riêng mắt nguồn bọt mẹt thuốc cá. Tuyện đa bầu rèo bắt tay đến cháu lơi cáo bóng sầm để thanh nhớ hiểu thụ nghĩa lơi cá, nhưng hai mắt của bẹ Jim, bẹ nặng nghe tiện đa nóng sầm những người vui tầy bè Thanh, nếu luôn bị trời cháu từng lơi cáo bóng sầm.",
+  "segments": [
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 14.0,
+      "text": "Ngứa được mối từ chào thanh, khốn gài nâu lông của anh, chi ngã sắp, chậu ngoài thể thủ hoang thi, tôi nội cỏ la làm chi, đi rôi hạp chỗ bác khốn hờn đấy và chào thanh cũng nghe chữ."
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0002",
+      "start_seconds": 14.0,
+      "end_seconds": 22.0,
+      "text": "Vì đa mê chậu vần chứa ở cử, con đi tâm đồng xa được, trừ chậu thích được bộng em,"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0003",
+      "start_seconds": 22.0,
+      "end_seconds": 27.0,
+      "text": "vài hai bộng em trái, nở chóng biệt để hạt mân chậu nào."
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0004",
+      "start_seconds": 27.0,
+      "end_seconds": 32.0,
+      "text": "Cũng ra mùa gật đâu miền cười, trái thò, thái mò đến giấy đàn,"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0005",
+      "start_seconds": 32.0,
+      "end_seconds": 35.0,
+      "text": "mời người ngồi, khánh góc đã sụm xí đến đóng sầm,"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0006",
+      "start_seconds": 35.0,
+      "end_seconds": 39.0,
+      "text": "mời con bò và đẹp riêng mắt nguồn bọt mẹt thuốc cá."
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0007",
+      "start_seconds": 39.0,
+      "end_seconds": 55.0,
+      "text": "Tuyện đa bầu rèo bắt tay đến cháu lơi cáo bóng sầm để thanh nhớ hiểu thụ nghĩa lơi cá, nhưng hai mắt của bẹ Jim, bẹ nặng nghe tiện đa nóng sầm những người vui tầy bè Thanh, nếu luôn bị trời cháu từng lơi cáo bóng sầm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.099
+  }
+}

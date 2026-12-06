@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0021",
+  "source_file": "VV34-0021_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "3883d99f2474531527596d88c6a1b43a071e3b5c0d80b062e1d9731fe6380e93",
+  "original_source_sha256": "321c9844bf8459eb2ed4c69e0f487bd9c6d91db65f0e0c18c657cd4de6da455f",
+  "condition": "C1",
+  "duration_seconds": 57.6575,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "XIN CHÀO QUÝ VỊ KHÁN GIẢ CỦA BẢN TIN ĐÔ THỊ HAI TƯ GIỜ TÔI ĐANG ĐỨNG TẠI NÚT RAU VÀNH ĐAI BỐN NƠI VỪA CHÍNH THỨC KHÁNH THÀNH HỆ THỐNG LÀN ĐƯỜNG ƯU TIÊN CHO XE ĐIỆN TỰ HÀNH VÀ XE ĐẠP TRỢ LỰC ĐÂY LÀ MỘT BƯỚC TIẾN QUAN TRỌNG TRONG LỘ TRÌNH ĐƯA HÀ NỘI TRỞ THÀNH XANH BỀN VỮNG VÀO NĂM HAI KHÔNG BA MƯƠI SÁNG NAY THỜI TIẾT HÀ NỘI CÓ CHIẾC XE NẶNG ĐẶC TRƯNG CỦA NHỮNG NGÀY CUỐI XUÂN MỘT BÁC CAO TUỔI ĐANG ĐI DẠO TRÊN VỈA HÈ VỚI LÁT ĐÁ TỰ NHIÊN ĐÃ THỐT LÊN CÁI GIÀY NÀY MÀ ĐẠP XE ĐI BÁT PHỐ THÌ ĐÚNG LÀ NHẤT THẬT VẬY SỰ THAY ĐỔI KHÔNG CHỈ NẰM Ở HẠ TẦNG MÀ CÒN Ở THÓI QUEN CỦA NGƯỜI DÂN THEO GHI NHẬN CỦA CHÚNG TÔI LƯU LƯỢNG XE CÁ NHÂN CHẠY XĂNG TẠI KHU VỰC LÔ ĐÔ ĐÃ GIẢM MƯỜI LĂM PHẦN TRĂM SO VỚI CÙNG KỲ NĂM NGOÁI THAY VÀO ĐÓ HỆ THỐNG SCILAND TÀU ĐIỆN TRÊN CAO TUYẾN SỐ BA ĐÃ ĐẠT CÔNG SUẤT PHỤC VỤ TỐI ĐA VÀO CAO ĐIỂM ĐỂ HIỂU RÕ HƠN VỀ CẢM NHẬN CỦA NGƯỜI DÂN CHÚNG TÔI ĐÃ CÓ CUỘC TRÒ CHUYỆN NGẮN VỚI ÔNG NGUYỄN VĂN TÚ MỘT CƯ DÂN GẮN BÓ VỚI CỤC BỘ HƠN SÁU MƯƠI NĂM",
+  "segments": [
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.76,
+      "text": "XIN CHÀO"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0002",
+      "start_seconds": 1.92,
+      "end_seconds": 16.92,
+      "text": "QUÝ VỊ KHÁN GIẢ CỦA BẢN TIN ĐÔ THỊ HAI TƯ GIỜ TÔI ĐANG ĐỨNG TẠI NÚT RAU VÀNH ĐAI BỐN NƠI VỪA CHÍNH THỨC KHÁNH THÀNH HỆ THỐNG LÀN ĐƯỜNG ƯU TIÊN CHO XE ĐIỆN TỰ HÀNH VÀ XE ĐẠP TRỢ LỰC ĐÂY LÀ MỘT BƯỚC TIẾN QUAN TRỌNG TRONG LỘ TRÌNH ĐƯA HÀ NỘI TRỞ THÀNH XANH BỀN VỮNG VÀO NĂM HAI KHÔNG"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0003",
+      "start_seconds": 16.92,
+      "end_seconds": 31.92,
+      "text": "BA MƯƠI SÁNG NAY THỜI TIẾT HÀ NỘI CÓ CHIẾC XE NẶNG ĐẶC TRƯNG CỦA NHỮNG NGÀY CUỐI XUÂN MỘT BÁC CAO TUỔI ĐANG ĐI DẠO TRÊN VỈA HÈ VỚI LÁT ĐÁ TỰ NHIÊN ĐÃ THỐT LÊN CÁI GIÀY NÀY MÀ ĐẠP XE ĐI BÁT PHỐ THÌ ĐÚNG LÀ NHẤT THẬT VẬY SỰ THAY ĐỔI KHÔNG"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0004",
+      "start_seconds": 31.92,
+      "end_seconds": 46.96,
+      "text": "CHỈ NẰM Ở HẠ TẦNG MÀ CÒN Ở THÓI QUEN CỦA NGƯỜI DÂN THEO GHI NHẬN CỦA CHÚNG TÔI LƯU LƯỢNG XE CÁ NHÂN CHẠY XĂNG TẠI KHU VỰC LÔ ĐÔ ĐÃ GIẢM MƯỜI LĂM PHẦN TRĂM SO VỚI CÙNG KỲ NĂM NGOÁI THAY VÀO ĐÓ HỆ THỐNG SCILAND TÀU ĐIỆN TRÊN CAO TUYẾN SỐ BA ĐÃ ĐẠT CÔNG SUẤT"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0005",
+      "start_seconds": 46.96,
+      "end_seconds": 57.24,
+      "text": "PHỤC VỤ TỐI ĐA VÀO CAO ĐIỂM ĐỂ HIỂU RÕ HƠN VỀ CẢM NHẬN CỦA NGƯỜI DÂN CHÚNG TÔI ĐÃ CÓ CUỘC TRÒ CHUYỆN NGẮN VỚI ÔNG NGUYỄN VĂN TÚ MỘT CƯ DÂN GẮN BÓ VỚI CỤC BỘ HƠN SÁU MƯƠI NĂM"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.346
+  }
+}

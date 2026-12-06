@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0006",
+  "source_file": "VV34-0006_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "99e1593797bf3a412257a982b056283d791ad81929bd764b0db9574a9416c30d",
+  "original_source_sha256": "7192889703bf501d5fc7706589db0d9b69b71bc9a334afb79d769f87f5f448f6",
+  "condition": "C0",
+  "duration_seconds": 48.8775,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Với sự đấu tư bài bản trong công tác, bảo tồn và phát huy di sản, làng cổ Hùng Lô đã trở thành những du lịch cộng đồng nổi tiếng thu gốt hàng nghìn lực khách trong và ngoài nước mỗi năm, thượng thức hát soan, thang quan và trải nghiệm nhiều hoạt động ở làng nghề đã trở thành một lịch trình không thể thiếu của mỗi đoàn khách khi trở về miền đất tổ. Đặc biệt, khi dìm số tổ Hùng Vương đang đến gần, không khí là cổ Hùng Đô càng trở nên nhộn nhịp hơn bao giờ hết. Vẽ đẹp của kiên trúc cổ, sự thân thiện của người dân, cùng những giá trị vân hóa phi vật thể đặc sắc đang trở đến du khách Thạp Vương về tham quan trãi nghiệm.",
+  "segments": [
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 28.0,
+      "text": "Với sự đấu tư bài bản trong công tác, bảo tồn và phát huy di sản, làng cổ Hùng Lô đã trở thành những du lịch cộng đồng nổi tiếng thu gốt hàng nghìn lực khách trong và ngoài nước mỗi năm, thượng thức hát soan, thang quan và trải nghiệm nhiều hoạt động ở làng nghề đã trở thành một lịch trình không thể thiếu của mỗi đoàn khách khi trở về miền đất tổ."
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0002",
+      "start_seconds": 28.0,
+      "end_seconds": 37.0,
+      "text": "Đặc biệt, khi dìm số tổ Hùng Vương đang đến gần, không khí là cổ Hùng Đô càng trở nên nhộn nhịp hơn bao giờ hết."
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0003",
+      "start_seconds": 37.0,
+      "end_seconds": 48.0,
+      "text": "Vẽ đẹp của kiên trúc cổ, sự thân thiện của người dân, cùng những giá trị vân hóa phi vật thể đặc sắc đang trở đến du khách Thạp Vương về tham quan trãi nghiệm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.23
+  }
+}

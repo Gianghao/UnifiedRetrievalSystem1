@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0000",
+  "source_file": "VV34-0000_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "59ccfd5902027b4ab1ec5405ac8503556025e97a0d647c4b9c640d7bc77d179d",
+  "original_source_sha256": "4e8ef8b2b379e36bef2b662b677102489f0c10365bb5c43e6dbaae33c9d4b73a",
+  "condition": "C0",
+  "duration_seconds": 45.3,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Ý tưởng cuộc hệ xuất hiện, xuyên xuất chương trình, trong đó nổi bật là cuộc hệ với Tháo Quân. Chương trình có sự xuất hiện của Giảng, Tháo trong chương trình, cặp nhau cuối năm. Tháo Quân, thần quen như nghệ sĩ nhân dân Quốc khánh, nghệ sĩ dân dân, tự lông, nghệ sĩ yêu thú, trí chung, nghệ sĩ yêu thú quan thắng, Ngệ sĩ Vân Dung và Ngệ sĩ Trưng Rồi, đây đều là những ngệ sĩ thường xuyên góc mặt trong rất nhiều chương trình bộ phim của đại truyền hình Việt Nam, đặc biệt là trên kênh VTV 3.",
+  "segments": [
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.4,
+      "text": "Ý tưởng cuộc hệ xuất hiện, xuyên xuất chương trình, trong đó nổi bật là cuộc hệ với Tháo Quân."
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0002",
+      "start_seconds": 8.4,
+      "end_seconds": 13.6,
+      "text": "Chương trình có sự xuất hiện của Giảng, Tháo trong chương trình, cặp nhau cuối năm."
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0003",
+      "start_seconds": 13.6,
+      "end_seconds": 25.0,
+      "text": "Tháo Quân, thần quen như nghệ sĩ nhân dân Quốc khánh, nghệ sĩ dân dân, tự lông, nghệ sĩ yêu thú, trí chung, nghệ sĩ yêu thú quan thắng,"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0004",
+      "start_seconds": 25.0,
+      "end_seconds": 45.0,
+      "text": "Ngệ sĩ Vân Dung và Ngệ sĩ Trưng Rồi, đây đều là những ngệ sĩ thường xuyên góc mặt trong rất nhiều chương trình bộ phim của đại truyền hình Việt Nam, đặc biệt là trên kênh VTV 3."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.926
+  }
+}

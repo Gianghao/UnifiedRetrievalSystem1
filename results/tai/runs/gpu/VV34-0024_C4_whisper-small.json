@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0024",
+  "source_file": "VV34-0024_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "0b9ba5a9afbb664351a61c8e52395efbdb63034b6651b321ba168468b9567c67",
+  "original_source_sha256": "db8cd1548de326ed90b7253cb93b85c4d8064385aaae5bf1a01603398e14e440",
+  "condition": "C4",
+  "duration_seconds": 50.4,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Viên trí, anh còn có khoảng tới gian ghì ngơi sau trận đánh, và này cũng lo chuyện vợ con đi em ạ, đừng kén trọng dế cho rùm ra. Mẹ lo cho em lắm, cứ mỗi lần súng ở Hàm Thông, là mẹ lại thơ dài. Chết chữa, anh từng đau khổ với tình, vậy mà anh muốn tôi yên uống sao? Anh muốn có đứa nhóc thắc lương cho mẹ, cục thần chưa? Anh chơi trong mình sự chối bỏ và sự chất nhận đến đau lòng? Anh viết thư cho tôi thật dài. Tôi nào tìm lại nhận được là thư giấy cộng như vậy. Thời đó, người ta có nghĩa có tình hay nợ quảng đi nội khác cao cho thư của người lính. Anh bảo chơi nó mách được nghĩa ở quảng bên một vài ngày để cùng cố cho anh em vào bê sâu. Anh đi tìm chị tâm, trời cũng có mắt nên mách anh thìm ra lối của chị tâm.",
+  "segments": [
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 5.04,
+      "text": "Viên trí, anh còn có khoảng tới gian ghì ngơi sau trận đánh,"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0002",
+      "start_seconds": 5.04,
+      "end_seconds": 10.2,
+      "text": "và này cũng lo chuyện vợ con đi em ạ, đừng kén trọng dế cho rùm ra."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0003",
+      "start_seconds": 10.2,
+      "end_seconds": 15.0,
+      "text": "Mẹ lo cho em lắm, cứ mỗi lần súng ở Hàm Thông, là mẹ lại thơ dài."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0004",
+      "start_seconds": 15.0,
+      "end_seconds": 20.12,
+      "text": "Chết chữa, anh từng đau khổ với tình, vậy mà anh muốn tôi yên uống sao?"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0005",
+      "start_seconds": 20.12,
+      "end_seconds": 24.08,
+      "text": "Anh muốn có đứa nhóc thắc lương cho mẹ, cục thần chưa?"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0006",
+      "start_seconds": 24.08,
+      "end_seconds": 27.28,
+      "text": "Anh chơi trong mình sự chối bỏ và sự chất nhận đến đau lòng?"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0007",
+      "start_seconds": 27.28,
+      "end_seconds": 29.6,
+      "text": "Anh viết thư cho tôi thật dài."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0008",
+      "start_seconds": 29.6,
+      "end_seconds": 33.6,
+      "text": "Tôi nào tìm lại nhận được là thư giấy cộng như vậy."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0009",
+      "start_seconds": 33.6,
+      "end_seconds": 38.6,
+      "text": "Thời đó, người ta có nghĩa có tình hay nợ quảng đi nội khác cao cho thư của người lính."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0010",
+      "start_seconds": 38.6,
+      "end_seconds": 44.6,
+      "text": "Anh bảo chơi nó mách được nghĩa ở quảng bên một vài ngày để cùng cố cho anh em vào bê sâu."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0011",
+      "start_seconds": 44.6,
+      "end_seconds": 50.4,
+      "text": "Anh đi tìm chị tâm, trời cũng có mắt nên mách anh thìm ra lối của chị tâm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.354
+  }
+}

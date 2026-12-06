@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0016",
+  "source_file": "VV34-0016_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "bcc172529ea59328ed663c73457a196c9bf191b3dd6d08692e4e9e0037e24925",
+  "original_source_sha256": "4b20164bc170634645f9b813a1d55ed1c31c9e9eef19cdb06e443df20a0b0280",
+  "condition": "C0",
+  "duration_seconds": 56.58,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Ngứa được mối từ chào thanh, khốn gài nâu lông của anh chi nhó sắc, chậu ngoài thay thủ hoang thi, tui nội cỏ la lầm chi, đi rôi hạp chỗ bác khó thần đấy và chào thanh cùng nghe chữ, về đa mê chậu vần trước ở cử, còn đi đam đông xa được, chậu còn thích được phòng em, lại hãy bông em trái, nợ chóng biệt để ông hạp mất chậu nào. Cũng ra mùa gật đầu miệng cười, tái thong, thái mò đến giấy đàn và người ngôi, khánh góc đã sụm xịt bên nóng sầm, mởi con bò và liên dím mắt ngùa bọt mẹ thuộc cá thăn tù. Tiền đàn bầu rèo bắt tay đến cháu lơi cá của nóng sầm, để thanh chưa hiểu thầu như là lơi cá. Những hai mắt của bè liên dím, bè là nghe tiền đa nóng sầm nhưng người ngôi thành bè thanh mặc luôn bị trời cháu từng lơi cá của nóng sầm.",
+  "segments": [
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 27.0,
+      "text": "Ngứa được mối từ chào thanh, khốn gài nâu lông của anh chi nhó sắc, chậu ngoài thay thủ hoang thi, tui nội cỏ la lầm chi, đi rôi hạp chỗ bác khó thần đấy và chào thanh cùng nghe chữ, về đa mê chậu vần trước ở cử, còn đi đam đông xa được, chậu còn thích được phòng em, lại hãy bông em trái, nợ chóng biệt để ông hạp mất chậu nào."
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0002",
+      "start_seconds": 27.0,
+      "end_seconds": 33.0,
+      "text": "Cũng ra mùa gật đầu miệng cười, tái thong, thái mò đến giấy đàn và người ngôi,"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0003",
+      "start_seconds": 33.0,
+      "end_seconds": 40.0,
+      "text": "khánh góc đã sụm xịt bên nóng sầm, mởi con bò và liên dím mắt ngùa bọt mẹ thuộc cá thăn tù."
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0004",
+      "start_seconds": 40.0,
+      "end_seconds": 47.0,
+      "text": "Tiền đàn bầu rèo bắt tay đến cháu lơi cá của nóng sầm, để thanh chưa hiểu thầu như là lơi cá."
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0005",
+      "start_seconds": 47.0,
+      "end_seconds": 56.0,
+      "text": "Những hai mắt của bè liên dím, bè là nghe tiền đa nóng sầm nhưng người ngôi thành bè thanh mặc luôn bị trời cháu từng lơi cá của nóng sầm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.807
+  }
+}

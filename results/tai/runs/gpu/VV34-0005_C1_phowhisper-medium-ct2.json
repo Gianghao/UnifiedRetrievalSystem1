@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0005",
+  "source_file": "VV34-0005_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "e0f87752a551079c031481c570a0ea0df91cdad790af4893cb9bdca39cb4105f",
+  "original_source_sha256": "48afb42e4c8003721e48572a05da8f6d90acca61ad299787a3da9e4c79c26109",
+  "condition": "C1",
+  "duration_seconds": 61.2,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "các tác phẩm trong tuần thu vẽ trên ngôi nhà mơ ước hồng năm hai nghìn không trăm mười sáu chủ đề mâu thuỵ sẽ nhả khúc của học sinh trường tiểu học vũ quốc khải thật sự đa dạng về màu sắc và hình thức thể hiện có em chọn thước vẽ giản dị chỉ một nồi cơm mẹ giàu gợi lên giường mát hạnh phúc của gia đình có em lại khắc họa dòng sông đô lệnh tại trường nước trong xanh hai bên bờ rờ bồng cây một mơ ước với mặt trời sạch đẹp những vẽ hồ nhi này phản kháng ra phản ánh cảm. khát vọng chân thành của trẻ thơ về một đô thị xanh an toàn bảnh phục ở trường trường tục học vốn quốc khái nữ nghệ sĩ nguyễn thị chí hường cho biết buổi giao lưu nghệ thuật quốc tế là cơ hội kỳ bầu để học sinh hoang liệt được tiếp xúc trực tiếp với những tên tuổi lớn của hội họ hòa và âm nhạc việt nam cũng như thế giới bình để ông chỉ đả dị các em được mở rộng tầm nhìn nuôi dạng tình yêu nghệ thuật và còn góp phần giáo dục các em tình yêu thương chờ đời. và quyền lợi.",
+  "segments": [
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "các tác phẩm trong tuần thu vẽ trên ngôi nhà mơ ước hồng năm hai nghìn không trăm mười sáu chủ đề mâu thuỵ sẽ nhả khúc của học sinh trường tiểu học vũ quốc khải thật sự đa dạng về màu sắc và hình thức thể hiện có em chọn thước vẽ giản dị chỉ một nồi cơm mẹ giàu gợi lên giường mát hạnh phúc của gia đình có em lại khắc họa dòng sông đô lệnh tại trường nước trong xanh hai bên bờ rờ bồng cây một mơ ước với mặt trời sạch đẹp những vẽ hồ nhi này phản kháng ra phản ánh cảm."
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "khát vọng chân thành của trẻ thơ về một đô thị xanh an toàn bảnh phục ở trường trường tục học vốn quốc khái nữ nghệ sĩ nguyễn thị chí hường cho biết buổi giao lưu nghệ thuật quốc tế là cơ hội kỳ bầu để học sinh hoang liệt được tiếp xúc trực tiếp với những tên tuổi lớn của hội họ hòa và âm nhạc việt nam cũng như thế giới bình để ông chỉ đả dị các em được mở rộng tầm nhìn nuôi dạng tình yêu nghệ thuật và còn góp phần giáo dục các em tình yêu thương chờ đời."
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 61.2,
+      "text": "và quyền lợi."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 6.455
+  }
+}

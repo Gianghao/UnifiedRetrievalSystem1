@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0148",
+  "source_file": "VV34-0148_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "a7ae6ad86c9e6289ec873a3ab8b047fed9d4b66ddbbaeadfa8db61bc6b9935b7",
+  "original_source_sha256": "c6606e144dd34569959b65376faef68b89b6b1ced2b07216ff00648dbb392fc9",
+  "condition": "C0",
+  "duration_seconds": 47.3,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Lạng lọc, cái lạng quê lợi lói, bám quanh viên núi Châm, ma lạng, trước, đội mới diễn ra càng giữ rội hơn được xem là điểm nóng, với những biến động, xung đột, sai lầm, đầy, thách thức, cam go của công, của cải cách ruộng đất, cùng với những biến chứng của căn bệnh quan liêu, cửa quyền, gây bề kết cánh của một số người nhân danh đạng, lợi dụng y tín của đạng, của tập hệ, để mưu cầu danh lợi riêng cho chính mình, với những ban tính thanh chừng lẫn nhau giữa các chi phái dòng họ để tranh dành quyền lợi, mâm trên mâm dưới cho dòng họ, người thân và gia đình đã khiến cho cuộc sống của người dân nơi đây cao khốn khổ hơn rơi vào bi kịch.",
+  "segments": [
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.0,
+      "text": "Lạng lọc, cái lạng quê lợi lói, bám quanh viên núi Châm, ma lạng, trước, đội mới diễn ra"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0002",
+      "start_seconds": 8.0,
+      "end_seconds": 15.0,
+      "text": "càng giữ rội hơn được xem là điểm nóng, với những biến động, xung đột, sai lầm, đầy, thách thức,"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0003",
+      "start_seconds": 15.0,
+      "end_seconds": 22.0,
+      "text": "cam go của công, của cải cách ruộng đất, cùng với những biến chứng của căn bệnh quan liêu, cửa quyền,"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0004",
+      "start_seconds": 22.0,
+      "end_seconds": 28.0,
+      "text": "gây bề kết cánh của một số người nhân danh đạng, lợi dụng y tín của đạng, của tập hệ,"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0005",
+      "start_seconds": 28.0,
+      "end_seconds": 36.0,
+      "text": "để mưu cầu danh lợi riêng cho chính mình, với những ban tính thanh chừng lẫn nhau giữa các chi phái dòng họ"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0006",
+      "start_seconds": 36.0,
+      "end_seconds": 44.0,
+      "text": "để tranh dành quyền lợi, mâm trên mâm dưới cho dòng họ, người thân và gia đình đã khiến cho cuộc sống của người dân nơi"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0007",
+      "start_seconds": 44.0,
+      "end_seconds": 47.0,
+      "text": "đây cao khốn khổ hơn rơi vào bi kịch."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 2.95
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0066",
+  "source_file": "VV34-0066_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "4a1dbe38bc671db7ca07911dd4e621f51a17ab051cebfdae1ff079007f9902a3",
+  "original_source_sha256": "f1fb183ee24af85e1dc9a7c49e487fe0aa6d4f8699e28959e29f606161829376",
+  "condition": "C3",
+  "duration_seconds": 53.1,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Chúng tôi bắt đầu tìm được rất nhiều phân hữu cơ và ấp dưới nhọc vọt của Israel. Anh biết đấy, nắng mệt chung, trái thịt ra, nếu không có cơn mạc thì không chịu nổi. Nhưng cái quan trọng rất là niềm tin, tra bảo nhau, người khác làm được thì mình cũng làm được, dân nghệ, mì vốn, chiếc thương chịu khó mè. Đó là nhân tự hào của cả vùng hay người ta chẳng trả làm việc làm cho hơn 200 đông địa phương, Chỉ hiểu ra bà con dân tộc chủ số, từ chỗ không biết chữ, rồi bà con đã biết được trị thoại thông minh để theo dõi lịch chăm sóc cây, cho là không chỉ làm kinh tế, mà còn muốn thay đổi tươi duy làm nghề cho bà con, đừng sợ cực, đất nghệ chiếu bao giờ ưu đãi ai một cách sẽ dàn, nhưng nếu bà đủ kiếp chỉ, đất sẽ không phụ công người, đừng hỏi là cơ hội ở mô, cơ hội nằm ngay dưới bàn chân và trong cuối óc của mình mà thôi.",
+  "segments": [
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.36,
+      "text": "Chúng tôi bắt đầu tìm được rất nhiều phân hữu cơ và ấp dưới nhọc vọt của Israel."
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0002",
+      "start_seconds": 8.36,
+      "end_seconds": 13.48,
+      "text": "Anh biết đấy, nắng mệt chung, trái thịt ra, nếu không có cơn mạc thì không chịu nổi."
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0003",
+      "start_seconds": 13.48,
+      "end_seconds": 18.36,
+      "text": "Nhưng cái quan trọng rất là niềm tin, tra bảo nhau, người khác làm được thì mình cũng làm được,"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0004",
+      "start_seconds": 18.36,
+      "end_seconds": 20.72,
+      "text": "dân nghệ, mì vốn, chiếc thương chịu khó mè."
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0005",
+      "start_seconds": 20.72,
+      "end_seconds": 26.6,
+      "text": "Đó là nhân tự hào của cả vùng hay người ta chẳng trả làm việc làm cho hơn 200 đông địa phương,"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0006",
+      "start_seconds": 26.6,
+      "end_seconds": 52.1,
+      "text": "Chỉ hiểu ra bà con dân tộc chủ số, từ chỗ không biết chữ, rồi bà con đã biết được trị thoại thông minh để theo dõi lịch chăm sóc cây, cho là không chỉ làm kinh tế, mà còn muốn thay đổi tươi duy làm nghề cho bà con, đừng sợ cực, đất nghệ chiếu bao giờ ưu đãi ai một cách sẽ dàn, nhưng nếu bà đủ kiếp chỉ, đất sẽ không phụ công người, đừng hỏi là cơ hội ở mô, cơ hội nằm ngay dưới bàn chân và trong cuối óc của mình mà thôi."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.096
+  }
+}

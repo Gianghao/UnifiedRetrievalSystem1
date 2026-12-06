@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0066",
+  "source_file": "VV34-0066_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "175b280afb761a0784fa816ba1a38d15762a95c92904992e9a0554536a4b3eeb",
+  "original_source_sha256": "f1fb183ee24af85e1dc9a7c49e487fe0aa6d4f8699e28959e29f606161829376",
+  "condition": "C2",
+  "duration_seconds": 53.1,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "BẠN SẼ CÓ MỘT SỐ CƠ BẢN VỀ QUỐC TẾ MÌNH HỌC TẬP GIÚP CHO EM NGHỈ CƠN MƯA CÁI QUAN TRỌNG NHẤT VỀ NIỀM TIN BẢO NHAU NGƯỜI KHÁC LÀM ĐƯỢC THÌ MÌNH CŨNG LÀM ĐƯỢC DÂN MẸ MÌNH MỚI NÀY CẢM ƠN BẠN TRAI VIỆC LÀM CHO NGƯỜI KHÁC TRONG LAO ĐỘNG TỐT HƠN MÌNH CÓ DÂN TỘC THÌ CŨNG KHÔNG BIẾT CHỮ ĐƯỜNG TRANG BỊ KỸ THUẬT QUÁ NÔN NUÔI GIỮA HAI CÂY CHO NỀN KINH TẾ MÀ CÒN THAY ĐỔI TƯ DUY LÀ NGHỀ CHO BÀ CON ĐỪNG TÍCH CỰC VÀ ĐẤT ĐAI CHƯA BAO GIỜ ƯU ĐÃI RA MỘT CÁCH DỄ DÀNG NHƯNG NẾU BẠN KIÊN TRÌ ĐẤT SẼ KHÔNG PHẢI CON NGƯỜI ĐỪNG HỎI MỘT CƠ HỘI Ở NƠI CƠ HỘI NÀO HƠN MỘT TRĂM NGƯỜI TRONG PHỐ TÔI",
+  "segments": [
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0001",
+      "start_seconds": 0.04,
+      "end_seconds": 2.6,
+      "text": "BẠN SẼ CÓ MỘT"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0002",
+      "start_seconds": 4.64,
+      "end_seconds": 8.36,
+      "text": "SỐ CƠ BẢN VỀ QUỐC TẾ MÌNH HỌC TẬP GIÚP CHO EM"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0003",
+      "start_seconds": 9.72,
+      "end_seconds": 10.76,
+      "text": "NGHỈ CƠN MƯA"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0004",
+      "start_seconds": 13.72,
+      "end_seconds": 19.44,
+      "text": "CÁI QUAN TRỌNG NHẤT VỀ NIỀM TIN BẢO NHAU NGƯỜI KHÁC LÀM ĐƯỢC THÌ MÌNH CŨNG LÀM ĐƯỢC DÂN MẸ MÌNH"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0005",
+      "start_seconds": 20.08,
+      "end_seconds": 20.88,
+      "text": "MỚI NÀY"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0006",
+      "start_seconds": 22.04,
+      "end_seconds": 26.72,
+      "text": "CẢM ƠN BẠN TRAI VIỆC LÀM CHO NGƯỜI KHÁC TRONG LAO ĐỘNG TỐT HƠN"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0007",
+      "start_seconds": 27.24,
+      "end_seconds": 28.36,
+      "text": "MÌNH CÓ DÂN TỘC"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0008",
+      "start_seconds": 28.92,
+      "end_seconds": 44.0,
+      "text": "THÌ CŨNG KHÔNG BIẾT CHỮ ĐƯỜNG TRANG BỊ KỸ THUẬT QUÁ NÔN NUÔI GIỮA HAI CÂY CHO NỀN KINH TẾ MÀ CÒN THAY ĐỔI TƯ DUY LÀ NGHỀ CHO BÀ CON ĐỪNG TÍCH CỰC VÀ ĐẤT ĐAI CHƯA BAO GIỜ ƯU ĐÃI RA MỘT CÁCH DỄ DÀNG NHƯNG NẾU BẠN"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0009",
+      "start_seconds": 44.0,
+      "end_seconds": 51.08,
+      "text": "KIÊN TRÌ ĐẤT SẼ KHÔNG PHẢI CON NGƯỜI ĐỪNG HỎI MỘT CƠ HỘI Ở NƠI CƠ HỘI NÀO HƠN MỘT TRĂM NGƯỜI TRONG PHỐ"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0010",
+      "start_seconds": 51.56,
+      "end_seconds": 52.16,
+      "text": "TÔI"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 1.584
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0053",
+  "source_file": "VV34-0053_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "5a7e5f49fa8337d08403cd434e98ebfef3cad12af83d094d9670893e9f72fdea",
+  "original_source_sha256": "42df897a84bebad906eb57274e2435e69d6ecd079d8f17bb1f05f579815bc1d8",
+  "condition": "C1",
+  "duration_seconds": 80.2735,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "ngọc theo lối đền thượng hàng ngàn người dân từ khắp mọi miền tổ cũng đã bắt đầu được về với mọi năm các công tác tổ chức năm nay gây điện mới trong việc phân luồng và giúp thực tế thảo hiểu người dân kỷ niệm lịch sử mười tám là vua hùng chúng tôi gặp bác lớn tuổi tên là hùng người dân gốc việt trì đã ủng hộ con cháu chuẩn bị mâm lễ bác chia sẻ dù lễ dâng nên đầu tiên phải tự tay mình chuẩn bị thì mới thành chân nhà tôi có bánh chưng. đã bánh rầy vì tờ mờ sáng đã làm cẩn thận vài ca cụ mới trứng sau làm phần một năm sau bác hùng vừa nói vừa chỉ tay về để những gian hàng trên sản phẩm địa phương anh xem những cái nán chạy kia đều được dựng bằng cha bưng già chắc chắn và mộc mạc đúng chất vùng trung du cây bương quê tôi nó tràn ra như sức sống của người việt mình vậy hoa phú thọ không chỉ gọi lễ hội mà còn những đêm bát xoan bên mái đinh cổ bát xoan. di sản văn hóa phi vật thể cần bảo vệ khẩn cấp của nhân loại rồi đây đã hồi sinh mạnh mẽ các vùng xoăn gốc như an thái vùng đức khác không bao giờ dứt những em nhỏ mười tuổi đã có thể uốn tay nhịp chân thuần thục những điểm cách.",
+  "segments": [
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "ngọc theo lối đền thượng hàng ngàn người dân từ khắp mọi miền tổ cũng đã bắt đầu được về với mọi năm các công tác tổ chức năm nay gây điện mới trong việc phân luồng và giúp thực tế thảo hiểu người dân kỷ niệm lịch sử mười tám là vua hùng chúng tôi gặp bác lớn tuổi tên là hùng người dân gốc việt trì đã ủng hộ con cháu chuẩn bị mâm lễ bác chia sẻ dù lễ dâng nên đầu tiên phải tự tay mình chuẩn bị thì mới thành chân nhà tôi có bánh chưng."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "đã bánh rầy vì tờ mờ sáng đã làm cẩn thận vài ca cụ mới trứng sau làm phần một năm sau bác hùng vừa nói vừa chỉ tay về để những gian hàng trên sản phẩm địa phương anh xem những cái nán chạy kia đều được dựng bằng cha bưng già chắc chắn và mộc mạc đúng chất vùng trung du cây bương quê tôi nó tràn ra như sức sống của người việt mình vậy hoa phú thọ không chỉ gọi lễ hội mà còn những đêm bát xoan bên mái đinh cổ bát xoan."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 80.27,
+      "text": "di sản văn hóa phi vật thể cần bảo vệ khẩn cấp của nhân loại rồi đây đã hồi sinh mạnh mẽ các vùng xoăn gốc như an thái vùng đức khác không bao giờ dứt những em nhỏ mười tuổi đã có thể uốn tay nhịp chân thuần thục những điểm cách."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 7.539
+  }
+}

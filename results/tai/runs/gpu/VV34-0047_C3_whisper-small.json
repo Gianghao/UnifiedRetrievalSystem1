@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0047",
+  "source_file": "VV34-0047_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "e15c8180b4fa6b9e0180bc4345aeb9efbfb59a4bef9ef0e9e8014fa139261822",
+  "original_source_sha256": "50f1e3d777f8805aff9e27a71e539cc49c2ffa37966963d534ea1e270184ff06",
+  "condition": "C3",
+  "duration_seconds": 54.24,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Đó là điều em chân trọ nhất, nhưng nếu cứ giữ khư khư cách khác cũ, em rằng các bạn cùng trang lứa sẽ khó tiếp nhận. Tâm phố lại trên nền nhạc Lofi để tạo cảm giác vần gũy chi một chút, nhưng phần luyến lấy khi thuật vang vren nền nãy thì em tuyệt đối giữ đúng chuẩn mực của các cũ chuyển lại. Vong, em muốn chứng minh rằng quân họ có thể sống trong tay nghe của người trẻ hàng ngày, chứ không chỉ ở trên sân khấu hội hè. Lúc đầu các cụ cũng hơi ngạc nhiên, có cụ con bảo, sau lại đưa tính chống, tiếng đàn lã lẫm thế này vào. Nhưng khi nghe kỹ, thế em vẫn giữ được cái tình của quân họ, các cụ là ủng hộ. Tại làng siềm, mọi người bây giờ cũng còi mở hết nhiều, quân họ là tình người, tình đất. Dù đi đâu, thích cạnh người ta tụ hợp đông đảo, em lại nhớ về tiếng khác giữa các viên Anh, Liên trị quyên mình.",
+  "segments": [
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 10.0,
+      "text": "Đó là điều em chân trọ nhất, nhưng nếu cứ giữ khư khư cách khác cũ, em rằng các bạn cùng trang lứa sẽ khó tiếp nhận."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0002",
+      "start_seconds": 10.0,
+      "end_seconds": 22.0,
+      "text": "Tâm phố lại trên nền nhạc Lofi để tạo cảm giác vần gũy chi một chút, nhưng phần luyến lấy khi thuật vang vren nền nãy thì em tuyệt đối giữ đúng chuẩn mực của các cũ chuyển lại."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0003",
+      "start_seconds": 22.0,
+      "end_seconds": 31.5,
+      "text": "Vong, em muốn chứng minh rằng quân họ có thể sống trong tay nghe của người trẻ hàng ngày, chứ không chỉ ở trên sân khấu hội hè."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0004",
+      "start_seconds": 31.5,
+      "end_seconds": 37.86,
+      "text": "Lúc đầu các cụ cũng hơi ngạc nhiên, có cụ con bảo, sau lại đưa tính chống, tiếng đàn lã lẫm thế này vào."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0005",
+      "start_seconds": 37.86,
+      "end_seconds": 42.76,
+      "text": "Nhưng khi nghe kỹ, thế em vẫn giữ được cái tình của quân họ, các cụ là ủng hộ."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0006",
+      "start_seconds": 42.76,
+      "end_seconds": 48.04,
+      "text": "Tại làng siềm, mọi người bây giờ cũng còi mở hết nhiều, quân họ là tình người, tình đất."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0007",
+      "start_seconds": 48.04,
+      "end_seconds": 54.04,
+      "text": "Dù đi đâu, thích cạnh người ta tụ hợp đông đảo, em lại nhớ về tiếng khác giữa các viên Anh, Liên trị quyên mình."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.07
+  }
+}

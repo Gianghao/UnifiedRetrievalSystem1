@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0016",
+  "source_file": "VV34-0016_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "29a97014c7e70ec1a73e2c3eb7a47dc896cbaee145c89501271a61cbc999c817",
+  "original_source_sha256": "4b20164bc170634645f9b813a1d55ed1c31c9e9eef19cdb06e443df20a0b0280",
+  "condition": "C3",
+  "duration_seconds": 56.58,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "NƯỚC MÔI TRƯỜNG THANH CON GÁI ĐẦU LÒNG CỦA ANH CHỊ NHO XANH CHÁU NGOẠI THẦY TÚ VÀO THÌ TÔI NÓI CÓ LÀ LÀM CHI ĐỂ RỒI HÁT CHO BÀ CON Ở ĐÂY VÀ CHÁU THANH CÙNG NGHE CHỨ VẬY RA MẸ CHÁU VẪN CHƯA Ở THỬ CÒN ĐI LÀM ĐỒNG XA ĐƯỢC CHỨ CHÁU CÓ THÍCH ĐƯỢC BỒNG EM LẠI HAY BÔNG EM TRAI NÓI CHO ÔNG BIẾT ĐỂ ÔNG HÁT MỪNG CHÁU NÀO ÔNG GIÀ MÙ GẬT ĐẦU MIẾNG CƯỜI HAY THÒ TAY BÒ LÊN DÂY ĐÀN MỖI NGƯỜI NGỒI QUANH GỐC ĐA SÚNG XỊT BÊN ÔNG SẬP MẤY CON BÒ VẪN RÌNH RIM MẤT NGỦ BỌT NGHẸT THUỐC TAN AN TÙNG TIẾNG ĐÀN BẦU BẮT TAY LÊN THEO LỜI CA CỦA ÔNG SẬP TRẺ THANH CHƯA HIỂU THẤU NGHĨA LỜI CA NHƯNG HAI MẮT CỦA BÉ LIN DIM ĐỂ LẮNG NGHE TIẾNG ĐÀN ÔNG SẬP NHỮNG NGƯỜI NGỒI CẠNH BÉ THANH MẶC LUÔN BIẾT ĐƯỢC THEO TỪNG LỜI CA ÔM SẬP",
+  "segments": [
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.6,
+      "text": "NƯỚC"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0002",
+      "start_seconds": 2.4,
+      "end_seconds": 14.4,
+      "text": "MÔI TRƯỜNG THANH CON GÁI ĐẦU LÒNG CỦA ANH CHỊ NHO XANH CHÁU NGOẠI THẦY TÚ VÀO THÌ TÔI NÓI CÓ LÀ LÀM CHI ĐỂ RỒI HÁT CHO BÀ CON Ở ĐÂY VÀ CHÁU THANH CÙNG NGHE CHỨ"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0003",
+      "start_seconds": 14.92,
+      "end_seconds": 26.8,
+      "text": "VẬY RA MẸ CHÁU VẪN CHƯA Ở THỬ CÒN ĐI LÀM ĐỒNG XA ĐƯỢC CHỨ CHÁU CÓ THÍCH ĐƯỢC BỒNG EM LẠI HAY BÔNG EM TRAI NÓI CHO ÔNG BIẾT ĐỂ ÔNG HÁT MỪNG CHÁU NÀO"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0004",
+      "start_seconds": 27.64,
+      "end_seconds": 42.64,
+      "text": "ÔNG GIÀ MÙ GẬT ĐẦU MIẾNG CƯỜI HAY THÒ TAY BÒ LÊN DÂY ĐÀN MỖI NGƯỜI NGỒI QUANH GỐC ĐA SÚNG XỊT BÊN ÔNG SẬP MẤY CON BÒ VẪN RÌNH RIM MẤT NGỦ BỌT NGHẸT THUỐC TAN AN TÙNG TIẾNG ĐÀN BẦU BẮT TAY LÊN THEO LỜI"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0005",
+      "start_seconds": 42.64,
+      "end_seconds": 55.68,
+      "text": "CA CỦA ÔNG SẬP TRẺ THANH CHƯA HIỂU THẤU NGHĨA LỜI CA NHƯNG HAI MẮT CỦA BÉ LIN DIM ĐỂ LẮNG NGHE TIẾNG ĐÀN ÔNG SẬP NHỮNG NGƯỜI NGỒI CẠNH BÉ THANH MẶC LUÔN BIẾT ĐƯỢC THEO TỪNG LỜI CA ÔM SẬP"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 4.12
+  }
+}

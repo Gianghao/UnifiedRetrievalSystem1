@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0053",
+  "source_file": "VV34-0053_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "1513c137056450b09a78e1559a51593e28d922234c6b8eaf080d0bc69bfaaf49",
+  "original_source_sha256": "42df897a84bebad906eb57274e2435e69d6ecd079d8f17bb1f05f579815bc1d8",
+  "condition": "C0",
+  "duration_seconds": 80.2735,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "dọc theo lối đền thượng hàng ngàn người dân từ khắp mọi miền tổ quốc đã bắt đầu được về khác với mọi năm các công tác tổ chức năm nay có nhiều điểm mới trong việc phân luồng và dụng thực thể ảo để người dân tìm hiểu lịch sử 18 đời vô hùng chúng ta gặp bác lớn tuổi tên là Hùng một người dân gốc Việt chỉ đang muốn con cháu chuẩn bị mâm lễ bác chia sẻ đủ lễ dâng lên tổ tự tay mình chuẩn bị thì mới hành tâm nhà tôi có bánh trưng ra bánh giày từ tờ mưa sáng là cẩn thận này thì các cụ mới chứng cho lòng thành một con cháu bác Hùng vừa nói và chỉ tay về kế những gian hàng chưng mà sản phẩm địa phương anh xem những cái lán chạy kia đều được dựng bằng cha bưng già chắc chắn và mộc mạc đứng chất vùng trung du cây bương quê tôi nó dạ dài như sức sống của mình vậy văn hóa phú thọ không chỉ có lễ hội mà còn những đêm hát xoan bên máy đình cổ hát xoan di sản văn hóa về vật thể cần bảo vệ khẩn cấp của nhân loại ở đây là hồi sinh mạnh mẽ tại các vườn xoan gốc như An Thái, Phú Đức tiếng hát không bao giờ dứt những em nhỏ 10 tuổi đã có chân tay nhịp chân thuần tục là những điệu cách Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn",
+  "segments": [
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 9.3,
+      "text": "dọc theo lối đền thượng hàng ngàn người dân từ khắp mọi miền tổ quốc đã bắt đầu được về khác với"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0002",
+      "start_seconds": 9.3,
+      "end_seconds": 13.98,
+      "text": "mọi năm các công tác tổ chức năm nay có nhiều điểm mới trong việc phân luồng và dụng thực"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0003",
+      "start_seconds": 13.98,
+      "end_seconds": 18.72,
+      "text": "thể ảo để người dân tìm hiểu lịch sử 18 đời vô hùng chúng ta gặp bác lớn tuổi tên là Hùng"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0004",
+      "start_seconds": 18.72,
+      "end_seconds": 26.04,
+      "text": "một người dân gốc Việt chỉ đang muốn con cháu chuẩn bị mâm lễ bác chia sẻ đủ lễ dâng lên tổ"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0005",
+      "start_seconds": 26.04,
+      "end_seconds": 33.1,
+      "text": "tự tay mình chuẩn bị thì mới hành tâm nhà tôi có bánh trưng ra bánh giày từ tờ mưa sáng là cẩn"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0006",
+      "start_seconds": 33.1,
+      "end_seconds": 38.28,
+      "text": "thận này thì các cụ mới chứng cho lòng thành một con cháu bác Hùng vừa nói và chỉ tay về kế"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0007",
+      "start_seconds": 38.28,
+      "end_seconds": 44.7,
+      "text": "những gian hàng chưng mà sản phẩm địa phương anh xem những cái lán chạy kia đều được dựng bằng cha"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0008",
+      "start_seconds": 44.7,
+      "end_seconds": 52.32,
+      "text": "bưng già chắc chắn và mộc mạc đứng chất vùng trung du cây bương quê tôi nó dạ dài như sức sống của"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0009",
+      "start_seconds": 52.32,
+      "end_seconds": 60.2,
+      "text": "mình vậy văn hóa phú thọ không chỉ có lễ hội mà còn những đêm hát xoan bên máy đình cổ hát xoan"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0010",
+      "start_seconds": 60.2,
+      "end_seconds": 67.68,
+      "text": "di sản văn hóa về vật thể cần bảo vệ khẩn cấp của nhân loại ở đây là hồi sinh mạnh mẽ tại các"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0011",
+      "start_seconds": 67.68,
+      "end_seconds": 73.62,
+      "text": "vườn xoan gốc như An Thái, Phú Đức tiếng hát không bao giờ dứt những em nhỏ 10 tuổi đã có"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0012",
+      "start_seconds": 73.62,
+      "end_seconds": 76.44,
+      "text": "chân tay nhịp chân thuần tục là những điệu cách"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0013",
+      "start_seconds": 76.44,
+      "end_seconds": 80.273,
+      "text": "Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 3.964
+  }
+}

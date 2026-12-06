@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0004",
+  "source_file": "VV34-0004_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "15c735b00e7815eb5c2efaeb575cfe5b62a754281bc5ad47086f180ce54b36ba",
+  "original_source_sha256": "1fcbceec8bb64af7a8e8ab9854c979deb1ae59f6f3801dbbccca3bc4e4fdde19",
+  "condition": "C5",
+  "duration_seconds": 46.5,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "đồng bào chiến sĩ hải phòng cũng như cả người diễn hải đã đoàn kết kỷ luật siết chặt hàng ngũ cấp thành viên chỉnh lệnh của chính phủ anh ủng hộ liên hiệp quốc dân việt nam hăng hái thực hiện đời sống mới miền nam nữ hăng hái công tác tiệt giặc dốt tiệt giặc đói ăn sáng đối phó với giặc ngoại xâm đã có phong trào tập tành và rèn luyện thân thể phải vì nước kiến thiết quốc gia như thế là tốt bác nhiệt biểu dương tầng lớp nhân dân hình thú đã hăng hái thực hiện đường sáu. kết quả tương đối rõ và gia sức ủng hộ chính phủ đoàn kết theo chỉ đạo của liên hiệp quốc dân kỷ luật mùa màng khá tránh khỏi đó đê điều giữ được vững khỏi lùn hăng hái theo đời sống mỹ.",
+  "segments": [
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "đồng bào chiến sĩ hải phòng cũng như cả người diễn hải đã đoàn kết kỷ luật siết chặt hàng ngũ cấp thành viên chỉnh lệnh của chính phủ anh ủng hộ liên hiệp quốc dân việt nam hăng hái thực hiện đời sống mới miền nam nữ hăng hái công tác tiệt giặc dốt tiệt giặc đói ăn sáng đối phó với giặc ngoại xâm đã có phong trào tập tành và rèn luyện thân thể phải vì nước kiến thiết quốc gia như thế là tốt bác nhiệt biểu dương tầng lớp nhân dân hình thú đã hăng hái thực hiện đường sáu."
+    },
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 46.5,
+      "text": "kết quả tương đối rõ và gia sức ủng hộ chính phủ đoàn kết theo chỉ đạo của liên hiệp quốc dân kỷ luật mùa màng khá tránh khỏi đó đê điều giữ được vững khỏi lùn hăng hái theo đời sống mỹ."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 4.286
+  }
+}

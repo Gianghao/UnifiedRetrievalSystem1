@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0053",
+  "source_file": "VV34-0053_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "75774594915fe39533c43d3f8b3ba7a01fbe334f8ae71deddb787773ead8be82",
+  "original_source_sha256": "42df897a84bebad906eb57274e2435e69d6ecd079d8f17bb1f05f579815bc1d8",
+  "condition": "C2",
+  "duration_seconds": 80.2735,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "GIỜ THEO LỐI ĐỀN THƯỢNG HÀNG NGÀN NGƯỜI DÂN TỪ KHẮP MỌI MIỀN ĐẤT CŨNG ĐÃ BẮT ĐẦU ĐỔ VỀ MỌI NĂM CÔNG TÁC TỔ CHỨC NĂM NAY HUYỆN MỚI TRONG VIỆC PHÂN LUỒNG VÀ ĐƯỢC THỰC TẾ LÀ NĂM NGÀY TÔI GẶP BÁC LỚN TUỔI NHƯ LÀ HỒNG SƠN VIỆT TRÌ CON CHÁU CHUẨN BỊ NĂM LỄ CHIA SẺ RỒI LỄ DÂNG TRÊN CÁNH TAY MÌNH CHUẨN BỊ DÀNH VÀO BÁNH CHƯNG XE BÁNH BÈ CỜ NGÀY SÁNG NGÀY MÙNG BA CỤ MỚI CHÍNH LÀ THẦY CỦA CON CHÁU CÙNG NÓI VỪA CHỈ TAY VỀ ĐỂ NHỮNG CAN ĐẢM TRÊN SẢN XUẤT ĐỊA PHƯƠNG XEM NHỮNG CÁI TRẠI KIA ĐỀU ĐƯỢC ĐỰNG BẰNG CHA ÔNG GIÀ TRẮNG TOÀN BỘ BẢN ĐỒ TRUNG DU CÂY VƯƠNG QUÊ TÔI CẢ DA GIÚP CHÁU MỘT NGƯỜI VIỆT MÌNH HOÀNG PHÚ THỌ KHÔNG CHỈ GỌI LỄ HỘI CÒN NHỮNG ĐÊM HÁT XOAN MINH MÁNH KHÓ CHỊU ĐẶC XOAN DI SẢN VĂN HÓA VÀ ĐẶC BIỆT LÀ BỆNH TẬT NHÂN LOẠI NHÌN THẤY HỒI SINH MẠNH MẼ TỪ TRONG GÓC ĐI ĂN THÁI BÌNH KHÔNG BAO GIỜ EM ĐÃ CUỐN TAY CHÂN THÀNH NHỮNG ĐỊA KHÁC",
+  "segments": [
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0001",
+      "start_seconds": 0.04,
+      "end_seconds": 0.64,
+      "text": "GIỜ"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0002",
+      "start_seconds": 3.52,
+      "end_seconds": 8.4,
+      "text": "THEO LỐI ĐỀN THƯỢNG HÀNG NGÀN NGƯỜI DÂN TỪ KHẮP MỌI MIỀN ĐẤT CŨNG ĐÃ BẮT ĐẦU ĐỔ VỀ"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0003",
+      "start_seconds": 8.88,
+      "end_seconds": 14.08,
+      "text": "MỌI NĂM CÔNG TÁC TỔ CHỨC NĂM NAY HUYỆN MỚI TRONG VIỆC PHÂN LUỒNG VÀ ĐƯỢC THỰC TẾ"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0004",
+      "start_seconds": 15.48,
+      "end_seconds": 18.68,
+      "text": "LÀ NĂM NGÀY TÔI GẶP BÁC LỚN TUỔI NHƯ LÀ HỒNG"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0005",
+      "start_seconds": 19.52,
+      "end_seconds": 27.72,
+      "text": "SƠN VIỆT TRÌ CON CHÁU CHUẨN BỊ NĂM LỄ CHIA SẺ RỒI LỄ DÂNG TRÊN CÁNH TAY MÌNH CHUẨN BỊ DÀNH"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0006",
+      "start_seconds": 28.88,
+      "end_seconds": 31.64,
+      "text": "VÀO BÁNH CHƯNG XE BÁNH BÈ CỜ NGÀY SÁNG"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0007",
+      "start_seconds": 32.92,
+      "end_seconds": 35.44,
+      "text": "NGÀY MÙNG BA CỤ MỚI CHÍNH LÀ THẦY CỦA CON CHÁU"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0008",
+      "start_seconds": 36.0,
+      "end_seconds": 40.16,
+      "text": "CÙNG NÓI VỪA CHỈ TAY VỀ ĐỂ NHỮNG CAN ĐẢM TRÊN SẢN XUẤT ĐỊA PHƯƠNG"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0009",
+      "start_seconds": 40.8,
+      "end_seconds": 41.4,
+      "text": "XEM"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0010",
+      "start_seconds": 41.96,
+      "end_seconds": 48.32,
+      "text": "NHỮNG CÁI TRẠI KIA ĐỀU ĐƯỢC ĐỰNG BẰNG CHA ÔNG GIÀ TRẮNG TOÀN BỘ BẢN ĐỒ TRUNG DU"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0011",
+      "start_seconds": 49.2,
+      "end_seconds": 52.88,
+      "text": "CÂY VƯƠNG QUÊ TÔI CẢ DA GIÚP CHÁU MỘT NGƯỜI VIỆT MÌNH"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0012",
+      "start_seconds": 53.6,
+      "end_seconds": 63.4,
+      "text": "HOÀNG PHÚ THỌ KHÔNG CHỈ GỌI LỄ HỘI CÒN NHỮNG ĐÊM HÁT XOAN MINH MÁNH KHÓ CHỊU ĐẶC XOAN DI SẢN VĂN HÓA VÀ ĐẶC BIỆT LÀ BỆNH TẬT NHÂN LOẠI"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0013",
+      "start_seconds": 64.24,
+      "end_seconds": 66.04,
+      "text": "NHÌN THẤY HỒI SINH MẠNH MẼ"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0014",
+      "start_seconds": 67.12,
+      "end_seconds": 69.6,
+      "text": "TỪ TRONG GÓC ĐI ĂN THÁI BÌNH"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0015",
+      "start_seconds": 70.2,
+      "end_seconds": 71.08,
+      "text": "KHÔNG BAO GIỜ"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0016",
+      "start_seconds": 71.76,
+      "end_seconds": 72.36,
+      "text": "EM"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0017",
+      "start_seconds": 72.84,
+      "end_seconds": 76.52,
+      "text": "ĐÃ CUỐN TAY CHÂN THÀNH NHỮNG ĐỊA KHÁC"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 3.631
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0008",
+  "source_file": "VV34-0008_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "c5befffc9321db9f419ee96e3cf4b1bce9a65bcb61ec172e51a9ae725271afbd",
+  "original_source_sha256": "ad5488d657b29424c777825342f7421ad9d4bbf8a680d8c3e7bca41f967176dd",
+  "condition": "C1",
+  "duration_seconds": 62.005,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Mùa đông như nền trời nhỏ nhỏ, bàn bay mỗi lúc một mộng dạc, đang cũng hứng lên, chạy vào ấm máy, không hay bỏ hay. Nhưng giường như, cả thành phố để biết những các bác phố để tạo trường, học của lửa sinh trong ngõ nghệ, nên bạn con cho đến ngày 1 đông. Khi bác phố bác xuống thì ngoài sinh đã đu nghị còn trong nhà. Ngày 1 chặt mấy hàng ghế, bác lần đợt tiếp cắt đoạn hoàn gai, gọi yên, gọi kiến an, đến đoạn chủ nhạ phỏng, người ân cận thân cắt đoạn về tình hình sạch rốt, để giống dân, rất là công nhân, nông dân tự xong hay cách bạn thành công đã có thể đuổi gì nhiều trước, công tác hiện dọc lõi, hiện dọc rốt đoạn, phương cứ sợp thế nào. Một bác mối xứ qua về chuyến bác của đoàn chính phủ toàn đi thăm và đạp phán với chính phủ Phá, trong khi nói chuyện, bác luôn khẳng định vẹn xức mạnh đợi các dân tộc, các nhỏ mọi người ra sức phản xuất, khảnh thích kiệng, nâng cao cảnh giác, sức mọi âm vụ đi kẹt thùm.",
+  "segments": [
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 12.0,
+      "text": "Mùa đông như nền trời nhỏ nhỏ, bàn bay mỗi lúc một mộng dạc, đang cũng hứng lên, chạy vào ấm máy, không hay bỏ hay."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0002",
+      "start_seconds": 12.0,
+      "end_seconds": 21.0,
+      "text": "Nhưng giường như, cả thành phố để biết những các bác phố để tạo trường, học của lửa sinh trong ngõ nghệ, nên bạn con cho đến ngày 1 đông."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0003",
+      "start_seconds": 21.0,
+      "end_seconds": 36.4,
+      "text": "Khi bác phố bác xuống thì ngoài sinh đã đu nghị còn trong nhà. Ngày 1 chặt mấy hàng ghế, bác lần đợt tiếp cắt đoạn hoàn gai, gọi yên, gọi kiến an, đến đoạn chủ nhạ phỏng, người ân cận thân cắt đoạn về tình hình sạch rốt,"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0004",
+      "start_seconds": 36.4,
+      "end_seconds": 46.28,
+      "text": "để giống dân, rất là công nhân, nông dân tự xong hay cách bạn thành công đã có thể đuổi gì nhiều trước, công tác hiện dọc lõi, hiện dọc rốt đoạn, phương cứ sợp thế nào."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0005",
+      "start_seconds": 46.28,
+      "end_seconds": 55.0,
+      "text": "Một bác mối xứ qua về chuyến bác của đoàn chính phủ toàn đi thăm và đạp phán với chính phủ Phá, trong khi nói chuyện, bác luôn khẳng định vẹn xức mạnh đợi các dân tộc,"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0006",
+      "start_seconds": 55.0,
+      "end_seconds": 60.52,
+      "text": "các nhỏ mọi người ra sức phản xuất, khảnh thích kiệng, nâng cao cảnh giác, sức mọi âm vụ đi kẹt thùm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 5.882
+  }
+}

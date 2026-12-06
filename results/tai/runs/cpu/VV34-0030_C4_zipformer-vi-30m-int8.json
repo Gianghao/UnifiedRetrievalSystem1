@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0030",
+  "source_file": "VV34-0030_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "5c9b5ab43cf2509fdcd15da0beef5e4a08c435ac87c0608766f0c6d281a5dc5b",
+  "original_source_sha256": "0d51e479b48ba6a158b5d061953f4fced35e14a739cd7f2c351fdc25642ca5dc",
+  "condition": "C4",
+  "duration_seconds": 72.48,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "VÙNG HIẾN XƯA LÀ THƯƠNG CẢ SẦM UẤT RẤT KINH KỲ THỨ NHÌ PHỔ HIẾN SỰ GIAO THOA VĂN HÓA GIỮA NGƯỜI VIỆT NGƯỜI HOA VÀ CHỦ NHẬT ĐÃ TẠO NÊN MỘT CỐT CÁCH RIÊNG BIỆT CHO NGƯỜI DÂN HƯNG YÊN CẦN CÙ KHÉO LÉO NHƯNG CŨNG RẤT TRỌNG NGHĨA ĐỊA TỈNH VĂN HÓA TRÀ NHÃN CHÈ SEN NHÃN LỒNG KHÔNG CHỈ LÀ MÓN ĂN MÀ LÀM NGHI THỨC TIẾP KHÁCH QUÝ NGƯỜI HƯNG YÊN TỰ HÀO VỀ ĐẶC SẮC CỦA QUÊ HƯƠNG MÌNH BAO NHIÊU THÌ CÓ Ý THỨC GIỮ GÌ BẤY NHIÊU HIỆN NAY HÀNG TRĂM Ô NÔNG DÂN ĐÃ ÁP DỤNG CÔNG NGHỆ VIỆT GHÉP VÀ GẮN BÓ QUY RU TRUY XUẤT NGUỒN GỐC CHO TẦNG LỚP CÂY EM KHÔNG CHỈ TIÊU THỤ TRONG NƯỚC MÀ CÒN THẾ GIỚI SANG CẢ CHÂU ÂU MỸ NHẬT BẢN BÊN CẠNH NGHỆ AN NHƯ LÀN ĐIỆU TRÀO TÀU HÁT CHỐNG QUÂN CŨNG ĐANG ĐƯỢC HỒI SINH MẠNH MẼ TẠI CÁC CÂU LẠC BỘ THANH NIÊN NHỮNG EM ĐỖ TỘC TIỂU HỌC SUNG SINH TRONG TÁM XÀI NGHI CẦU ÁCH CỔ CHÚNG TÔI TIN RẰNG NGẦM VĂN HÓA ỦNG HỘ ĐẤT ĐIỆU LINH YÊN KIỆT CHƯA BAO GIỜ CẠN CHỖ BUỔI CHIỀU VỚI DÒNG SÔNG NHƯ NHẮC NHỞ CHÚNG TA VỀ MIỀN QUÊ YÊN BÌNH NƠI MÀ GIÁ TRỊ TRUYỀN THỐNG ĐẶT LÊN HÀNG ĐẦU TRONG VÒNG TRẺ",
+  "segments": [
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0001",
+      "start_seconds": 0.04,
+      "end_seconds": 0.64,
+      "text": "VÙNG"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0002",
+      "start_seconds": 2.76,
+      "end_seconds": 8.2,
+      "text": "HIẾN XƯA LÀ THƯƠNG CẢ SẦM UẤT RẤT KINH KỲ THỨ NHÌ PHỔ HIẾN"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0003",
+      "start_seconds": 12.16,
+      "end_seconds": 20.96,
+      "text": "SỰ GIAO THOA VĂN HÓA GIỮA NGƯỜI VIỆT NGƯỜI HOA VÀ CHỦ NHẬT ĐÃ TẠO NÊN MỘT CỐT CÁCH RIÊNG BIỆT CHO NGƯỜI DÂN HƯNG YÊN CẦN CÙ KHÉO LÉO NHƯNG CŨNG RẤT TRỌNG NGHĨA"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0004",
+      "start_seconds": 21.64,
+      "end_seconds": 37.24,
+      "text": "ĐỊA TỈNH VĂN HÓA TRÀ NHÃN CHÈ SEN NHÃN LỒNG KHÔNG CHỈ LÀ MÓN ĂN MÀ LÀM NGHI THỨC TIẾP KHÁCH QUÝ NGƯỜI HƯNG YÊN TỰ HÀO VỀ ĐẶC SẮC CỦA QUÊ HƯƠNG MÌNH BAO NHIÊU THÌ CÓ Ý THỨC GIỮ GÌ BẤY NHIÊU HIỆN NAY HÀNG TRĂM Ô NÔNG DÂN ĐÃ ÁP DỤNG CÔNG NGHỆ VIỆT GHÉP VÀ GẮN BÓ QUY RU"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0005",
+      "start_seconds": 37.24,
+      "end_seconds": 46.28,
+      "text": "TRUY XUẤT NGUỒN GỐC CHO TẦNG LỚP CÂY EM KHÔNG CHỈ TIÊU THỤ TRONG NƯỚC MÀ CÒN THẾ GIỚI SANG CẢ CHÂU ÂU MỸ NHẬT BẢN BÊN CẠNH NGHỆ AN NHƯ LÀN ĐIỆU TRÀO TÀU"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0006",
+      "start_seconds": 46.92,
+      "end_seconds": 61.68,
+      "text": "HÁT CHỐNG QUÂN CŨNG ĐANG ĐƯỢC HỒI SINH MẠNH MẼ TẠI CÁC CÂU LẠC BỘ THANH NIÊN NHỮNG EM ĐỖ TỘC TIỂU HỌC SUNG SINH TRONG TÁM XÀI NGHI CẦU ÁCH CỔ CHÚNG TÔI TIN RẰNG NGẦM VĂN HÓA ỦNG HỘ ĐẤT ĐIỆU LINH YÊN KIỆT CHƯA BAO GIỜ CẠN CHỖ BUỔI CHIỀU VỚI DÒNG SÔNG"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0007",
+      "start_seconds": 63.0,
+      "end_seconds": 64.76,
+      "text": "NHƯ NHẮC NHỞ CHÚNG TA VỀ"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0008",
+      "start_seconds": 67.48,
+      "end_seconds": 72.04,
+      "text": "MIỀN QUÊ YÊN BÌNH NƠI MÀ GIÁ TRỊ TRUYỀN THỐNG ĐẶT LÊN HÀNG ĐẦU TRONG VÒNG TRẺ"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.954
+  }
+}

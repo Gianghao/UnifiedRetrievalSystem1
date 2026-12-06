@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0053",
+  "source_file": "VV34-0053_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "f030d99dcd17a26a7d56c55e879e0086376a5f9231f9f4aa41d1443b5ee39c88",
+  "original_source_sha256": "42df897a84bebad906eb57274e2435e69d6ecd079d8f17bb1f05f579815bc1d8",
+  "condition": "C5",
+  "duration_seconds": 80.2735,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "TÔI ĐỀN THƯỢNG HÀNG NGÀN NGƯỜI DÂN TỪ KHẮP MỌI MIỀN ĐÃ BẮT ĐẦU VỀ MỘT NĂM CÁC CÔNG TÁC TỔ CHỨC NĂM NAY MỚI TRONG VIỆC PHÂN LUỒNG VÀ GIÚP THỰC TẾ LÀ DÂN CHỈ CÓ LỊCH SỬ MƯỜI TÁM LÀ VÔ CÙNG BÁC LỚN TUỔI TÊN LÀ HÙNG XUÂN VIỆT TRÌ MUỐN CON CHÁU CHUẨN BỊ VÀ CHIA SẺ RỒI LỄ TÂY MÌNH CHUẨN BỊ RƠI VÀO BÁNH CHƯNG ĐE BÁNH DÈ BÌNH THƯỜNG SÁNG NGÀY CA CỤ MẤY NGÀY MỘT CON CHÁU VỪA NÓI VỪA CHỈ TAY VỀ NHỮNG GIAN HÀNG TRÊN SẢN PHẨM ĐỊA PHƯƠNG ANH XEM NHỮNG CÁI KIA ĐỀU ĐƯỢC DỰNG BẰNG CHA GIÀ CHẮN VÀ MỘNG MẠC CÙNG TRUNG DU CÂY MƯƠNG QUÊ TÔI DẠI CỦA NGƯỜI VIỆT MÌNH VẬY HOÀNG PHÚ THỌ KHÔNG CHỈ GỌI QUỐC HỘI MÀ CÒN HÁT XOAN BÁNH MÁNH KHÓC XOAN DI SẢN VĂN HÓA DÂN TỘC NHÂN LOẠI ĐÂY LÀ MẠNH MẼ CÁC VÙNG XOA GỐC NHƯ AN THÁI KHÔNG BAO GIỜ EM NHẬP NGƯỜI TA CÓ THỂ BẮT TAY CHÂN THÀNH NHỮNG ĐỊA PHƯƠNG",
+  "segments": [
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0001",
+      "start_seconds": 0.04,
+      "end_seconds": 0.64,
+      "text": "TÔI"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0002",
+      "start_seconds": 4.0,
+      "end_seconds": 8.44,
+      "text": "ĐỀN THƯỢNG HÀNG NGÀN NGƯỜI DÂN TỪ KHẮP MỌI MIỀN ĐÃ BẮT ĐẦU VỀ"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0003",
+      "start_seconds": 8.88,
+      "end_seconds": 16.44,
+      "text": "MỘT NĂM CÁC CÔNG TÁC TỔ CHỨC NĂM NAY MỚI TRONG VIỆC PHÂN LUỒNG VÀ GIÚP THỰC TẾ LÀ DÂN CHỈ CÓ LỊCH SỬ MƯỜI TÁM LÀ VÔ CÙNG"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0004",
+      "start_seconds": 17.08,
+      "end_seconds": 18.72,
+      "text": "BÁC LỚN TUỔI TÊN LÀ HÙNG"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0005",
+      "start_seconds": 19.56,
+      "end_seconds": 25.16,
+      "text": "XUÂN VIỆT TRÌ MUỐN CON CHÁU CHUẨN BỊ VÀ CHIA SẺ RỒI LỄ"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0006",
+      "start_seconds": 26.24,
+      "end_seconds": 27.48,
+      "text": "TÂY MÌNH CHUẨN BỊ"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0007",
+      "start_seconds": 28.68,
+      "end_seconds": 31.68,
+      "text": "RƠI VÀO BÁNH CHƯNG ĐE BÁNH DÈ BÌNH THƯỜNG SÁNG"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0008",
+      "start_seconds": 32.92,
+      "end_seconds": 35.48,
+      "text": "NGÀY CA CỤ MẤY NGÀY MỘT CON CHÁU"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0009",
+      "start_seconds": 36.24,
+      "end_seconds": 41.44,
+      "text": "VỪA NÓI VỪA CHỈ TAY VỀ NHỮNG GIAN HÀNG TRÊN SẢN PHẨM ĐỊA PHƯƠNG ANH XEM"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0010",
+      "start_seconds": 41.92,
+      "end_seconds": 45.44,
+      "text": "NHỮNG CÁI KIA ĐỀU ĐƯỢC DỰNG BẰNG CHA GIÀ"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0011",
+      "start_seconds": 45.84,
+      "end_seconds": 48.36,
+      "text": "CHẮN VÀ MỘNG MẠC CÙNG TRUNG DU"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0012",
+      "start_seconds": 49.16,
+      "end_seconds": 53.12,
+      "text": "CÂY MƯƠNG QUÊ TÔI DẠI CỦA NGƯỜI VIỆT MÌNH VẬY"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0013",
+      "start_seconds": 53.6,
+      "end_seconds": 61.52,
+      "text": "HOÀNG PHÚ THỌ KHÔNG CHỈ GỌI QUỐC HỘI MÀ CÒN HÁT XOAN BÁNH MÁNH KHÓC XOAN DI SẢN VĂN HÓA DÂN TỘC"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0014",
+      "start_seconds": 62.6,
+      "end_seconds": 63.4,
+      "text": "NHÂN LOẠI"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0015",
+      "start_seconds": 64.52,
+      "end_seconds": 66.08,
+      "text": "ĐÂY LÀ MẠNH MẼ"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0016",
+      "start_seconds": 66.96,
+      "end_seconds": 69.08,
+      "text": "CÁC VÙNG XOA GỐC NHƯ AN THÁI"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0017",
+      "start_seconds": 70.2,
+      "end_seconds": 71.16,
+      "text": "KHÔNG BAO GIỜ"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0018",
+      "start_seconds": 71.76,
+      "end_seconds": 76.44,
+      "text": "EM NHẬP NGƯỜI TA CÓ THỂ BẮT TAY CHÂN THÀNH NHỮNG ĐỊA PHƯƠNG"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 5.095
+  }
+}

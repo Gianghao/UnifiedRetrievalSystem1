@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0017",
+  "source_file": "VV34-0017_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "2404213853dfe72bfb787c7645f464fa3a823e95b12e5d4f91ac73423543540e",
+  "original_source_sha256": "c0cc6b53d1f566499f6129edd1863e9909202936c8bfc27c032125fe5cc0e485",
+  "condition": "C5",
+  "duration_seconds": 70.0625,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "mùa xuân năm một nghìn bảy trăm chín vua quang trung đại phá quân thanh lê chiêu thắng lại chạy theo quân anh định tinh kế khủng quốc tiếp chậm danh án ở lại chốn trăm dân gian vua quang trung cử ngô thành nhiệm nhiều lần đến mời ông giao làm việc nhưng ông kiên quyết cự tuyệt tỏ rõ một lòng chung với nhà lê do phô thu nghìn sau lên mộ giơ tay chầu giúp viên sĩ đề lê hòa trần trong thời gian lãng mạn này trần danh lệ. đại diện nhà lê đã gặp nguyễn gia triều một cựu thần nhà lê cũng kiên quyết cựu việt làm quan với tây sơn thay vũ công thần này cùng chí khí là hai nhà thơ lớn rất lý học tâm đầu đã gặp nhau là bản truyện thơ cựu một lần nguyễn gia triều đọc cho bạn một tràng thơ khóc thì bằng mới làm có câu đập ảnh cương ra tìm lấy bóng khép manh áo tại để thiêng thơi trần danh áo thắng phục thơ quốc âm cũng bóng bẩy. cao sắc diễn giải ca hán văn được cho thánh phá soái lăng ma tần cựu ánh trường phong tử hộ dư hương.............",
+  "segments": [
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "mùa xuân năm một nghìn bảy trăm chín vua quang trung đại phá quân thanh lê chiêu thắng lại chạy theo quân anh định tinh kế khủng quốc tiếp chậm danh án ở lại chốn trăm dân gian vua quang trung cử ngô thành nhiệm nhiều lần đến mời ông giao làm việc nhưng ông kiên quyết cự tuyệt tỏ rõ một lòng chung với nhà lê do phô thu nghìn sau lên mộ giơ tay chầu giúp viên sĩ đề lê hòa trần trong thời gian lãng mạn này trần danh lệ."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "đại diện nhà lê đã gặp nguyễn gia triều một cựu thần nhà lê cũng kiên quyết cựu việt làm quan với tây sơn thay vũ công thần này cùng chí khí là hai nhà thơ lớn rất lý học tâm đầu đã gặp nhau là bản truyện thơ cựu một lần nguyễn gia triều đọc cho bạn một tràng thơ khóc thì bằng mới làm có câu đập ảnh cương ra tìm lấy bóng khép manh áo tại để thiêng thơi trần danh áo thắng phục thơ quốc âm cũng bóng bẩy."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 60.04,
+      "text": "cao sắc diễn giải ca hán văn được cho thánh phá soái lăng ma tần cựu ánh trường phong tử hộ dư hương............."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 9.409
+  }
+}

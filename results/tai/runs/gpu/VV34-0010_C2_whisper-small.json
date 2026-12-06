@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0010",
+  "source_file": "VV34-0010_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "d6e5d789a0f4cafc605a0178fe98bf6eb8323f162dda239ea42bf208fb6c695a",
+  "original_source_sha256": "88afb13a08137771347cde5c747b3947b934875b6babccddd8f42973594f102e",
+  "condition": "C2",
+  "duration_seconds": 47.1725,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Vào trí để em ra khỏi ngoài hai ông bộ ngã thì có anh và em tối lùi, em ít tuổi hồi ngãi hôm nay về cuộc bản, anh là vực hãng của cuộc văn hại sếm, em hãng của bản, bạn ý tựa trước kia. Các bạn có thể nhìn cách sắp sẽ phải tìm dù có trên này pháo mạy cũng có 4 lần nữa Còn lại có các tên phục tìm mưu sách trên đo dựng hỏng Những thứ ngay mưu dựng vừa thớm Hôm nay là hầu tử tên cõi em em, em nhìn bỏ lất nhé Thành từ chiêu mất, cám mất tỷ và chiêu để thổn hạ Cách cao mọi người của ta, cả chi sĩ lực ngón luyên hôm nay là không tử tên, đặc biệt Có cả bọc hó, hổ, tiêu ảnh, hạ cá niết cho tộc ta ngon chuyện",
+  "segments": [
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 16.0,
+      "text": "Vào trí để em ra khỏi ngoài hai ông bộ ngã thì có anh và em tối lùi, em ít tuổi hồi ngãi hôm nay về cuộc bản, anh là vực hãng của cuộc văn hại sếm, em hãng của bản, bạn ý tựa trước kia."
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0002",
+      "start_seconds": 16.0,
+      "end_seconds": 21.8,
+      "text": "Các bạn có thể nhìn cách sắp sẽ phải tìm dù có trên này pháo mạy cũng có 4 lần nữa"
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0003",
+      "start_seconds": 21.8,
+      "end_seconds": 25.8,
+      "text": "Còn lại có các tên phục tìm mưu sách trên đo dựng hỏng"
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0004",
+      "start_seconds": 25.8,
+      "end_seconds": 28.2,
+      "text": "Những thứ ngay mưu dựng vừa thớm"
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0005",
+      "start_seconds": 28.2,
+      "end_seconds": 31.72,
+      "text": "Hôm nay là hầu tử tên cõi em em, em nhìn bỏ lất nhé"
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0006",
+      "start_seconds": 31.72,
+      "end_seconds": 35.8,
+      "text": "Thành từ chiêu mất, cám mất tỷ và chiêu để thổn hạ"
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0007",
+      "start_seconds": 35.8,
+      "end_seconds": 41.32,
+      "text": "Cách cao mọi người của ta, cả chi sĩ lực ngón luyên hôm nay là không tử tên, đặc biệt"
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0008",
+      "start_seconds": 41.32,
+      "end_seconds": 46.64,
+      "text": "Có cả bọc hó, hổ, tiêu ảnh, hạ cá niết cho tộc ta ngon chuyện"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.684
+  }
+}

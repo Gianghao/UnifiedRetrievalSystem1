@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0047",
+  "source_file": "VV34-0047_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "7037d9cc8cabb37f710b3e90be91cfb4aa97685edd7795763f9056c2ff4e0412",
+  "original_source_sha256": "50f1e3d777f8805aff9e27a71e539cc49c2ffa37966963d534ea1e270184ff06",
+  "condition": "C5",
+  "duration_seconds": 54.24,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "đó là điều em trăn trở nhất nhưng giữa khư khư cách khắc cũ rằng các bạn cùng trang bị sẽ khó nhận em cố lại chơi nhạc công phi để tạo cảm giác gần như chi một chút nhưng phần miếng này kỹ thuật đang rèn nền nảy thì em tuyệt đối sống chuẩn mực của các cụ truyền lại vâng em muốn chứng minh còn họ có thể sống trong tai nghe của người xã hạng này chứ không chỉ ở trên sân. sân khấu hội hè lúc đầu các cụ cũng hơi ngạc nhiên có cụ còn bảo sao lại đưa tiếng đàn lạ lẫm thế này vào nhưng khi nghe kỹ cứ thế em vẫn rất được cái tình oán hỏi các cụ ủng hộ tại làng giềng mọi người bây giờ cũng cởi trái hơn nhiều con họ là toàn người dỉnh đất dù đi đâu thế cảnh người ta tụ họp đám đảo em lại nhớ về tiếng hát giữa các đền anh liệt trị quê mình.",
+  "segments": [
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "đó là điều em trăn trở nhất nhưng giữa khư khư cách khắc cũ rằng các bạn cùng trang bị sẽ khó nhận em cố lại chơi nhạc công phi để tạo cảm giác gần như chi một chút nhưng phần miếng này kỹ thuật đang rèn nền nảy thì em tuyệt đối sống chuẩn mực của các cụ truyền lại vâng em muốn chứng minh còn họ có thể sống trong tai nghe của người xã hạng này chứ không chỉ ở trên sân."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 54.24,
+      "text": "sân khấu hội hè lúc đầu các cụ cũng hơi ngạc nhiên có cụ còn bảo sao lại đưa tiếng đàn lạ lẫm thế này vào nhưng khi nghe kỹ cứ thế em vẫn rất được cái tình oán hỏi các cụ ủng hộ tại làng giềng mọi người bây giờ cũng cởi trái hơn nhiều con họ là toàn người dỉnh đất dù đi đâu thế cảnh người ta tụ họp đám đảo em lại nhớ về tiếng hát giữa các đền anh liệt trị quê mình."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 5.107
+  }
+}

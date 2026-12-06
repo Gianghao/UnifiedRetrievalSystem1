@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0016",
+  "source_file": "VV34-0016_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "bcc172529ea59328ed663c73457a196c9bf191b3dd6d08692e4e9e0037e24925",
+  "original_source_sha256": "4b20164bc170634645f9b813a1d55ed1c31c9e9eef19cdb06e443df20a0b0280",
+  "condition": "C0",
+  "duration_seconds": 56.58,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn Nhớ được mỗi chữ cháu Thánh Con gái đầu lông của anh chi nhỏ sắc Cháu ngoài thầy thủ hoang thi Tối nội có la làm chi Để rồi hạt cho ba con ở đây Và cháu Thánh cùng nghe chữ Về đã mê cháu vẫn chưa ở cử Con đi làm đồng xa được Chứ cháu còn thích được bông em Cải hai bông em trai Nói cho ông biết Để ông hạt mong cháu rao Ông ra mu gật đầu miệng cười Ông già mù gật đầu miệng cười, tay thòm, tay mò lên giấy đàn, mời người ngồi quanh góc đá sủng xịt bên ông sầm. Mấy con bò gật lên rìm mắt ngủ, bọt mẹt tục tan, tan tù. Tiếng đàn bầu rèo bắt tay lên theo lời cá của ông sầm, kẻ thanh chưa hiểu thấu gì là lời cá. Nhưng hai mắt của bé lên rìm, bé lặng nghe tiếng đàn ông sầm, những người ngồi quanh bé thanh, mặt luôn bị trời theo từng lời cá của ông sầm.",
+  "segments": [
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 2.0,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0002",
+      "start_seconds": 2.0,
+      "end_seconds": 4.0,
+      "text": "Nhớ được mỗi chữ cháu Thánh"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0003",
+      "start_seconds": 4.0,
+      "end_seconds": 6.0,
+      "text": "Con gái đầu lông của anh chi nhỏ sắc"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0004",
+      "start_seconds": 6.0,
+      "end_seconds": 8.0,
+      "text": "Cháu ngoài thầy thủ hoang thi"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0005",
+      "start_seconds": 8.0,
+      "end_seconds": 10.0,
+      "text": "Tối nội có la làm chi"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0006",
+      "start_seconds": 10.0,
+      "end_seconds": 12.0,
+      "text": "Để rồi hạt cho ba con ở đây"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0007",
+      "start_seconds": 12.0,
+      "end_seconds": 14.0,
+      "text": "Và cháu Thánh cùng nghe chữ"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0008",
+      "start_seconds": 14.0,
+      "end_seconds": 16.0,
+      "text": "Về đã mê cháu vẫn chưa ở cử"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0009",
+      "start_seconds": 16.0,
+      "end_seconds": 18.0,
+      "text": "Con đi làm đồng xa được"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0010",
+      "start_seconds": 18.0,
+      "end_seconds": 20.0,
+      "text": "Chứ cháu còn thích được bông em"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0011",
+      "start_seconds": 20.0,
+      "end_seconds": 22.0,
+      "text": "Cải hai bông em trai"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0012",
+      "start_seconds": 22.0,
+      "end_seconds": 24.0,
+      "text": "Nói cho ông biết"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0013",
+      "start_seconds": 24.0,
+      "end_seconds": 26.0,
+      "text": "Để ông hạt mong cháu rao"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0014",
+      "start_seconds": 26.0,
+      "end_seconds": 28.0,
+      "text": "Ông ra mu gật đầu miệng cười"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0015",
+      "start_seconds": 28.0,
+      "end_seconds": 35.18,
+      "text": "Ông già mù gật đầu miệng cười, tay thòm, tay mò lên giấy đàn, mời người ngồi quanh góc đá sủng xịt bên ông sầm."
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0016",
+      "start_seconds": 35.74,
+      "end_seconds": 39.1,
+      "text": "Mấy con bò gật lên rìm mắt ngủ, bọt mẹt tục tan, tan tù."
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0017",
+      "start_seconds": 40.24,
+      "end_seconds": 46.26,
+      "text": "Tiếng đàn bầu rèo bắt tay lên theo lời cá của ông sầm, kẻ thanh chưa hiểu thấu gì là lời cá."
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0018",
+      "start_seconds": 47.0,
+      "end_seconds": 55.06,
+      "text": "Nhưng hai mắt của bé lên rìm, bé lặng nghe tiếng đàn ông sầm, những người ngồi quanh bé thanh, mặt luôn bị trời theo từng lời cá của ông sầm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 8.625
+  }
+}

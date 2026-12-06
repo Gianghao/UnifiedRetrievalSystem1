@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0293",
+  "source_file": "VV34-0293_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "9d29098e597a68011e02c5803d08b25e7657d7e9806792709c03567094160647",
+  "original_source_sha256": "be169b5d2b6477c246c9646e0f065aeea2c68a06fc49bebb0cee90dc52646310",
+  "condition": "C4",
+  "duration_seconds": 45.0725,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "HẮN VỪA LAU KHẨU BÁC VỪA NGHIÊNG NGHIÊNG TAI LẮNG NGHE TIẾNG NHAI GIỤC LỐC CỐC CỦA BỐN CHIẾN SĨ GƯƠNG MẶT THỢ THUẦN PHONG CỦA ÔNG PHẢNG PHẤT MỘT NỤ CƯỜI TRÌU MẾN CỦA NGƯỜI CHA ÔNG CHỢT DỪNG TAY LAU SÚNG HỎI TRONG BỐN EM CÓ EM CÓ BIẾT NGÔI LẦU THẰNG LƠ RÍT KHÔNG DẠ EM MỪNG RỊT VỘI NƯỚC BỌT VÀ NGẬM NHAI VIÊN ĐƯỜNG PHÈN VÀO MỘT BÊN MÃ TRẢ LỜI EM CÓ THẮP ĐƯỜNG TRONG KHU VỰC QUẮC NGOÉ MI KHÔNG GIẢ THUỘC LÀU LÀU BỊT MẮT THẢ EM VÀO TRONG ĐÓ EM CŨNG DỪNG ĐƯỜNG RA BỞI TRONG KHU VỰC NI NHIỀU CÂY BÚT BỤT LẮM TRONG VƯỜN NHÀ THẰNG LÍ CŨNG CÓ HAI CÂY BÚT BÚT RẤT CAO MẤY LẦN EM ĐÃ TRÈO QUA LÀM TẮC LẺ CHÚI VÔ VƯỜN TRÈO LÊN NGỌN CÂY",
+  "segments": [
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 15.16,
+      "text": "HẮN VỪA LAU KHẨU BÁC VỪA NGHIÊNG NGHIÊNG TAI LẮNG NGHE TIẾNG NHAI GIỤC LỐC CỐC CỦA BỐN CHIẾN SĨ GƯƠNG MẶT THỢ THUẦN PHONG CỦA ÔNG PHẢNG PHẤT MỘT NỤ CƯỜI TRÌU MẾN CỦA NGƯỜI CHA ÔNG CHỢT DỪNG TAY LAU SÚNG HỎI TRONG BỐN EM CÓ EM CÓ BIẾT NGÔI"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0002",
+      "start_seconds": 15.16,
+      "end_seconds": 30.16,
+      "text": "LẦU THẰNG LƠ RÍT KHÔNG DẠ EM MỪNG RỊT VỘI NƯỚC BỌT VÀ NGẬM NHAI VIÊN ĐƯỜNG PHÈN VÀO MỘT BÊN MÃ TRẢ LỜI EM CÓ THẮP ĐƯỜNG TRONG KHU VỰC QUẮC NGOÉ MI KHÔNG GIẢ THUỘC LÀU LÀU"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0003",
+      "start_seconds": 30.2,
+      "end_seconds": 45.072,
+      "text": "BỊT MẮT THẢ EM VÀO TRONG ĐÓ EM CŨNG DỪNG ĐƯỜNG RA BỞI TRONG KHU VỰC NI NHIỀU CÂY BÚT BỤT LẮM TRONG VƯỜN NHÀ THẰNG LÍ CŨNG CÓ HAI CÂY BÚT BÚT RẤT CAO MẤY LẦN EM ĐÃ TRÈO QUA LÀM TẮC LẺ CHÚI VÔ VƯỜN TRÈO LÊN NGỌN CÂY"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 1.253
+  }
+}

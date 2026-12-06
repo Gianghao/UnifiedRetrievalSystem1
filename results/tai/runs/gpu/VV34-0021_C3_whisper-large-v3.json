@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0021",
+  "source_file": "VV34-0021_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "00f66c3d7f9a4b954a3f8dd1bcbf916f6fded977e4c955acfcdcb6103ddc1da7",
+  "original_source_sha256": "321c9844bf8459eb2ed4c69e0f487bd9c6d91db65f0e0c18c657cd4de6da455f",
+  "condition": "C3",
+  "duration_seconds": 57.6575,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Xin chào quý vị khán giả của bản tin Đô thị 24h Tôi đang đứng tại nút rau Vành Đai 4 Nơi vừa chính thức thành thành hệ thống nằm đường ưu tiên cho xe điện tự hành và xe đạp chở lực Đây là một bước tiến quan trọng trong lộ trình đưa Hà Nội trở thành thành phố xanh bền vững vào năm 2030 Sáng nay, thời tiết Hà Nội có chút xe nạnh đặc trưng của những ngày cuối xuân Một bác cao tuổi đang đi dạo trên giữa hè với lát giá tự nhiên đã thốt lên Cái giờ này mà đạp xe đi Bát Phố thì đúng là nhất Thật vậy, sự thay đổi không chỉ nằm ở hạng tầng mà còn ở thói quen của người dân Theo ý nhận của chúng tôi, lưu lượng xe cá nhân chạy xăng tại khu vực Lô Đô đã giảm 15% so với cùng kỳ năm ngoái Thay vào đó, hệ thống Skyland, tàu điện trên cao tuyến số 3 đã đạt công suất phục vụ tối đa vào lòng cao điểm Để hiểu rõ hơn về cảm nhận của người dân, chúng tôi đã có cuộc trò chuyện ngắn với ông Nguyễn Văn Tú Một cư dân gần bò vừa phục vụ hơn 60 năm",
+  "segments": [
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 4.32,
+      "text": "Xin chào quý vị khán giả của bản tin Đô thị 24h"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0002",
+      "start_seconds": 4.32,
+      "end_seconds": 6.62,
+      "text": "Tôi đang đứng tại nút rau Vành Đai 4"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0003",
+      "start_seconds": 6.62,
+      "end_seconds": 11.48,
+      "text": "Nơi vừa chính thức thành thành hệ thống nằm đường ưu tiên cho xe điện tự hành và xe đạp chở lực"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0004",
+      "start_seconds": 11.48,
+      "end_seconds": 17.14,
+      "text": "Đây là một bước tiến quan trọng trong lộ trình đưa Hà Nội trở thành thành phố xanh bền vững vào năm 2030"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0005",
+      "start_seconds": 17.14,
+      "end_seconds": 21.44,
+      "text": "Sáng nay, thời tiết Hà Nội có chút xe nạnh đặc trưng của những ngày cuối xuân"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0006",
+      "start_seconds": 21.44,
+      "end_seconds": 25.92,
+      "text": "Một bác cao tuổi đang đi dạo trên giữa hè với lát giá tự nhiên đã thốt lên"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0007",
+      "start_seconds": 25.92,
+      "end_seconds": 30.22,
+      "text": "Cái giờ này mà đạp xe đi Bát Phố thì đúng là nhất"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0008",
+      "start_seconds": 30.22,
+      "end_seconds": 34.54,
+      "text": "Thật vậy, sự thay đổi không chỉ nằm ở hạng tầng mà còn ở thói quen của người dân"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0009",
+      "start_seconds": 34.54,
+      "end_seconds": 41.66,
+      "text": "Theo ý nhận của chúng tôi, lưu lượng xe cá nhân chạy xăng tại khu vực Lô Đô đã giảm 15% so với cùng kỳ năm ngoái"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0010",
+      "start_seconds": 41.66,
+      "end_seconds": 48.82,
+      "text": "Thay vào đó, hệ thống Skyland, tàu điện trên cao tuyến số 3 đã đạt công suất phục vụ tối đa vào lòng cao điểm"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0011",
+      "start_seconds": 49.16,
+      "end_seconds": 54.22,
+      "text": "Để hiểu rõ hơn về cảm nhận của người dân, chúng tôi đã có cuộc trò chuyện ngắn với ông Nguyễn Văn Tú"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0012",
+      "start_seconds": 54.22,
+      "end_seconds": 56.76,
+      "text": "Một cư dân gần bò vừa phục vụ hơn 60 năm"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 8.659
+  }
+}

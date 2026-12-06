@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0017",
+  "source_file": "VV34-0017_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "6a8a522b33ea4152263c51310ea38a77432f4dbb98241af81d17c26a33f5fdd2",
+  "original_source_sha256": "c0cc6b53d1f566499f6129edd1863e9909202936c8bfc27c032125fe5cc0e485",
+  "condition": "C3",
+  "duration_seconds": 70.0625,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Mùa xuân năm 1789, vua Quang Trung đại phá quân thanh, Lê Chiêu Thống lại chạy theo quân thanh định tinh kế phục quốc tiếp, Trần Danh Án ở lại lần trốn trong dân gian. Vua Quang Trung cử ngôi thời nhậm, nhiều lần đến mời ông ra làm việc, nhưng ông kiên quyết cự tuyệt tỏ rõ một lòng chung với nhà Lê qua câu thơ. Người sau bên mộ dơ tay trở Tiếm sĩ đời lê cũ họ Trần Trong thời gian lánh mạn này Trần Danh Án đã gặp Nguyên Gia Thiều Một cựu thần nhà lê Cũng kiên quyết cự tuyệt Làm quan với Tây Sơn Hai vị cựu công thần này Cùng trí khí lại là hai nhà thơ lớn Rất ý họp tâm đầu Đã gặp nhau là bản chuyện thơ phú Một lần Nguyên Gia Thiều Đọc cho bạn nghe bài thơ Khóc thì bằng mới làm có câu Đập mảnh gương ra tìm lấy bóng Khép manh áo lại để riêng hơi Trần danh án thán phục thơ quốc âm Cũng bóng bẩy sâu sắc Biển viễn giải ra hán văn đẹp so sánh Phá tói lăng hoa tầm cựu ảnh Trùng phong khâm tử hộ dư hương",
+  "segments": [
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0001",
+      "start_seconds": 1.0,
+      "end_seconds": 12.76,
+      "text": "Mùa xuân năm 1789, vua Quang Trung đại phá quân thanh, Lê Chiêu Thống lại chạy theo quân thanh định tinh kế phục quốc tiếp, Trần Danh Án ở lại lần trốn trong dân gian."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0002",
+      "start_seconds": 13.34,
+      "end_seconds": 22.06,
+      "text": "Vua Quang Trung cử ngôi thời nhậm, nhiều lần đến mời ông ra làm việc, nhưng ông kiên quyết cự tuyệt tỏ rõ một lòng chung với nhà Lê qua câu thơ."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0003",
+      "start_seconds": 22.06,
+      "end_seconds": 24.82,
+      "text": "Người sau bên mộ dơ tay trở"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0004",
+      "start_seconds": 24.82,
+      "end_seconds": 27.12,
+      "text": "Tiếm sĩ đời lê cũ họ Trần"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0005",
+      "start_seconds": 27.12,
+      "end_seconds": 29.16,
+      "text": "Trong thời gian lánh mạn này"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0006",
+      "start_seconds": 29.16,
+      "end_seconds": 31.48,
+      "text": "Trần Danh Án đã gặp Nguyên Gia Thiều"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0007",
+      "start_seconds": 31.48,
+      "end_seconds": 33.06,
+      "text": "Một cựu thần nhà lê"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0008",
+      "start_seconds": 33.06,
+      "end_seconds": 34.36,
+      "text": "Cũng kiên quyết cự tuyệt"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0009",
+      "start_seconds": 34.36,
+      "end_seconds": 35.88,
+      "text": "Làm quan với Tây Sơn"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0010",
+      "start_seconds": 35.88,
+      "end_seconds": 37.78,
+      "text": "Hai vị cựu công thần này"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0011",
+      "start_seconds": 37.78,
+      "end_seconds": 40.76,
+      "text": "Cùng trí khí lại là hai nhà thơ lớn"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0012",
+      "start_seconds": 40.76,
+      "end_seconds": 42.26,
+      "text": "Rất ý họp tâm đầu"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0013",
+      "start_seconds": 42.26,
+      "end_seconds": 44.68,
+      "text": "Đã gặp nhau là bản chuyện thơ phú"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0014",
+      "start_seconds": 44.68,
+      "end_seconds": 46.8,
+      "text": "Một lần Nguyên Gia Thiều"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0015",
+      "start_seconds": 46.8,
+      "end_seconds": 48.4,
+      "text": "Đọc cho bạn nghe bài thơ"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0016",
+      "start_seconds": 48.4,
+      "end_seconds": 50.76,
+      "text": "Khóc thì bằng mới làm có câu"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0017",
+      "start_seconds": 50.76,
+      "end_seconds": 53.5,
+      "text": "Đập mảnh gương ra tìm lấy bóng"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0018",
+      "start_seconds": 53.5,
+      "end_seconds": 56.12,
+      "text": "Khép manh áo lại để riêng hơi"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0019",
+      "start_seconds": 56.12,
+      "end_seconds": 58.88,
+      "text": "Trần danh án thán phục thơ quốc âm"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0020",
+      "start_seconds": 58.88,
+      "end_seconds": 60.54,
+      "text": "Cũng bóng bẩy sâu sắc"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0021",
+      "start_seconds": 60.54,
+      "end_seconds": 63.44,
+      "text": "Biển viễn giải ra hán văn đẹp so sánh"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0022",
+      "start_seconds": 63.44,
+      "end_seconds": 66.62,
+      "text": "Phá tói lăng hoa tầm cựu ảnh"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0023",
+      "start_seconds": 66.62,
+      "end_seconds": 69.36,
+      "text": "Trùng phong khâm tử hộ dư hương"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 9.533
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0030",
+  "source_file": "VV34-0030_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "07245d80090d608df614a4e8d71fdc52b4e0144a9ae242fbede0c7658945916e",
+  "original_source_sha256": "0d51e479b48ba6a158b5d061953f4fced35e14a739cd7f2c351fdc25642ca5dc",
+  "condition": "C1",
+  "duration_seconds": 72.48,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Phổ hiến xưa kia là thương à, xa bốt, thứ nhất kinh kỳ, thứ gì phổ hiến Sư giáo toàn văn mát sẽ hởi việc nhiều hơn là người Nhật đã tạo nên một cách riêng bệnh cho người dân uyên Cần cụ khảo léo nhưng cũng rất sọc giết, yên tỉnh, văn mát, trà nhán, trẻ xe nhát lòng Các quý vị ngân tựa về đoạn sản quyết hợp mình. Có nhiều điều này có ý thức gì mới nhiều hiện nay hãy cho mộ nổng dân áp, giúp công nghề biệt áp và ngắn lát quyết hợp. Đi sân quản đốc cho tầng lúc cây. Đấy vụ chỉ tiêu thúc trong nước mà còn có thể giới sang cả châu Âu Mỹ, Nhật Bản, bên cây gây nhán như nằm điệu trào đầu. Các chống quân quân nâng là hồi sinh mạch nữa hả? Các con là bộ tình niên. Nếu em đô tuổi cho họ, xung xin cho cáo ra hay đất giải thích câu hát bộ, tự tin rằng, gầm văn hoác mình cũng rất đeo đi nhịt kiền này sẽ không bao giờ cao. Ví tốt mọi châu với rau sông lợn. Thì lo anh thấy hết, hy nhắc nhà chúng ta về. Một mình quên mình, nơi mà giá trích chuẩn thức, đang liền đằng đầu xong rồi chảy quên.",
+  "segments": [
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.0,
+      "text": "Phổ hiến xưa kia là thương à, xa bốt, thứ nhất kinh kỳ, thứ gì phổ hiến"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0002",
+      "start_seconds": 12.0,
+      "end_seconds": 18.0,
+      "text": "Sư giáo toàn văn mát sẽ hởi việc nhiều hơn là người Nhật đã tạo nên một cách riêng bệnh cho người dân uyên"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0003",
+      "start_seconds": 18.0,
+      "end_seconds": 24.0,
+      "text": "Cần cụ khảo léo nhưng cũng rất sọc giết, yên tỉnh, văn mát, trà nhán, trẻ xe nhát lòng"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0004",
+      "start_seconds": 24.0,
+      "end_seconds": 30.0,
+      "text": "Các quý vị ngân tựa về đoạn sản quyết hợp mình."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0005",
+      "start_seconds": 30.0,
+      "end_seconds": 34.0,
+      "text": "Có nhiều điều này có ý thức gì mới nhiều hiện nay hãy cho mộ nổng dân áp,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0006",
+      "start_seconds": 34.0,
+      "end_seconds": 37.0,
+      "text": "giúp công nghề biệt áp và ngắn lát quyết hợp."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0007",
+      "start_seconds": 37.0,
+      "end_seconds": 39.0,
+      "text": "Đi sân quản đốc cho tầng lúc cây."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0008",
+      "start_seconds": 39.0,
+      "end_seconds": 42.0,
+      "text": "Đấy vụ chỉ tiêu thúc trong nước mà còn có thể giới sang cả châu Âu Mỹ,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0009",
+      "start_seconds": 42.0,
+      "end_seconds": 46.0,
+      "text": "Nhật Bản, bên cây gây nhán như nằm điệu trào đầu."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0010",
+      "start_seconds": 46.0,
+      "end_seconds": 49.0,
+      "text": "Các chống quân quân nâng là hồi sinh mạch nữa hả?"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0011",
+      "start_seconds": 49.0,
+      "end_seconds": 51.0,
+      "text": "Các con là bộ tình niên."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0012",
+      "start_seconds": 51.0,
+      "end_seconds": 60.0,
+      "text": "Nếu em đô tuổi cho họ, xung xin cho cáo ra hay đất giải thích câu hát bộ, tự tin rằng, gầm văn hoác mình cũng rất đeo đi nhịt kiền này sẽ không bao giờ cao."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0013",
+      "start_seconds": 60.0,
+      "end_seconds": 62.0,
+      "text": "Ví tốt mọi châu với rau sông lợn."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0014",
+      "start_seconds": 62.0,
+      "end_seconds": 65.0,
+      "text": "Thì lo anh thấy hết, hy nhắc nhà chúng ta về."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0015",
+      "start_seconds": 67.0,
+      "end_seconds": 72.0,
+      "text": "Một mình quên mình, nơi mà giá trích chuẩn thức, đang liền đằng đầu xong rồi chảy quên."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.719
+  }
+}

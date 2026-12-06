@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0004",
+  "source_file": "VV34-0004_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "e3d6a57816fc22e2b51166450773e55bf9321b79c84c129966fd9363cfa4ca71",
+  "original_source_sha256": "1fcbceec8bb64af7a8e8ab9854c979deb1ae59f6f3801dbbccca3bc4e4fdde19",
+  "condition": "C2",
+  "duration_seconds": 46.5,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Quyên phát cách nguyên vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh v Các giả tương quý dõng là do xíu phủ hộ chính phủ và kết theo chỉ đạo tổ liên hiệu quốc dân của kỷ lơ trung hồn mang khá, tránh hỏi đói, đề điều dưới được phương, phụ miệng khỏi luôn, thăm thái thật là sống bối.",
+  "segments": [
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "Quyên phát cách nguyên vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh vệnh v"
+    },
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 34.0,
+      "text": "Các giả tương quý dõng là do xíu phủ hộ chính phủ"
+    },
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0003",
+      "start_seconds": 36.0,
+      "end_seconds": 42.0,
+      "text": "và kết theo chỉ đạo tổ liên hiệu quốc dân của kỷ lơ trung hồn mang khá, tránh hỏi đói,"
+    },
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0004",
+      "start_seconds": 42.0,
+      "end_seconds": 46.0,
+      "text": "đề điều dưới được phương, phụ miệng khỏi luôn, thăm thái thật là sống bối."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.139
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0021",
+  "source_file": "VV34-0021_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "111b6f412203638af26a68769246bd85295779c80331a0eee995934bc45237d8",
+  "original_source_sha256": "321c9844bf8459eb2ed4c69e0f487bd9c6d91db65f0e0c18c657cd4de6da455f",
+  "condition": "C5",
+  "duration_seconds": 57.6575,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Xin chào quý vị khán giảm của bản tin Đô Thị 2 tương giảm. Tôi đang đứng dẫn nước rau và đang đến, nơi chính trước tánh tành hệ thống nằm đường tiên trước xe điện tự hành và sế đảm sử. Đây là điều quan trọng trong lũ trình đưa hàng môi trộm hải ảnh của xe điện tự hỏng. Và lúc 30 tháng nay, thở chân hàng của chiếc xe hệng đặc trưng của những ngày cuối xuân, 1 3 cao tổ hải đang đi tạo trên đủ hệ hình với láp đào kiện đã thực lệ. Cái rời này, nhạc kê đi bắt bố kỷ dụng là nhất, thực sự hay đồ không chịu nằm ở hạc, mà còn ở phê nguồn dân. Theo ý nhập của chúng tôi, lưu lượng xe cá nhân sang tại cực vực lưu đồ đã đạt 15% sau bữa năm ngoái. Thế vò đó, em giống Sky-Town Điện Trinh Cao tuyến số 3 đã đạt tốn khuất phục tối đa vào cao điểm, để hiểu lỗ hơn về cá nhạc của người dân. Chúng tụi em có buồn trở thành một người đó mới mân tụi một người tụi em gặp mỏ một tụi tụi sáng 10 năm.",
+  "segments": [
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 12.0,
+      "text": "Xin chào quý vị khán giảm của bản tin Đô Thị 2 tương giảm. Tôi đang đứng dẫn nước rau và đang đến, nơi chính trước tánh tành hệ thống nằm đường tiên trước xe điện tự hành và sế đảm sử."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0002",
+      "start_seconds": 12.0,
+      "end_seconds": 16.0,
+      "text": "Đây là điều quan trọng trong lũ trình đưa hàng môi trộm hải ảnh của xe điện tự hỏng."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0003",
+      "start_seconds": 16.0,
+      "end_seconds": 26.0,
+      "text": "Và lúc 30 tháng nay, thở chân hàng của chiếc xe hệng đặc trưng của những ngày cuối xuân, 1 3 cao tổ hải đang đi tạo trên đủ hệ hình với láp đào kiện đã thực lệ."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0004",
+      "start_seconds": 26.0,
+      "end_seconds": 34.8,
+      "text": "Cái rời này, nhạc kê đi bắt bố kỷ dụng là nhất, thực sự hay đồ không chịu nằm ở hạc, mà còn ở phê nguồn dân."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0005",
+      "start_seconds": 34.8,
+      "end_seconds": 41.76,
+      "text": "Theo ý nhập của chúng tôi, lưu lượng xe cá nhân sang tại cực vực lưu đồ đã đạt 15% sau bữa năm ngoái."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0006",
+      "start_seconds": 41.76,
+      "end_seconds": 51.36,
+      "text": "Thế vò đó, em giống Sky-Town Điện Trinh Cao tuyến số 3 đã đạt tốn khuất phục tối đa vào cao điểm, để hiểu lỗ hơn về cá nhạc của người dân."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0007",
+      "start_seconds": 51.36,
+      "end_seconds": 57.36,
+      "text": "Chúng tụi em có buồn trở thành một người đó mới mân tụi một người tụi em gặp mỏ một tụi tụi sáng 10 năm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.444
+  }
+}

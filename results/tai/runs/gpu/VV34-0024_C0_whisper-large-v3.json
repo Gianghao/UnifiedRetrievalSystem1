@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0024",
+  "source_file": "VV34-0024_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "860ede2148916cd3d9ad95c394eabd154cc473cce1e66666f45c9d9b4bba42cc",
+  "original_source_sha256": "db8cd1548de326ed90b7253cb93b85c4d8064385aaae5bf1a01603398e14e440",
+  "condition": "C0",
+  "duration_seconds": 50.4,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Yên trí Anh còn có khoảng thời gian nghỉ ngơi sau trận đánh Và này Cũng lo chuyện vợ con đi em ạ Đừng kén chọn làm gì cho rùm rà Mẹ lo cho em lắm Cứ mỗi lần nổ súng ở hàm rồng Là mẹ lại thở dài Chết chữa Anh từng đau khổ với tình Vậy mà anh lại muốn tôi yên ổn sao Anh muốn có đứa nhóc thấp hương cho mẹ Cục thân chưa Anh chứa trong mình sự chối bỏ Và sự chấp nhận đến đau lòng Anh viết thư cho tôi thật dài Tôi nào tin lại nhận được lá thư giày cộng như vậy Thời đó, người ta có nghĩ có tình Hay nỡ quảng đi nỗi khát cao trở thư của người lính Anh bảo dối trời nó mách Được nghỉ ở quảng bình một vài ngày để củng cố cho anh em vào bê sâu Anh liền đi tìm chị Tâm Trời cũng có mắt Nên mách anh tìm ra lối của chị Tâm",
+  "segments": [
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 2.0,
+      "text": "Yên trí"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0002",
+      "start_seconds": 2.0,
+      "end_seconds": 4.8,
+      "text": "Anh còn có khoảng thời gian nghỉ ngơi sau trận đánh"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0003",
+      "start_seconds": 4.8,
+      "end_seconds": 5.72,
+      "text": "Và này"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0004",
+      "start_seconds": 5.72,
+      "end_seconds": 8.04,
+      "text": "Cũng lo chuyện vợ con đi em ạ"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0005",
+      "start_seconds": 8.04,
+      "end_seconds": 10.08,
+      "text": "Đừng kén chọn làm gì cho rùm rà"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0006",
+      "start_seconds": 10.08,
+      "end_seconds": 11.56,
+      "text": "Mẹ lo cho em lắm"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0007",
+      "start_seconds": 11.56,
+      "end_seconds": 13.62,
+      "text": "Cứ mỗi lần nổ súng ở hàm rồng"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0008",
+      "start_seconds": 13.62,
+      "end_seconds": 14.84,
+      "text": "Là mẹ lại thở dài"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0009",
+      "start_seconds": 14.84,
+      "end_seconds": 15.78,
+      "text": "Chết chữa"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0010",
+      "start_seconds": 15.78,
+      "end_seconds": 17.54,
+      "text": "Anh từng đau khổ với tình"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0011",
+      "start_seconds": 17.54,
+      "end_seconds": 19.8,
+      "text": "Vậy mà anh lại muốn tôi yên ổn sao"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0012",
+      "start_seconds": 19.8,
+      "end_seconds": 22.64,
+      "text": "Anh muốn có đứa nhóc thấp hương cho mẹ"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0013",
+      "start_seconds": 22.64,
+      "end_seconds": 23.78,
+      "text": "Cục thân chưa"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0014",
+      "start_seconds": 23.78,
+      "end_seconds": 25.7,
+      "text": "Anh chứa trong mình sự chối bỏ"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0015",
+      "start_seconds": 25.7,
+      "end_seconds": 27.08,
+      "text": "Và sự chấp nhận đến đau lòng"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0016",
+      "start_seconds": 27.08,
+      "end_seconds": 29.34,
+      "text": "Anh viết thư cho tôi thật dài"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0017",
+      "start_seconds": 29.34,
+      "end_seconds": 33.36,
+      "text": "Tôi nào tin lại nhận được lá thư giày cộng như vậy"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0018",
+      "start_seconds": 33.36,
+      "end_seconds": 35.72,
+      "text": "Thời đó, người ta có nghĩ có tình"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0019",
+      "start_seconds": 35.72,
+      "end_seconds": 38.38,
+      "text": "Hay nỡ quảng đi nỗi khát cao trở thư của người lính"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0020",
+      "start_seconds": 38.38,
+      "end_seconds": 40.2,
+      "text": "Anh bảo dối trời nó mách"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0021",
+      "start_seconds": 40.2,
+      "end_seconds": 43.84,
+      "text": "Được nghỉ ở quảng bình một vài ngày để củng cố cho anh em vào bê sâu"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0022",
+      "start_seconds": 43.84,
+      "end_seconds": 45.72,
+      "text": "Anh liền đi tìm chị Tâm"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0023",
+      "start_seconds": 45.72,
+      "end_seconds": 47.54,
+      "text": "Trời cũng có mắt"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0024",
+      "start_seconds": 47.54,
+      "end_seconds": 49.66,
+      "text": "Nên mách anh tìm ra lối của chị Tâm"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 7.023
+  }
+}

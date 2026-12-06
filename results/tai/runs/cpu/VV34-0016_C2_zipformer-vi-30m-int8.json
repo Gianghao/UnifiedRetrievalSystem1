@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0016",
+  "source_file": "VV34-0016_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "de17556098473952484225582dca65e3b2e08cdaab4d1e4cd160950c1905eaa9",
+  "original_source_sha256": "4b20164bc170634645f9b813a1d55ed1c31c9e9eef19cdb06e443df20a0b0280",
+  "condition": "C2",
+  "duration_seconds": 56.58,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "NHỮNG ANH ĐÓ THẤY CON GÁI ĐẦU LÒNG CỦA ANH NGUYỄN VIỆT ĐÓNG VAI TRÒ LÀ DỒI ĂN CHO BÀ CON GIÀ CHÁU VỀ RANG ĐƯỢC CÒN ĐI ĐÀO DỒI RA ĐƯỢC CHÁU BỎ ĐƯỢC BỌN EM CÓ CON TRAI GIẤU DIỆN CỦA ĐỒNG BÀO DÂN TỘC NÀO CŨNG RA MUA ĐƯỢC NGƯỜI THẤY HỌ HAY BÒ ĐI LẤY ĐÀN BÒ XUNG QUANH ĐÔNG NAM TẨM CON BÒ VÀ THỊT BÒ KHÁC CŨNG ĐẾN VỚI ĐÀN BÒ NHỎ THÌ BẮT TAY NHAU TRẢ LỜI CAO TỪ HAI MẶT CỦA EM ĐƯỢC TÌM HIỂU ĐỂ LẮNG NGHE ĐÀN ÔNG SỐNG VỪA ĐƯỢC NGƯỜI TA TRUYỀN THỐNG",
+  "segments": [
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0001",
+      "start_seconds": 0.04,
+      "end_seconds": 0.64,
+      "text": "NHỮNG"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0002",
+      "start_seconds": 2.68,
+      "end_seconds": 6.08,
+      "text": "ANH ĐÓ THẤY CON GÁI ĐẦU LÒNG CỦA ANH NGUYỄN VIỆT"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0003",
+      "start_seconds": 6.76,
+      "end_seconds": 7.6,
+      "text": "ĐÓNG VAI"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0004",
+      "start_seconds": 8.88,
+      "end_seconds": 9.48,
+      "text": "TRÒ"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0005",
+      "start_seconds": 10.0,
+      "end_seconds": 10.6,
+      "text": "LÀ"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0006",
+      "start_seconds": 11.32,
+      "end_seconds": 13.48,
+      "text": "DỒI ĂN CHO BÀ CON GIÀ CHÁU"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0007",
+      "start_seconds": 15.0,
+      "end_seconds": 16.68,
+      "text": "VỀ RANG ĐƯỢC"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0008",
+      "start_seconds": 17.76,
+      "end_seconds": 19.4,
+      "text": "CÒN ĐI ĐÀO DỒI RA ĐƯỢC"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0009",
+      "start_seconds": 20.12,
+      "end_seconds": 22.08,
+      "text": "CHÁU BỎ ĐƯỢC BỌN EM"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0010",
+      "start_seconds": 22.88,
+      "end_seconds": 23.88,
+      "text": "CÓ CON TRAI"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0011",
+      "start_seconds": 24.28,
+      "end_seconds": 26.76,
+      "text": "GIẤU DIỆN CỦA ĐỒNG BÀO DÂN TỘC NÀO"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0012",
+      "start_seconds": 27.72,
+      "end_seconds": 32.72,
+      "text": "CŨNG RA MUA ĐƯỢC NGƯỜI THẤY HỌ HAY BÒ ĐI LẤY ĐÀN BÒ"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0013",
+      "start_seconds": 33.12,
+      "end_seconds": 34.44,
+      "text": "XUNG QUANH ĐÔNG NAM"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0014",
+      "start_seconds": 34.96,
+      "end_seconds": 37.08,
+      "text": "TẨM CON BÒ VÀ THỊT"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0015",
+      "start_seconds": 37.52,
+      "end_seconds": 39.84,
+      "text": "BÒ KHÁC CŨNG ĐẾN VỚI"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0016",
+      "start_seconds": 40.4,
+      "end_seconds": 42.8,
+      "text": "ĐÀN BÒ NHỎ THÌ BẮT TAY NHAU"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0017",
+      "start_seconds": 45.68,
+      "end_seconds": 50.16,
+      "text": "TRẢ LỜI CAO TỪ HAI MẶT CỦA EM ĐƯỢC TÌM HIỂU ĐỂ LẮNG NGHE"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0018",
+      "start_seconds": 50.6,
+      "end_seconds": 53.44,
+      "text": "ĐÀN ÔNG SỐNG VỪA ĐƯỢC NGƯỜI TA TRUYỀN THỐNG"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 3.122
+  }
+}

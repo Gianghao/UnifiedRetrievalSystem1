@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0293",
+  "source_file": "VV34-0293_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "51bd1e5382cceb94e41f0dd9621b12b69409a90dae6fe89af695afc272747e95",
+  "original_source_sha256": "be169b5d2b6477c246c9646e0f065aeea2c68a06fc49bebb0cee90dc52646310",
+  "condition": "C0",
+  "duration_seconds": 45.0725,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "hắn vừa lao khẩu pạc vừa nghiêng nghiêng tai lắng nghe tiếng nhai đường lột cốc của bọn chiến sĩ gương mặt thơ thuần phác của ông phạm phất một nụ cười trìu mến của người cha ông chợt dừng tay lao sụn hỏi trong bộ em có em có biết ngôi lầu thang lêu bịch không da em mừng suýt vồi nước bọt và ngầm nhai viếng đường phèn vào một bến mã trả lời em có thuộc đường trong khu vực ngoắt ngoẻ ni không da thuộc lao lao. bít mắt thả em vô trong đó em cũng tìm đường ra bởi trong khu vực ni nhiều cây bục bục lắm trong vườn nhà thằng lều cũng có hai cây bục bục rất cao mấy lần em đã trèo qua rào sắt lẻ chui vô vườn trèo lên ngọn cây.",
+  "segments": [
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "hắn vừa lao khẩu pạc vừa nghiêng nghiêng tai lắng nghe tiếng nhai đường lột cốc của bọn chiến sĩ gương mặt thơ thuần phác của ông phạm phất một nụ cười trìu mến của người cha ông chợt dừng tay lao sụn hỏi trong bộ em có em có biết ngôi lầu thang lêu bịch không da em mừng suýt vồi nước bọt và ngầm nhai viếng đường phèn vào một bến mã trả lời em có thuộc đường trong khu vực ngoắt ngoẻ ni không da thuộc lao lao."
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 30.1,
+      "text": "bít mắt thả em vô trong đó em cũng tìm đường ra bởi trong khu vực ni nhiều cây bục bục lắm trong vườn nhà thằng lều cũng có hai cây bục bục rất cao mấy lần em đã trèo qua rào sắt lẻ chui vô vườn trèo lên ngọn cây."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 4.949
+  }
+}

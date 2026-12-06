@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0021",
+  "source_file": "VV34-0021_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "79ed9eaaac4380efb992249187d350b3ea1a193e7e16e1b5f96ad13401f8216d",
+  "original_source_sha256": "321c9844bf8459eb2ed4c69e0f487bd9c6d91db65f0e0c18c657cd4de6da455f",
+  "condition": "C2",
+  "duration_seconds": 57.6575,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Xin chào quý vị khán giả của bài tin Đô thị 24 giờ. Tôi đang đúng vào nút rau và ngàn lĩnh, nơi với chiến trúc dành thành hệ thống này là đầu tiên cho xe điện tự ảnh sẽ sử dụng. Đây là một bước tiến quan trọng trong lộ trình đưa hàng hồ chủ tịch của Hà Nội vào năm 2030. Sáng nay, thời tiết hàng của chiếc xe này đã trên thổ lĩnh ngày cuối xuân. Một ba cao thủ ảnh đang đi dạo trên trang, đưa lát đào, đã tự lên. Cảm giả này là một xe ghi bắt đối thủy của chúng ta nhất. Vậy, sự thay đổi chiếc nặng ở hạt tầng và quả lọc sở quen của người dân. Theo ghi nhập của chúng tôi, lưu lượng xe cá nhân chạy xăng tại cư vực Ludo đã đạt 5% sau khi công cấp nặng ngoài. Thế vào đó, hệ thống Skylane, tàu điện thiên cao tiếng thứ 3 đã đạt xuống phức phục vực với đa áp. Để hỗ trợ hơn những cảm nhận của người dân, chúng tôi đã có cuộc trở thành với ông ấy Văn Tú, một khu dân cảnh bỏ. Cảm ơn các bạn đã theo dõi và hẹn gặp lại.",
+  "segments": [
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 11.14,
+      "text": "Xin chào quý vị khán giả của bài tin Đô thị 24 giờ. Tôi đang đúng vào nút rau và ngàn lĩnh, nơi với chiến trúc dành thành hệ thống này là đầu tiên cho xe điện tự ảnh sẽ sử dụng."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0002",
+      "start_seconds": 11.74,
+      "end_seconds": 17.1,
+      "text": "Đây là một bước tiến quan trọng trong lộ trình đưa hàng hồ chủ tịch của Hà Nội vào năm 2030."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0003",
+      "start_seconds": 18.1,
+      "end_seconds": 25.9,
+      "text": "Sáng nay, thời tiết hàng của chiếc xe này đã trên thổ lĩnh ngày cuối xuân. Một ba cao thủ ảnh đang đi dạo trên trang, đưa lát đào, đã tự lên."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0004",
+      "start_seconds": 25.9,
+      "end_seconds": 30.4,
+      "text": "Cảm giả này là một xe ghi bắt đối thủy của chúng ta nhất."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0005",
+      "start_seconds": 30.4,
+      "end_seconds": 34.9,
+      "text": "Vậy, sự thay đổi chiếc nặng ở hạt tầng và quả lọc sở quen của người dân."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0006",
+      "start_seconds": 34.9,
+      "end_seconds": 41.9,
+      "text": "Theo ghi nhập của chúng tôi, lưu lượng xe cá nhân chạy xăng tại cư vực Ludo đã đạt 5% sau khi công cấp nặng ngoài."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0007",
+      "start_seconds": 41.9,
+      "end_seconds": 48.9,
+      "text": "Thế vào đó, hệ thống Skylane, tàu điện thiên cao tiếng thứ 3 đã đạt xuống phức phục vực với đa áp."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0008",
+      "start_seconds": 48.9,
+      "end_seconds": 55.4,
+      "text": "Để hỗ trợ hơn những cảm nhận của người dân, chúng tôi đã có cuộc trở thành với ông ấy Văn Tú, một khu dân cảnh bỏ."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0009",
+      "start_seconds": 55.4,
+      "end_seconds": 57.657,
+      "text": "Cảm ơn các bạn đã theo dõi và hẹn gặp lại."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 2.736
+  }
+}

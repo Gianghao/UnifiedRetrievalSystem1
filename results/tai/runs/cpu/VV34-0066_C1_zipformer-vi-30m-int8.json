@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0066",
+  "source_file": "VV34-0066_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "9fafd693e77f3cf4c26600bc030600d881a3a2e78521f946afae8eaf8fb610aa",
+  "original_source_sha256": "f1fb183ee24af85e1dc9a7c49e487fe0aa6d4f8699e28959e29f606161829376",
+  "condition": "C1",
+  "duration_seconds": 53.1,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "ĐỪNG VỨT BỎ TRONG XÃ TÔI VÀ CÁC TẾ NỔI BẬT ISRAEL NHỮNG LÚC ĐẤY NẮNG NHÌN CHUNG CHÁY THỊT DA NẾU KHÔNG CÓ CĂN BỆNH THÌ KHÔNG CHỊU NỔI NHƯNG CÁI QUAN TRỌNG NHẤT LÀ NIỀM TIN CHA BẢO NHAU NGƯỜI KHÁC LÀM ĐƯỢC THÌ MÌNH CŨNG LÀM ĐƯỢC DÂN NGHỆ MÌNH CŨNG CHỊU THƯƠNG CHỊU KHÓ MÀ ĐÓ LÀ NIỀM TỰ HÀO CỦA CẢ VÙNG HIỆN TẠI TRANG TRẠI VIỆC LÀM CHO HƠN HAI TRĂM LAO ĐỘNG ĐỊA PHƯƠNG CHỦ YẾU LÀ BÀ CON DÂN TỘC THIỂU SỐ TỪ CHỖ KHÔNG BIẾT CHỮ GIỜ BÀ CON ĐÃ BIẾT DÙNG BỘ PHẬN THÔNG MINH ĐỂ THEO DÕI LỰC CHĂM SÓC CÂY CHO KHÔNG CHỈ LÀ KINH TẾ MÀ CÒN THAY ĐỔI TƯ DUY LÀM NGHỀ CHO BÀ CON ĐỪNG SỢ CỰC ĐẤT NGHỆ CHƯA BAO GIỜ ƯU ĐÃI AI MỘT CÁCH DỄ DÀNG NHƯNG NẾU BẠN ĐỦ KIÊN TRÌ ĐẤT SẼ KHÔNG PHẬN CON NGƯỜI ĐỪNG HỎI LÀ CƠ HỘI Ở MÔ CƠ HỘI NẰM NGAY DƯỚI BÀN CHÂN VÀ TRONG KHỐI ÓC CỦA MÌNH MÀ THÔI",
+  "segments": [
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0001",
+      "start_seconds": 0.04,
+      "end_seconds": 0.64,
+      "text": "ĐỪNG"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0002",
+      "start_seconds": 3.92,
+      "end_seconds": 8.0,
+      "text": "VỨT BỎ TRONG XÃ TÔI VÀ CÁC TẾ NỔI BẬT ISRAEL"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0003",
+      "start_seconds": 8.56,
+      "end_seconds": 24.08,
+      "text": "NHỮNG LÚC ĐẤY NẮNG NHÌN CHUNG CHÁY THỊT DA NẾU KHÔNG CÓ CĂN BỆNH THÌ KHÔNG CHỊU NỔI NHƯNG CÁI QUAN TRỌNG NHẤT LÀ NIỀM TIN CHA BẢO NHAU NGƯỜI KHÁC LÀM ĐƯỢC THÌ MÌNH CŨNG LÀM ĐƯỢC DÂN NGHỆ MÌNH CŨNG CHỊU THƯƠNG CHỊU KHÓ MÀ ĐÓ LÀ NIỀM TỰ HÀO CỦA CẢ VÙNG HIỆN TẠI TRANG TRẠI"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0004",
+      "start_seconds": 24.32,
+      "end_seconds": 39.4,
+      "text": "VIỆC LÀM CHO HƠN HAI TRĂM LAO ĐỘNG ĐỊA PHƯƠNG CHỦ YẾU LÀ BÀ CON DÂN TỘC THIỂU SỐ TỪ CHỖ KHÔNG BIẾT CHỮ GIỜ BÀ CON ĐÃ BIẾT DÙNG BỘ PHẬN THÔNG MINH ĐỂ THEO DÕI LỰC CHĂM SÓC CÂY CHO KHÔNG CHỈ LÀ KINH TẾ MÀ CÒN THAY ĐỔI TƯ DUY LÀM NGHỀ CHO BÀ CON ĐỪNG SỢ"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0005",
+      "start_seconds": 39.4,
+      "end_seconds": 52.24,
+      "text": "CỰC ĐẤT NGHỆ CHƯA BAO GIỜ ƯU ĐÃI AI MỘT CÁCH DỄ DÀNG NHƯNG NẾU BẠN ĐỦ KIÊN TRÌ ĐẤT SẼ KHÔNG PHẬN CON NGƯỜI ĐỪNG HỎI LÀ CƠ HỘI Ở MÔ CƠ HỘI NẰM NGAY DƯỚI BÀN CHÂN VÀ TRONG KHỐI ÓC CỦA MÌNH MÀ THÔI"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 1.59
+  }
+}

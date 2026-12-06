@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0156",
+  "source_file": "VV34-0156_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "94c683326ab4215ae179b526041e3a82129ef12a1027270ce3f2063f37411156",
+  "original_source_sha256": "a920021f3e6e432db65bb83eb469a42913e009aae0319c18d7bb407c35235d48",
+  "condition": "C1",
+  "duration_seconds": 61.38,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "ĐÂY LÀ BẢO TÀNG CHO THẾ HỆ BẠN ĐỌC ĐƯỢC ĐIỂM HIỂU ĐƯỢC TRUYỀN THỐNG CỦA NHỮNG NGƯỜI MÒ NHỮNG NGƯỜI THỢ MỎ CHỈ KHÔNG BIẾT ĐƯỢC ĐẤY LÀ TỒI TÀN CỦA NÔNG DÂN THỜI MÓC TIẾN VỀ ĐỌC XEM CHỈ ĐẬU TRONG THỜI TIẾT TẮT ĐÈN CỦA ĐẤT TỐ MUỐN HÚT ĐƯỢC MỘT LỜI THỢ MỎ KHI HỌ LÀM CHO CHỦ BÁT HÃY NHÌN TRONG CỤC MẨU ĐÂY LÀ GIAN NHẠC VỢ CHỒNG ĐĨA LE MỘT GIA ĐÌNH HỌ VỢ CHỒNG CHỈ CÓ MỘT BẠN NHỎ BÉ GẦM CÓ MỘT BẢN GẠCH GẤU MỘT CÁI MAI MỘT CÁI CUỐC MỘT SỐ BÁT MỘT ÍT MUỐI CÁI HÒM ĐÃ MỌT TRONG HÒM MỘT BÊN ĐƯỢC CẢ MỘT CÁ TRÍCH CẢ TÔM MỘT BÊN QUẦN ÁO BÊN DƯỚI LÒ MÍT THAN CÁI MÓC LÒ CẰM ĐẸP DÁN TỆ",
+  "segments": [
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 1.12,
+      "text": "ĐÂY LÀ"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0002",
+      "start_seconds": 3.2,
+      "end_seconds": 12.6,
+      "text": "BẢO TÀNG CHO THẾ HỆ BẠN ĐỌC ĐƯỢC ĐIỂM HIỂU ĐƯỢC TRUYỀN THỐNG CỦA NHỮNG NGƯỜI MÒ NHỮNG NGƯỜI THỢ MỎ CHỈ KHÔNG BIẾT ĐƯỢC ĐẤY"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0003",
+      "start_seconds": 13.2,
+      "end_seconds": 19.6,
+      "text": "LÀ TỒI TÀN CỦA NÔNG DÂN THỜI MÓC TIẾN VỀ ĐỌC XEM CHỈ ĐẬU TRONG THỜI TIẾT TẮT ĐÈN CỦA ĐẤT TỐ"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0004",
+      "start_seconds": 20.12,
+      "end_seconds": 32.84,
+      "text": "MUỐN HÚT ĐƯỢC MỘT LỜI THỢ MỎ KHI HỌ LÀM CHO CHỦ BÁT HÃY NHÌN TRONG CỤC MẨU ĐÂY LÀ GIAN NHẠC VỢ CHỒNG ĐĨA LE MỘT GIA ĐÌNH"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0005",
+      "start_seconds": 33.6,
+      "end_seconds": 38.84,
+      "text": "HỌ VỢ CHỒNG CHỈ CÓ MỘT BẠN NHỎ BÉ GẦM"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0006",
+      "start_seconds": 39.56,
+      "end_seconds": 53.96,
+      "text": "CÓ MỘT BẢN GẠCH GẤU MỘT CÁI MAI MỘT CÁI CUỐC MỘT SỐ BÁT MỘT ÍT MUỐI CÁI HÒM ĐÃ MỌT TRONG HÒM MỘT BÊN ĐƯỢC CẢ MỘT CÁ TRÍCH CẢ TÔM MỘT BÊN QUẦN ÁO BÊN DƯỚI"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0007",
+      "start_seconds": 54.56,
+      "end_seconds": 58.48,
+      "text": "LÒ MÍT THAN CÁI MÓC LÒ CẰM"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0008",
+      "start_seconds": 59.76,
+      "end_seconds": 61.2,
+      "text": "ĐẸP DÁN TỆ"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.306
+  }
+}

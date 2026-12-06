@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0193",
+  "source_file": "VV34-0193_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "5041fe4b88ddfa7152acb388442613765a97ebf9899d099800dca754d4731555",
+  "original_source_sha256": "362602036e4852b8c1082e469ad0544dfa21b10c78be5d1d877b881315f9ea56",
+  "condition": "C5",
+  "duration_seconds": 73.94,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Lại nói con cuộc chết phi tình Người ta bạc sướng của nó làm vô yếu rất nghiệp Đột lên thanh tháng Nhũng một tỷ vào nước cho đổi thương của Thế là cứ theo không Ông bộ quyết cụ vớt cái cung thể cho cô cả Bắt con đưa môi mê thuộc lũ này Tội nào Ông cùng lân hò đi ngang của kêu Mặt ngủi nhờ nhạc như người đã hỏa giờ Thế rồi Chưa tìm thấy con cụ từ phi tinh Thì chính ông đã thử Ông chết nhẹ như đua Để làm ngủ Thế rồi ông không thấy nữa Từ đấy Giá cảnh xa xụ Công cảnh Cái sức cơ bắp của mình Thế làm Làm như đấu Nhưng chẳng biết Mà Cả vôi vị Vì thật Ai có việc gì Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn",
+  "segments": [
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 5.68,
+      "text": "Lại nói con cuộc chết phi tình"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0002",
+      "start_seconds": 5.68,
+      "end_seconds": 9.76,
+      "text": "Người ta bạc sướng của nó làm vô yếu rất nghiệp"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0003",
+      "start_seconds": 9.76,
+      "end_seconds": 11.5,
+      "text": "Đột lên thanh tháng"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0004",
+      "start_seconds": 11.5,
+      "end_seconds": 14.8,
+      "text": "Nhũng một tỷ vào nước cho đổi thương của"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0005",
+      "start_seconds": 14.8,
+      "end_seconds": 17.18,
+      "text": "Thế là cứ theo không"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0006",
+      "start_seconds": 17.18,
+      "end_seconds": 21.72,
+      "text": "Ông bộ quyết cụ vớt cái cung thể cho cô cả"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0007",
+      "start_seconds": 21.72,
+      "end_seconds": 24.56,
+      "text": "Bắt con đưa môi mê thuộc lũ này"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0008",
+      "start_seconds": 24.56,
+      "end_seconds": 25.74,
+      "text": "Tội nào"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0009",
+      "start_seconds": 25.74,
+      "end_seconds": 28.42,
+      "text": "Ông cùng lân hò đi ngang của kêu"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0010",
+      "start_seconds": 28.42,
+      "end_seconds": 31.96,
+      "text": "Mặt ngủi nhờ nhạc như người đã hỏa giờ"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0011",
+      "start_seconds": 31.96,
+      "end_seconds": 33.4,
+      "text": "Thế rồi"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0012",
+      "start_seconds": 33.4,
+      "end_seconds": 36.52,
+      "text": "Chưa tìm thấy con cụ từ phi tinh"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0013",
+      "start_seconds": 36.52,
+      "end_seconds": 38.32,
+      "text": "Thì chính ông đã thử"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0014",
+      "start_seconds": 38.32,
+      "end_seconds": 40.34,
+      "text": "Ông chết nhẹ như đua"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0015",
+      "start_seconds": 40.34,
+      "end_seconds": 41.84,
+      "text": "Để làm ngủ"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0016",
+      "start_seconds": 41.84,
+      "end_seconds": 43.72,
+      "text": "Thế rồi ông không thấy nữa"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0017",
+      "start_seconds": 43.72,
+      "end_seconds": 44.88,
+      "text": "Từ đấy"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0018",
+      "start_seconds": 44.88,
+      "end_seconds": 46.18,
+      "text": "Giá cảnh xa xụ"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0019",
+      "start_seconds": 46.18,
+      "end_seconds": 47.26,
+      "text": "Công cảnh"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0020",
+      "start_seconds": 47.26,
+      "end_seconds": 49.16,
+      "text": "Cái sức cơ bắp của mình"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0021",
+      "start_seconds": 49.16,
+      "end_seconds": 50.28,
+      "text": "Thế làm"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0022",
+      "start_seconds": 50.28,
+      "end_seconds": 52.54,
+      "text": "Làm như đấu"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0023",
+      "start_seconds": 52.54,
+      "end_seconds": 53.6,
+      "text": "Nhưng chẳng biết"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0024",
+      "start_seconds": 53.6,
+      "end_seconds": 54.26,
+      "text": "Mà"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0025",
+      "start_seconds": 54.26,
+      "end_seconds": 55.38,
+      "text": "Cả vôi vị"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0026",
+      "start_seconds": 55.38,
+      "end_seconds": 56.82,
+      "text": "Vì thật"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0027",
+      "start_seconds": 56.82,
+      "end_seconds": 57.92,
+      "text": "Ai có việc gì"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0028",
+      "start_seconds": 57.92,
+      "end_seconds": 73.94,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 10.724
+  }
+}

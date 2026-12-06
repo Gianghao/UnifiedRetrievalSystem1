@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0193",
+  "source_file": "VV34-0193_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "5041fe4b88ddfa7152acb388442613765a97ebf9899d099800dca754d4731555",
+  "original_source_sha256": "362602036e4852b8c1082e469ad0544dfa21b10c78be5d1d877b881315f9ea56",
+  "condition": "C5",
+  "duration_seconds": 73.94,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "lại nói con cuốc chết vì tình người ta bạc sướng của nó làm bồ yêu rất nghiệp đổ lên thành thái nhúng một tý vào nước cho đối tượng uống thế là cứ theo không ông bố quyết cứu vớt cái cung thành cho cô cả bằng con đường buồn mê thối lối này tối nào ông cũng lần lò đi nghe cuốc kêu mặt ngùi nhét. nhớ nhác những người đã quá sợ thế rồi chưa tìm thấy con cuốc tử phi tinh thì chính ông đã thử ông chết nhẹ như đua để chăm ngủ thế rồi ông không thể ngờ từ đẩy ra cành xa xuống cùng cả dung cái sức cơ bắp của mình như thế lắm làm như trâu nhưng chẳng biết mà cả voi vịt vì ai có việc gì cũng mượn câu. ai cũng có quyền đùa bớn cẩu ngay cả cái tên quỳ đẻ của người ta cũng biến báo thành quyền cầu quyền anh quyền và bây giờ sẽ bỗng là là quyền.",
+  "segments": [
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "lại nói con cuốc chết vì tình người ta bạc sướng của nó làm bồ yêu rất nghiệp đổ lên thành thái nhúng một tý vào nước cho đối tượng uống thế là cứ theo không ông bố quyết cứu vớt cái cung thành cho cô cả bằng con đường buồn mê thối lối này tối nào ông cũng lần lò đi nghe cuốc kêu mặt ngùi nhét."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "nhớ nhác những người đã quá sợ thế rồi chưa tìm thấy con cuốc tử phi tinh thì chính ông đã thử ông chết nhẹ như đua để chăm ngủ thế rồi ông không thể ngờ từ đẩy ra cành xa xuống cùng cả dung cái sức cơ bắp của mình như thế lắm làm như trâu nhưng chẳng biết mà cả voi vịt vì ai có việc gì cũng mượn câu."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 72.48,
+      "text": "ai cũng có quyền đùa bớn cẩu ngay cả cái tên quỳ đẻ của người ta cũng biến báo thành quyền cầu quyền anh quyền và bây giờ sẽ bỗng là là quyền."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 5.191
+  }
+}

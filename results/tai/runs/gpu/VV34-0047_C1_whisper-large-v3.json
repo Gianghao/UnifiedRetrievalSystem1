@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0047",
+  "source_file": "VV34-0047_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "97a4edbdd55f3b1c32d25d3755d6a9c6391184456ef735ef2795c75657e05283",
+  "original_source_sha256": "50f1e3d777f8805aff9e27a71e539cc49c2ffa37966963d534ea1e270184ff06",
+  "condition": "C1",
+  "duration_seconds": 54.24,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Đó là điều em trân trọng nhất, nhưng nếu cứ giữ khư khư cách hát cũ, e rằng các bạn cùng trang lứa sẽ khó tiếp nhận. Em hối lại trên nền nhạc bao phi để tạo cảm giác phần lưỡi chiêu một chút, nhưng phần luyến nảy, kỹ thuật vang rèn nền nảy thì em tuyệt đối giữ đúng phần mực của các cụ truyền lại. Vâng, em muốn chứng minh rằng Quan họa có thể sống trong tay nghe Của người trẻ hàng ngày Chứ không chỉ ở trên sân khấu hội hè Lúc đầu các cụ cũng hơi ngạc nhiên Có cụ còn bảo Sao lại đưa tiếng trống, tiếng đàn lạ lẫm thế này vào Nhưng khi nghe kỹ Thế em vẫn giữ được cái tình của quan họa Các cụ lại ủng hộ Tại làng Diềm, mọi người bây giờ cũng cởi mở hơn nhiều Quan họa là tình người, tình đất Dù đi đâu, thế cảnh người ta tụ họp đông đảo Em lại nhớ về tiếng hát giữa các liền anh liền chị quê mình",
+  "segments": [
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 9.0,
+      "text": "Đó là điều em trân trọng nhất, nhưng nếu cứ giữ khư khư cách hát cũ, e rằng các bạn cùng trang lứa sẽ khó tiếp nhận."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0002",
+      "start_seconds": 9.0,
+      "end_seconds": 22.0,
+      "text": "Em hối lại trên nền nhạc bao phi để tạo cảm giác phần lưỡi chiêu một chút, nhưng phần luyến nảy, kỹ thuật vang rèn nền nảy thì em tuyệt đối giữ đúng phần mực của các cụ truyền lại."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0003",
+      "start_seconds": 22.0,
+      "end_seconds": 24.46,
+      "text": "Vâng, em muốn chứng minh rằng"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0004",
+      "start_seconds": 24.46,
+      "end_seconds": 26.38,
+      "text": "Quan họa có thể sống trong tay nghe"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0005",
+      "start_seconds": 26.38,
+      "end_seconds": 28.34,
+      "text": "Của người trẻ hàng ngày"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0006",
+      "start_seconds": 28.34,
+      "end_seconds": 31.14,
+      "text": "Chứ không chỉ ở trên sân khấu hội hè"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0007",
+      "start_seconds": 31.14,
+      "end_seconds": 33.48,
+      "text": "Lúc đầu các cụ cũng hơi ngạc nhiên"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0008",
+      "start_seconds": 33.48,
+      "end_seconds": 34.44,
+      "text": "Có cụ còn bảo"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0009",
+      "start_seconds": 34.44,
+      "end_seconds": 37.56,
+      "text": "Sao lại đưa tiếng trống, tiếng đàn lạ lẫm thế này vào"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0010",
+      "start_seconds": 37.56,
+      "end_seconds": 38.86,
+      "text": "Nhưng khi nghe kỹ"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0011",
+      "start_seconds": 38.86,
+      "end_seconds": 41.5,
+      "text": "Thế em vẫn giữ được cái tình của quan họa"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0012",
+      "start_seconds": 41.5,
+      "end_seconds": 42.44,
+      "text": "Các cụ lại ủng hộ"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0013",
+      "start_seconds": 42.44,
+      "end_seconds": 45.66,
+      "text": "Tại làng Diềm, mọi người bây giờ cũng cởi mở hơn nhiều"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0014",
+      "start_seconds": 45.66,
+      "end_seconds": 47.8,
+      "text": "Quan họa là tình người, tình đất"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0015",
+      "start_seconds": 47.8,
+      "end_seconds": 50.44,
+      "text": "Dù đi đâu, thế cảnh người ta tụ họp đông đảo"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0016",
+      "start_seconds": 50.44,
+      "end_seconds": 53.58,
+      "text": "Em lại nhớ về tiếng hát giữa các liền anh liền chị quê mình"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 7.988
+  }
+}

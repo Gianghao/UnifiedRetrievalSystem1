@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0021",
+  "source_file": "VV34-0021_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "3883d99f2474531527596d88c6a1b43a071e3b5c0d80b062e1d9731fe6380e93",
+  "original_source_sha256": "321c9844bf8459eb2ed4c69e0f487bd9c6d91db65f0e0c18c657cd4de6da455f",
+  "condition": "C1",
+  "duration_seconds": 57.6575,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "xin chào quý vị khán giả của bản tin đô thị hai tư giả tôi đang đứng tại nút giao vành đai bốn nơi vừa chính thức hành thành hệ thống làn bường ưu tiên cho xe điện tự hành và xe đạp trở lối đây là một bước tiến quan trọng trong lộ trình đưa hà nội trở thành sách vẹn ở năm hai không ba mươi sáng nay thời tiết hà nội có chiếc xe lạnh đặc trưng của những ngày cuối xuân một bát cao tuổi đang đi dạo trên vỉa hè với lát đá tự nhiên đã thu hênh cái giờ này mà đạp xe đi bát ph sự thay đổi không chỉ nằm ở hạ tầng mà còn ở thói quen của người dân theo ghi nhận của chúng tôi lưu lượng xe cá nhân chạy xăng tại khu vực lô đô đã giảm mười lăm phần trăm so với cùng kỳ năm ngoái thay vào đó hệ thống skyline tàu điện trên cao tuyến số ba đã đạt công suất phục tối đa vào cao điểm để hiểu rõ hơn về cảm nhận của người dân chúng tôi đã có cuộc trò chụp ngắn với ông nguyễn văn tú một cư dân gắn bó hơn sáu mươi năm.",
+  "segments": [
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 1.0,
+      "text": "xin chào quý vị khán giả của bản tin đô thị hai tư giả tôi đang đứng tại nút giao vành đai bốn nơi vừa chính thức hành thành hệ thống làn bường ưu tiên cho xe điện tự hành và xe đạp trở lối đây là một bước tiến quan trọng trong lộ trình đưa hà nội trở thành sách vẹn ở năm hai không ba mươi sáng nay thời tiết hà nội có chiếc xe lạnh đặc trưng của những ngày cuối xuân một bát cao tuổi đang đi dạo trên vỉa hè với lát đá tự nhiên đã thu hênh cái giờ này mà đạp xe đi bát ph"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 30.02,
+      "text": "sự thay đổi không chỉ nằm ở hạ tầng mà còn ở thói quen của người dân theo ghi nhận của chúng tôi lưu lượng xe cá nhân chạy xăng tại khu vực lô đô đã giảm mười lăm phần trăm so với cùng kỳ năm ngoái thay vào đó hệ thống skyline tàu điện trên cao tuyến số ba đã đạt công suất phục tối đa vào cao điểm để hiểu rõ hơn về cảm nhận của người dân chúng tôi đã có cuộc trò chụp ngắn với ông nguyễn văn tú một cư dân gắn bó hơn sáu mươi năm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 9.608
+  }
+}

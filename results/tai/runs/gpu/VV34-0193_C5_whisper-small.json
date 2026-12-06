@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0193",
+  "source_file": "VV34-0193_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "5041fe4b88ddfa7152acb388442613765a97ebf9899d099800dca754d4731555",
+  "original_source_sha256": "362602036e4852b8c1082e469ad0544dfa21b10c78be5d1d877b881315f9ea56",
+  "condition": "C5",
+  "duration_seconds": 73.94,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Lại nói, con quốc chế phi tinh, người ta bạc sướng của nó làm vô yêu rất nghiệm, đột lên thanh thẳng, nhục một tỷ vang được cho đột thường của, thế là cưỡng theo không, ông bộ nguyện cụ vỡn cái cũng thể cho câu cà. bằng con đường của mấy thuộc lụt nay, tội nào, ông cũng rất ngon đi nghe của Kéo, mặt người nhờ nhạc những người đã hoạn dường. Thế rồi, chưa chím thấy con của tự phía tim, thế chính ông đà thử, ông chịt nhè những đô, để áp ngủ thế rồi, ông gợi dây nơi vợ, tư đẩy là cành xa sổ, cùng cả những cải sức cơ bắt của miền điên, để làm như đâu, nhưng chẳng biết mà, cả voi vĩnh, vì ai có việc viện của nguồn cầu và ai cũng có quyền đô bận cầu. Nãy càng bải tên quên đẹp của 4 người ta cũng biển bảo thanh quên, cầu quên, ăn quên và bấy giờ sẽ bọng ra là quên.",
+  "segments": [
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 22.0,
+      "text": "Lại nói, con quốc chế phi tinh, người ta bạc sướng của nó làm vô yêu rất nghiệm, đột lên thanh thẳng, nhục một tỷ vang được cho đột thường của, thế là cưỡng theo không, ông bộ nguyện cụ vỡn cái cũng thể cho câu cà."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0002",
+      "start_seconds": 22.0,
+      "end_seconds": 32.2,
+      "text": "bằng con đường của mấy thuộc lụt nay, tội nào, ông cũng rất ngon đi nghe của Kéo, mặt người nhờ nhạc những người đã hoạn dường."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0003",
+      "start_seconds": 32.2,
+      "end_seconds": 62.16,
+      "text": "Thế rồi, chưa chím thấy con của tự phía tim, thế chính ông đà thử, ông chịt nhè những đô, để áp ngủ thế rồi, ông gợi dây nơi vợ, tư đẩy là cành xa sổ, cùng cả những cải sức cơ bắt của miền điên, để làm như đâu, nhưng chẳng biết mà, cả voi vĩnh, vì ai có việc viện của nguồn cầu và ai cũng có quyền đô bận cầu."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0004",
+      "start_seconds": 62.2,
+      "end_seconds": 73.8,
+      "text": "Nãy càng bải tên quên đẹp của 4 người ta cũng biển bảo thanh quên, cầu quên, ăn quên và bấy giờ sẽ bọng ra là quên."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.217
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0021",
+  "source_file": "VV34-0021_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "00f66c3d7f9a4b954a3f8dd1bcbf916f6fded977e4c955acfcdcb6103ddc1da7",
+  "original_source_sha256": "321c9844bf8459eb2ed4c69e0f487bd9c6d91db65f0e0c18c657cd4de6da455f",
+  "condition": "C3",
+  "duration_seconds": 57.6575,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Xin chào quý vị khán giả của bản tin Đô Thị 2 tư giả. Tôi đang đứng tại Nú Giâu, Vành Đai 4, nơi với chính thức khánh thành hệ thống nằm gồm ưu tiên cho xe điện tự hành và xe đạp trợ lực. Đây là một bước tiền quan trọng trong lỗ trình đưa Hà Nội trở thành thành phố xanh bèn vụng vào năm 2030. Sáng nay, thời tiết Hà Nội vô trú xe nạy đặc trưng của những ngày cuối xuân, một ba cao tội đang đi dạo trên dựa hệ với lắp giả tự nhiên đã thôn lên. Cái rời này mà đạp xe đi bắt vũ thì đúng là nhất. Thật vậy, sự thay đổi không chỉ nằm ở hạn tầng, mà còn ở thói quen của người dân. Theo ý nhật của chúng tôi, lưu lượng xe cá nhân chạy sang tại khu vực lưu đô đã giảm 15% sau với cùng kỷ lăm ngoái. Thay vào đó, hệ thống Skyland, tạo điện chinh cao tuyên số 3 đã đạt vốn sức phục vụ tôi đã vào là cao điểm. Để hầu rõ hơn về cảm nhận của người dân, chúng tôi đã có cuộc trò chuyện ngắn với ông Nguyên Mân Tú, một người dân gắn bỏ một phục cụ hơn 60 năm.",
+  "segments": [
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 17.68,
+      "text": "Xin chào quý vị khán giả của bản tin Đô Thị 2 tư giả. Tôi đang đứng tại Nú Giâu, Vành Đai 4, nơi với chính thức khánh thành hệ thống nằm gồm ưu tiên cho xe điện tự hành và xe đạp trợ lực. Đây là một bước tiền quan trọng trong lỗ trình đưa Hà Nội trở thành thành phố xanh bèn vụng vào năm 2030."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0002",
+      "start_seconds": 17.68,
+      "end_seconds": 26.28,
+      "text": "Sáng nay, thời tiết Hà Nội vô trú xe nạy đặc trưng của những ngày cuối xuân, một ba cao tội đang đi dạo trên dựa hệ với lắp giả tự nhiên đã thôn lên."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0003",
+      "start_seconds": 26.28,
+      "end_seconds": 34.84,
+      "text": "Cái rời này mà đạp xe đi bắt vũ thì đúng là nhất. Thật vậy, sự thay đổi không chỉ nằm ở hạn tầng, mà còn ở thói quen của người dân."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0004",
+      "start_seconds": 34.84,
+      "end_seconds": 41.88,
+      "text": "Theo ý nhật của chúng tôi, lưu lượng xe cá nhân chạy sang tại khu vực lưu đô đã giảm 15% sau với cùng kỷ lăm ngoái."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0005",
+      "start_seconds": 41.88,
+      "end_seconds": 49.0,
+      "text": "Thay vào đó, hệ thống Skyland, tạo điện chinh cao tuyên số 3 đã đạt vốn sức phục vụ tôi đã vào là cao điểm."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0006",
+      "start_seconds": 49.0,
+      "end_seconds": 57.0,
+      "text": "Để hầu rõ hơn về cảm nhận của người dân, chúng tôi đã có cuộc trò chuyện ngắn với ông Nguyên Mân Tú, một người dân gắn bỏ một phục cụ hơn 60 năm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.018
+  }
+}

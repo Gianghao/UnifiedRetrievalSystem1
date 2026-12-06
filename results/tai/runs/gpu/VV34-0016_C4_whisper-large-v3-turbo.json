@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0016",
+  "source_file": "VV34-0016_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "89e12307a781e9a24515106f9477ce042ee1b2db757ae499d4e3657079cf2838",
+  "original_source_sha256": "4b20164bc170634645f9b813a1d55ed1c31c9e9eef19cdb06e443df20a0b0280",
+  "condition": "C4",
+  "duration_seconds": 56.58,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Ngớ được bố chữ chào thanh, con gái nâu lòng của anh chi nhắc sắc, cháu ngoài thay thủ hoang thi Tôi nói khó là làm chi, để rồi hạt cho ba con ở đấy và chào thanh cung nghe chữ Đã mê cháu vẫn chưa ở cư, con nằm đông xa được, chữ cháu thích được bóng em Phải hay bóng em trai, nói cho ông biết để hạt mong cháu rào Ông ra mù gật đâu miền cười, hãy tho, tay mò đến giấy đàn, mọi người ngồi quanh góc đá sủng xịt đến ông sầm, mấy con bò gật chim mắt ngủ, bọt mẹt thục tan, tù, tiếng đàn bầu rèo bắt tay lên treo lơi cá của ông sầm, bẻ thanh chưa hiểu thấu nghĩa lơi cá, nhưng hai mắt của bé chim chim, bẻ lặng nghe tiếng đàn ông sầm, những người ngồi quanh bẻ thanh, luôn biệt đời treo từng lơi cá của ông sầm.",
+  "segments": [
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.68,
+      "text": "Ngớ được bố chữ chào thanh, con gái nâu lòng của anh chi nhắc sắc, cháu ngoài thay thủ hoang thi"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0002",
+      "start_seconds": 8.68,
+      "end_seconds": 15.02,
+      "text": "Tôi nói khó là làm chi, để rồi hạt cho ba con ở đấy và chào thanh cung nghe chữ"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0003",
+      "start_seconds": 15.02,
+      "end_seconds": 22.16,
+      "text": "Đã mê cháu vẫn chưa ở cư, con nằm đông xa được, chữ cháu thích được bóng em"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0004",
+      "start_seconds": 22.16,
+      "end_seconds": 27.0,
+      "text": "Phải hay bóng em trai, nói cho ông biết để hạt mong cháu rào"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0005",
+      "start_seconds": 27.0,
+      "end_seconds": 55.06,
+      "text": "Ông ra mù gật đâu miền cười, hãy tho, tay mò đến giấy đàn, mọi người ngồi quanh góc đá sủng xịt đến ông sầm, mấy con bò gật chim mắt ngủ, bọt mẹt thục tan, tù, tiếng đàn bầu rèo bắt tay lên treo lơi cá của ông sầm, bẻ thanh chưa hiểu thấu nghĩa lơi cá, nhưng hai mắt của bé chim chim, bẻ lặng nghe tiếng đàn ông sầm, những người ngồi quanh bẻ thanh, luôn biệt đời treo từng lơi cá của ông sầm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 1.924
+  }
+}

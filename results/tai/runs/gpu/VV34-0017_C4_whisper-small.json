@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0017",
+  "source_file": "VV34-0017_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "6ea52ddcc75a74e6b42acde9798db29efa30f8953fa8aa443b20b8478e7f5a36",
+  "original_source_sha256": "c0cc6b53d1f566499f6129edd1863e9909202936c8bfc27c032125fe5cc0e485",
+  "condition": "C4",
+  "duration_seconds": 70.0625,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Mùa Xuân năm 1789, vô quang Trung đại phá quân thanh, lê chiều thống lại trạy theo quân thanh, định tinh kế phục quốc tiếp. Trần danh án ở lại trốn trăm dân gian. Vô quang Trung cử ngôi thời nhậm, nhiều lần đến mời ông ra làm việc, nhưng ông kiên quyết cựu tuyệt tỏ rõ một lòng chung với nhà Lê hoa câu thư. Người sau bên mộ rơ tay trỏ, tiến sĩ đời Lê cũng hội trần. Trong thời gian lãng mạn này, Trần Dây Ngán đã gặp nguyên gia nhiều, một cụ thần Nhà Lê cũng kiên quyết cựu biệt làm quan với Tây Sơn. Hai vị cụ công thần này, cùng Chí Khí, đã hai nhà thơ lớn, rất ý học tâm đầu, đã gặp nhau là bàn chuyện thơ phố. Một lần, nguyên gia thiệu đọc cho bạn nhịp bài thơ, khóc thị bằng mới làm có câu. Đọc bản gương ra tìm lấy bóng, khép manh áo lại để riêng hơi. trển danh án thán phục thơ quốc âm, cũng bóng bảy sâu sắc, dính giải ra hán văn đẹp so sánh, phá tói lăng ra tầm cựu ảnh, trùm phong khách tử hộ dư hương.",
+  "segments": [
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.0,
+      "text": "Mùa Xuân năm 1789, vô quang Trung đại phá quân thanh, lê chiều thống lại trạy theo quân thanh,"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0002",
+      "start_seconds": 8.0,
+      "end_seconds": 13.0,
+      "text": "định tinh kế phục quốc tiếp. Trần danh án ở lại trốn trăm dân gian."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0003",
+      "start_seconds": 13.0,
+      "end_seconds": 20.0,
+      "text": "Vô quang Trung cử ngôi thời nhậm, nhiều lần đến mời ông ra làm việc, nhưng ông kiên quyết cựu tuyệt tỏ rõ một lòng"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0004",
+      "start_seconds": 20.0,
+      "end_seconds": 27.0,
+      "text": "chung với nhà Lê hoa câu thư. Người sau bên mộ rơ tay trỏ, tiến sĩ đời Lê cũng hội trần."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0005",
+      "start_seconds": 27.0,
+      "end_seconds": 36.0,
+      "text": "Trong thời gian lãng mạn này, Trần Dây Ngán đã gặp nguyên gia nhiều, một cụ thần Nhà Lê cũng kiên quyết cựu biệt làm quan với Tây Sơn."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0006",
+      "start_seconds": 36.0,
+      "end_seconds": 45.0,
+      "text": "Hai vị cụ công thần này, cùng Chí Khí, đã hai nhà thơ lớn, rất ý học tâm đầu, đã gặp nhau là bàn chuyện thơ phố."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0007",
+      "start_seconds": 45.0,
+      "end_seconds": 51.0,
+      "text": "Một lần, nguyên gia thiệu đọc cho bạn nhịp bài thơ, khóc thị bằng mới làm có câu."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0008",
+      "start_seconds": 51.0,
+      "end_seconds": 56.0,
+      "text": "Đọc bản gương ra tìm lấy bóng, khép manh áo lại để riêng hơi."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0009",
+      "start_seconds": 56.0,
+      "end_seconds": 60.8,
+      "text": "trển danh án thán phục thơ quốc âm, cũng bóng bảy sâu sắc,"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0010",
+      "start_seconds": 60.8,
+      "end_seconds": 69.8,
+      "text": "dính giải ra hán văn đẹp so sánh, phá tói lăng ra tầm cựu ảnh, trùm phong khách tử hộ dư hương."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 6.476
+  }
+}

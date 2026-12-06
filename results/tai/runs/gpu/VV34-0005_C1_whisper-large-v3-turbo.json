@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0005",
+  "source_file": "VV34-0005_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "e0f87752a551079c031481c570a0ea0df91cdad790af4893cb9bdca39cb4105f",
+  "original_source_sha256": "48afb42e4c8003721e48572a05da8f6d90acca61ad299787a3da9e4c79c26109",
+  "condition": "C1",
+  "duration_seconds": 61.2,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Các tác phẩm trong một thư vẽ trang lâu nhà mưa năm 2016 Chủ đề mô dị xe nhà búc của học sinh trường tiểu học của quốc khái thật sự đa dạng về mẫu sạc và hình thức thể hiện Có em chọn các vẽ giản dịch chỉ một đôi cơm mẹ lầu Ngợi lên sướng hát hạnh phúc của gia đình Có em lại khắc họa dòng sướng lúc đánh cạnh trường Nước trong xanh 21 giờ bóng cây Nhưng một môi nước với một trời sạch đẹp Như vẽ hồn như là hình phản khác và phản ánh khát vọng, chân thành của trẻ thơ về một đội tỷ sanh, an toàn và hạnh phúc. Được trường, đợt trường, thường thủ học, một quốc khái nữ hoại sĩ Nguyễn Thị Thúy Hường cho biết với giao lưu nghệ thuật quốc tế là cơ hội, ghi bảo để học sinh hoàng liệt được tiếp xúc trực tiếp với những tiền tuổi đôi người, của họ họa vào biển Việt Nam, cũng như thế giới mình. Để không chỉ là dịp các em mở rộng tầm nhìn với những tình yêu nghệ thuật, Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn",
+  "segments": [
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0001",
+      "start_seconds": 0.72,
+      "end_seconds": 4.5,
+      "text": "Các tác phẩm trong một thư vẽ trang lâu nhà mưa năm 2016"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0002",
+      "start_seconds": 4.5,
+      "end_seconds": 9.3,
+      "text": "Chủ đề mô dị xe nhà búc của học sinh trường tiểu học của quốc khái"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0003",
+      "start_seconds": 9.3,
+      "end_seconds": 12.02,
+      "text": "thật sự đa dạng về mẫu sạc và hình thức thể hiện"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0004",
+      "start_seconds": 12.02,
+      "end_seconds": 15.72,
+      "text": "Có em chọn các vẽ giản dịch chỉ một đôi cơm mẹ lầu"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0005",
+      "start_seconds": 15.72,
+      "end_seconds": 18.68,
+      "text": "Ngợi lên sướng hát hạnh phúc của gia đình"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0006",
+      "start_seconds": 18.68,
+      "end_seconds": 21.36,
+      "text": "Có em lại khắc họa dòng sướng lúc đánh cạnh trường"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0007",
+      "start_seconds": 21.36,
+      "end_seconds": 24.26,
+      "text": "Nước trong xanh 21 giờ bóng cây"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0008",
+      "start_seconds": 24.26,
+      "end_seconds": 26.22,
+      "text": "Nhưng một môi nước với một trời sạch đẹp"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0009",
+      "start_seconds": 26.82,
+      "end_seconds": 28.72,
+      "text": "Như vẽ hồn như là hình phản khác"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0010",
+      "start_seconds": 28.72,
+      "end_seconds": 34.42,
+      "text": "và phản ánh khát vọng, chân thành của trẻ thơ về một đội tỷ sanh, an toàn và hạnh phúc."
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0011",
+      "start_seconds": 35.24,
+      "end_seconds": 40.4,
+      "text": "Được trường, đợt trường, thường thủ học, một quốc khái nữ hoại sĩ Nguyễn Thị Thúy Hường cho biết"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0012",
+      "start_seconds": 40.4,
+      "end_seconds": 43.04,
+      "text": "với giao lưu nghệ thuật quốc tế là cơ hội,"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0013",
+      "start_seconds": 43.74,
+      "end_seconds": 47.56,
+      "text": "ghi bảo để học sinh hoàng liệt được tiếp xúc trực tiếp với những tiền tuổi đôi người,"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0014",
+      "start_seconds": 48.16,
+      "end_seconds": 51.44,
+      "text": "của họ họa vào biển Việt Nam, cũng như thế giới mình."
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0015",
+      "start_seconds": 52.44,
+      "end_seconds": 56.12,
+      "text": "Để không chỉ là dịp các em mở rộng tầm nhìn với những tình yêu nghệ thuật,"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0016",
+      "start_seconds": 56.12,
+      "end_seconds": 61.2,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 2.882
+  }
+}

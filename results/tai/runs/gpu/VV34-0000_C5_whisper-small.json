@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0000",
+  "source_file": "VV34-0000_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "a198fd3e6ca29eee70c6c05272618ba452edc269bc77695c0361fc7952fa99f6",
+  "original_source_sha256": "4e8ef8b2b379e36bef2b662b677102489f0c10365bb5c43e6dbaae33c9d4b73a",
+  "condition": "C5",
+  "duration_seconds": 45.3,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Ví tưởng cục hệ xuất hiện xuyên giúp chương trình trong lợi một bật lạc cục hệ và tháo quân, chương trình có sự xếp của giảm cục hệ giảm cục hệ giảm trong chương trình gặp nhau cuối năm, hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ đặc biệt thái trên kênh tv3, giúp đỡ, giúp đỡ, giúp đỡ, giúp đỡ, giúp đỡ, giúp đỡ, giúp đỡ, giúp đỡ.",
+  "segments": [
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "Ví tưởng cục hệ xuất hiện xuyên giúp chương trình trong lợi một bật lạc cục hệ và tháo quân, chương trình có sự xếp của giảm cục hệ giảm cục hệ giảm trong chương trình gặp nhau cuối năm, hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ giảm cục hệ"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 45.0,
+      "text": "đặc biệt thái trên kênh tv3, giúp đỡ, giúp đỡ, giúp đỡ, giúp đỡ, giúp đỡ, giúp đỡ, giúp đỡ, giúp đỡ."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.672
+  }
+}

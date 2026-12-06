@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0148",
+  "source_file": "VV34-0148_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "78ccf83f0fe4e74829e27eb39c4898e5613e93f4dc16afc56e5817868b067f32",
+  "original_source_sha256": "c6606e144dd34569959b65376faef68b89b6b1ced2b07216ff00648dbb392fc9",
+  "condition": "C1",
+  "duration_seconds": 47.3,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Làng lọc, cái làng quê lợi lói, bám quanh viền lùi châm, ma làng, trước, đổi mới diễn ra càng dữ dội hơn, được xem là điểm nóng với những biến động, xung đột, sai lầm, đầy thách thức, cam go, của công cuộc cải cách thuộc đất, cùng với những biến chứng của căn bệnh quan liêu, cửa quyền, gây bẻ kết cánh của một số người nhân danh đảng, lợi dụng uy tín của đảng, của tập thể, để mưu cầu danh lợi riêng cho chính mình với những toan tính thanh trừng lẫn nhau giữa các chi phái, dòng họ để tranh giành quyền lợi mâm trên mâm dưới cho dòng họ người thân và gia đình đã khiến cho cuộc sống của người dân nơi đây càng khốn khổ hơn rơi vào bi kịch",
+  "segments": [
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0001",
+      "start_seconds": 0.7,
+      "end_seconds": 28.12,
+      "text": "Làng lọc, cái làng quê lợi lói, bám quanh viền lùi châm, ma làng, trước, đổi mới diễn ra càng dữ dội hơn, được xem là điểm nóng với những biến động, xung đột, sai lầm, đầy thách thức, cam go, của công cuộc cải cách thuộc đất, cùng với những biến chứng của căn bệnh quan liêu, cửa quyền, gây bẻ kết cánh của một số người nhân danh đảng, lợi dụng uy tín của đảng, của tập thể,"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0002",
+      "start_seconds": 28.12,
+      "end_seconds": 30.78,
+      "text": "để mưu cầu danh lợi riêng cho chính mình"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0003",
+      "start_seconds": 30.78,
+      "end_seconds": 32.32,
+      "text": "với những toan tính"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0004",
+      "start_seconds": 32.32,
+      "end_seconds": 33.74,
+      "text": "thanh trừng lẫn nhau"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0005",
+      "start_seconds": 33.74,
+      "end_seconds": 35.74,
+      "text": "giữa các chi phái, dòng họ"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0006",
+      "start_seconds": 35.74,
+      "end_seconds": 37.44,
+      "text": "để tranh giành quyền lợi"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0007",
+      "start_seconds": 37.44,
+      "end_seconds": 39.56,
+      "text": "mâm trên mâm dưới cho dòng họ"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0008",
+      "start_seconds": 39.56,
+      "end_seconds": 41.22,
+      "text": "người thân và gia đình"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0009",
+      "start_seconds": 41.22,
+      "end_seconds": 44.3,
+      "text": "đã khiến cho cuộc sống của người dân nơi đây"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0010",
+      "start_seconds": 44.3,
+      "end_seconds": 45.52,
+      "text": "càng khốn khổ hơn"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0011",
+      "start_seconds": 45.52,
+      "end_seconds": 46.68,
+      "text": "rơi vào bi kịch"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 1.913
+  }
+}

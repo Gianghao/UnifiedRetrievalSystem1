@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0148",
+  "source_file": "VV34-0148_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "78ccf83f0fe4e74829e27eb39c4898e5613e93f4dc16afc56e5817868b067f32",
+  "original_source_sha256": "c6606e144dd34569959b65376faef68b89b6b1ced2b07216ff00648dbb392fc9",
+  "condition": "C1",
+  "duration_seconds": 47.3,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Lạng lọc, cái lạng quê lợi lói, bán quanh viên hủy châm, ma lạng, trước, đổi mới diễn ra càng giữa sội hơn, được xem là điệp nóng, với những biến động, xung đột, sai lầm, đầy, thách thức, cam go của công, của cải cách cựu đất, cùng với những biến chứng của căn bệnh quan liêu, cửa quyền, gây bề kết cánh của một số người nhân danh đạo, lợi dụng y tín của đạo, của tập, hệ để mưu cầu danh lợi riêng cho chính mình với những tân tính thanh chừng lẫn nhau giữa các chi phái dòng họ để tranh giánh quyền lợi, mâm chiên mâm dưới cho dòng họ, người thân và gia đình đã khiến cho cuộc sống của người dân nơi đây cao khốn khổ hơn rơi vào bi kịch.",
+  "segments": [
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 9.2,
+      "text": "Lạng lọc, cái lạng quê lợi lói, bán quanh viên hủy châm, ma lạng, trước, đổi mới diễn ra càng giữa sội hơn,"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0002",
+      "start_seconds": 9.2,
+      "end_seconds": 16.52,
+      "text": "được xem là điệp nóng, với những biến động, xung đột, sai lầm, đầy, thách thức, cam go của công,"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0003",
+      "start_seconds": 16.52,
+      "end_seconds": 21.72,
+      "text": "của cải cách cựu đất, cùng với những biến chứng của căn bệnh quan liêu, cửa quyền,"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0004",
+      "start_seconds": 21.72,
+      "end_seconds": 27.76,
+      "text": "gây bề kết cánh của một số người nhân danh đạo, lợi dụng y tín của đạo, của tập,"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0005",
+      "start_seconds": 27.76,
+      "end_seconds": 33.6,
+      "text": "hệ để mưu cầu danh lợi riêng cho chính mình với những tân tính thanh chừng lẫn"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0006",
+      "start_seconds": 33.6,
+      "end_seconds": 39.32,
+      "text": "nhau giữa các chi phái dòng họ để tranh giánh quyền lợi, mâm chiên mâm dưới cho"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0007",
+      "start_seconds": 39.32,
+      "end_seconds": 44.52,
+      "text": "dòng họ, người thân và gia đình đã khiến cho cuộc sống của người dân nơi"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0008",
+      "start_seconds": 44.52,
+      "end_seconds": 47.3,
+      "text": "đây cao khốn khổ hơn rơi vào bi kịch."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 2.701
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0016",
+  "source_file": "VV34-0016_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "15c7c150af9fa5a1d56c2644979972eec342d60aded0d27a214d501f7f79430d",
+  "original_source_sha256": "4b20164bc170634645f9b813a1d55ed1c31c9e9eef19cdb06e443df20a0b0280",
+  "condition": "C5",
+  "duration_seconds": 56.58,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "DƯỚI NƯỚC CON CÁI ĐẦU LÒNG CHÁU NGOẠI GIỜ ĐI VÀO THÌ TÔI NÓI CÓ LÀ RỒI CHO BÀ CON Ở ĐÂY CHÁU NGHE RA CHÁU CHƯA CÒN ĐÂU XA ĐƯỢC CHÁU THÍCH BỌN EM BỌC CON TRAI CHÁU BIẾT HÁT CHO CHÁU NÀO CŨNG RA MÙ GẬT ĐẦU CƯỜI THẤY KHÓ LẤY BÒ ĐI LẤY ĐÀN ANH GỐC ĐAM TẨM CON BÒ VẬT NHƯNG MẮT LÊN BỌN VẸN NHƯ THAN BÒ BẮT TAY THEO LỜI CA LỘC ANH CHƯA HIỂU LỜI CA TIẾNG HAI MẮT ĐỂ LẮNG NGHE TIẾNG ĐÀN ÔNG TẨM RỒI ĐƯỢC NGƯỜI TA CHUYỂN THÀNH LUÔN LỜI CA",
+  "segments": [
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0001",
+      "start_seconds": 0.04,
+      "end_seconds": 0.64,
+      "text": "DƯỚI"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0002",
+      "start_seconds": 1.76,
+      "end_seconds": 2.36,
+      "text": "NƯỚC"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0003",
+      "start_seconds": 3.84,
+      "end_seconds": 5.12,
+      "text": "CON CÁI ĐẦU LÒNG"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0004",
+      "start_seconds": 6.72,
+      "end_seconds": 8.48,
+      "text": "CHÁU NGOẠI GIỜ ĐI VÀO THÌ"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0005",
+      "start_seconds": 9.08,
+      "end_seconds": 10.56,
+      "text": "TÔI NÓI CÓ LÀ"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0006",
+      "start_seconds": 11.32,
+      "end_seconds": 14.12,
+      "text": "RỒI CHO BÀ CON Ở ĐÂY CHÁU NGHE"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0007",
+      "start_seconds": 15.28,
+      "end_seconds": 16.96,
+      "text": "RA CHÁU CHƯA"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0008",
+      "start_seconds": 17.76,
+      "end_seconds": 19.44,
+      "text": "CÒN ĐÂU XA ĐƯỢC"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0009",
+      "start_seconds": 20.08,
+      "end_seconds": 22.12,
+      "text": "CHÁU THÍCH BỌN EM"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0010",
+      "start_seconds": 22.92,
+      "end_seconds": 26.8,
+      "text": "BỌC CON TRAI CHÁU BIẾT HÁT CHO CHÁU NÀO"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0011",
+      "start_seconds": 27.72,
+      "end_seconds": 32.12,
+      "text": "CŨNG RA MÙ GẬT ĐẦU CƯỜI THẤY KHÓ LẤY BÒ ĐI LẤY ĐÀN"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0012",
+      "start_seconds": 33.36,
+      "end_seconds": 38.84,
+      "text": "ANH GỐC ĐAM TẨM CON BÒ VẬT NHƯNG MẮT LÊN BỌN VẸN NHƯ THAN"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0013",
+      "start_seconds": 40.8,
+      "end_seconds": 45.28,
+      "text": "BÒ BẮT TAY THEO LỜI CA LỘC ANH CHƯA HIỂU"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0014",
+      "start_seconds": 45.8,
+      "end_seconds": 47.96,
+      "text": "LỜI CA TIẾNG HAI MẮT"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0015",
+      "start_seconds": 49.08,
+      "end_seconds": 53.88,
+      "text": "ĐỂ LẮNG NGHE TIẾNG ĐÀN ÔNG TẨM RỒI ĐƯỢC NGƯỜI TA CHUYỂN THÀNH LUÔN"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0016",
+      "start_seconds": 54.28,
+      "end_seconds": 55.08,
+      "text": "LỜI CA"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.205
+  }
+}

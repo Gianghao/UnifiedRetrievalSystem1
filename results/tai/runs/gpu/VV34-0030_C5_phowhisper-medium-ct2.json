@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0030",
+  "source_file": "VV34-0030_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "b4182c511f1822a1958def1f3146d5e19d9b5c93bb46bd131303f09ca5005a5e",
+  "original_source_sha256": "0d51e479b48ba6a158b5d061953f4fced35e14a739cd7f2c351fdc25642ca5dc",
+  "condition": "C5",
+  "duration_seconds": 72.48,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "nó khiến xưa lời thơ của sáu mốt đất kinh kỳ thời kỳ phấu hiếm. theo toe văn hóa tức là việc người hoa hậu việt đã tạo nên một cách riêng biệt cho người liên cù khéo léo nhưng cũng rất trọng đề liên tới văn hóa chà nhán chè xen nhát và chỉ là món ăn mà làm ý thức tiếp khách quý nhưng ông liên tự hào về đặc sản cư dân mình. ở nhiều thời gian có y tử sử dụng y như hiện nay hàng trăm nông dân đã áp dụng công nghệ viện khác và gắn mác cụ thể thi sất còn sót trước đường ray hiện hầu kỳ tiêu thụ thứ nhất còn với thế giới sang cả châu âu mỹ nhật bản bên cạnh thế giới đi làm điệu chào cầu các chống quân cũng đang được hồi sinh vàng cụ thể theo các công bộ thanh niênh áp đội tiểu học xung xinh trong các sà gà kinh tế cấp bắc bộ tôi tin rằng dòng văn hoá là một cốt đĩa điện kiện sống bao giờ càng. tôi mỗi chiều mới rau sông và hoa thanh toát khi nhắc nhở chồng ta về. vì quê yên bình nơi mà giá trị truyền thống tăng lên lần đầu cho trẻ con.",
+  "segments": [
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.0,
+      "text": "nó khiến xưa lời thơ của sáu mốt đất kinh kỳ thời kỳ phấu hiếm."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0002",
+      "start_seconds": 12.0,
+      "end_seconds": 29.8,
+      "text": "theo toe văn hóa tức là việc người hoa hậu việt đã tạo nên một cách riêng biệt cho người liên cù khéo léo nhưng cũng rất trọng đề liên tới văn hóa chà nhán chè xen nhát và chỉ là món ăn mà làm ý thức tiếp khách quý nhưng ông liên tự hào về đặc sản cư dân mình."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0003",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "ở nhiều thời gian có y tử sử dụng y như hiện nay hàng trăm nông dân đã áp dụng công nghệ viện khác và gắn mác cụ thể thi sất còn sót trước đường ray hiện hầu kỳ tiêu thụ thứ nhất còn với thế giới sang cả châu âu mỹ nhật bản bên cạnh thế giới đi làm điệu chào cầu các chống quân cũng đang được hồi sinh vàng cụ thể theo các công bộ thanh niênh áp đội tiểu học xung xinh trong các sà gà kinh tế cấp bắc bộ tôi tin rằng dòng văn hoá là một cốt đĩa điện kiện sống bao giờ càng."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0004",
+      "start_seconds": 60.0,
+      "end_seconds": 65.0,
+      "text": "tôi mỗi chiều mới rau sông và hoa thanh toát khi nhắc nhở chồng ta về."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0005",
+      "start_seconds": 67.0,
+      "end_seconds": 72.48,
+      "text": "vì quê yên bình nơi mà giá trị truyền thống tăng lên lần đầu cho trẻ con."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 7.349
+  }
+}

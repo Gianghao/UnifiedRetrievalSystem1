@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0379",
+  "source_file": "VV34-0379_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "a1d50679a96bf55c9e1b1ed074592651bb0cba1436aef95e0e372a24db2e9759",
+  "original_source_sha256": "c46d15343af6f849e5045b4e3354b1e90750a13bc97996bad9aaaab4967db40d",
+  "condition": "C0",
+  "duration_seconds": 76.115,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Tuấn có thấy mạnh mảng thơ nên khi chuyển sang địa hạt văn xuôi, câu chữ của anh cũng bay bổng Bay bổng như những tứ thơ mưa bụi phơi phới bay trên mái đầu Trên táo mẹ nhưng không hề ướt đầu ướt áo Ôi thử tiếng mưa riêng hai là xương hay khói Mỗi bước mẹ đi cỏ non, bật mầm nhoi nhoi dưới chân, nhìn giải thất lưng bay theo gió thổi Tùng cứ tưởng mẹ thắt cả đôi dòng Diêm hụ bên lở Bên bồi bên nhớ bên thương Tiếng tiếng trèo đêm xuân Với những câu tả đầy hình tượng như Đêm mùa đông ở bản phiên Ban dài thật dài như sợi chỉ Khâu tấm đệm bông lau Núi Hỏi xưa Xẹp xuống như gò ngực thiếu nữ 16 gầy gò và lo âu Đệm bông lau nẹp đỏ Là Nguyễn Thị Thu Trang với những chuyện ngắn rất sữ tình, trẻ trung Hòa nhìn Sính đang kể về ước mơ và dự định của hai đứa ngày nào Trái tim Hòa như được sở ấm bởi nụ cười ngập tràn nắng xuân của Sính Anh khẽ vuốt, mấy sợi tóc, mai băng bay của cô Nhật cánh hoa đào rơi trên vai cô",
+  "segments": [
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 9.38,
+      "text": "Tuấn có thấy mạnh mảng thơ nên khi chuyển sang địa hạt văn xuôi, câu chữ của anh cũng bay bổng"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0002",
+      "start_seconds": 9.38,
+      "end_seconds": 12.68,
+      "text": "Bay bổng như những tứ thơ mưa bụi phơi phới bay trên mái đầu"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0003",
+      "start_seconds": 12.68,
+      "end_seconds": 16.36,
+      "text": "Trên táo mẹ nhưng không hề ướt đầu ướt áo"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0004",
+      "start_seconds": 16.36,
+      "end_seconds": 20.72,
+      "text": "Ôi thử tiếng mưa riêng hai là xương hay khói"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0005",
+      "start_seconds": 20.72,
+      "end_seconds": 26.66,
+      "text": "Mỗi bước mẹ đi cỏ non, bật mầm nhoi nhoi dưới chân, nhìn giải thất lưng bay theo gió thổi"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0006",
+      "start_seconds": 26.66,
+      "end_seconds": 29.94,
+      "text": "Tùng cứ tưởng mẹ thắt cả đôi dòng"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0007",
+      "start_seconds": 29.94,
+      "end_seconds": 31.36,
+      "text": "Diêm hụ bên lở"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0008",
+      "start_seconds": 31.36,
+      "end_seconds": 33.6,
+      "text": "Bên bồi bên nhớ bên thương"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0009",
+      "start_seconds": 33.6,
+      "end_seconds": 36.28,
+      "text": "Tiếng tiếng trèo đêm xuân"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0010",
+      "start_seconds": 36.28,
+      "end_seconds": 38.8,
+      "text": "Với những câu tả đầy hình tượng như"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0011",
+      "start_seconds": 38.8,
+      "end_seconds": 40.58,
+      "text": "Đêm mùa đông ở bản phiên"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0012",
+      "start_seconds": 40.58,
+      "end_seconds": 43.2,
+      "text": "Ban dài thật dài như sợi chỉ"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0013",
+      "start_seconds": 43.2,
+      "end_seconds": 45.24,
+      "text": "Khâu tấm đệm bông lau"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0014",
+      "start_seconds": 45.24,
+      "end_seconds": 46.84,
+      "text": "Núi"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0015",
+      "start_seconds": 46.84,
+      "end_seconds": 49.82,
+      "text": "Hỏi xưa"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0016",
+      "start_seconds": 49.82,
+      "end_seconds": 51.98,
+      "text": "Xẹp xuống như gò ngực thiếu nữ"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0017",
+      "start_seconds": 51.98,
+      "end_seconds": 53.86,
+      "text": "16 gầy gò và lo âu"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0018",
+      "start_seconds": 53.86,
+      "end_seconds": 56.28,
+      "text": "Đệm bông lau nẹp đỏ"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0019",
+      "start_seconds": 56.28,
+      "end_seconds": 61.0,
+      "text": "Là Nguyễn Thị Thu Trang với những chuyện ngắn rất sữ tình, trẻ trung"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0020",
+      "start_seconds": 61.0,
+      "end_seconds": 64.82,
+      "text": "Hòa nhìn Sính đang kể về ước mơ và dự định của hai đứa ngày nào"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0021",
+      "start_seconds": 64.82,
+      "end_seconds": 68.88,
+      "text": "Trái tim Hòa như được sở ấm bởi nụ cười ngập tràn nắng xuân của Sính"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0022",
+      "start_seconds": 68.88,
+      "end_seconds": 72.78,
+      "text": "Anh khẽ vuốt, mấy sợi tóc, mai băng bay của cô"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0023",
+      "start_seconds": 72.78,
+      "end_seconds": 75.1,
+      "text": "Nhật cánh hoa đào rơi trên vai cô"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 4.201
+  }
+}

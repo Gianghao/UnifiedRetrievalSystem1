@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0066",
+  "source_file": "VV34-0066_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "acf5651c2da19c93637159e70b3def309746435ac6be08731c9fd68b9124d676",
+  "original_source_sha256": "f1fb183ee24af85e1dc9a7c49e487fe0aa6d4f8699e28959e29f606161829376",
+  "condition": "C0",
+  "duration_seconds": 53.1,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Chúng tôi bắt đầu từ về cả đất bằng phân hữu cơ và ấp dẫn đến nhỏ tọt của Israel. Nắng đứt đấy, nắng mỉnh trung, cháy thịt ra, nếu không có công nghệ thì không chịu nổi. Nhưng cái quan trọng nhất là niềm tin, trai bảo nhau người khác làm được thì mình cũng làm được. Dân nghệ mình vốn chịu thương chịu khó mà. Đó là niềm tự hào của cả vùng. Hiện tại, trang trạng đang việc làm cho hơn 200 loa động địa phương, chủ yếu là bà con dân tộc chủ số. Từ chỗ không biết chữ, giờ bà con đã biết dùng điện thoại thông minh để theo dõi lịch chăm sóc cây. Cho là không chỉ làm kinh tế mà còn muốn thay đổi tư duy làm nghề cho bà con. Đừng sợ cực, đất nghệ chưa bao giờ ưu đãi ai một cách dễ dàng. Nhưng nếu bạn đủ kiên trì, đất sẽ không phụ công người. Đừng hỏi là cơ hội ở mô, cơ hội nằm ngay dưới bàn chân và trong khối ốc của mình mà thôi.",
+  "segments": [
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.38,
+      "text": "Chúng tôi bắt đầu từ về cả đất bằng phân hữu cơ và ấp dẫn đến nhỏ tọt của Israel."
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0002",
+      "start_seconds": 8.38,
+      "end_seconds": 13.56,
+      "text": "Nắng đứt đấy, nắng mỉnh trung, cháy thịt ra, nếu không có công nghệ thì không chịu nổi."
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0003",
+      "start_seconds": 13.56,
+      "end_seconds": 18.4,
+      "text": "Nhưng cái quan trọng nhất là niềm tin, trai bảo nhau người khác làm được thì mình cũng làm được."
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0004",
+      "start_seconds": 18.4,
+      "end_seconds": 22.56,
+      "text": "Dân nghệ mình vốn chịu thương chịu khó mà. Đó là niềm tự hào của cả vùng."
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0005",
+      "start_seconds": 22.56,
+      "end_seconds": 28.72,
+      "text": "Hiện tại, trang trạng đang việc làm cho hơn 200 loa động địa phương, chủ yếu là bà con dân tộc chủ số."
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0006",
+      "start_seconds": 28.72,
+      "end_seconds": 33.8,
+      "text": "Từ chỗ không biết chữ, giờ bà con đã biết dùng điện thoại thông minh để theo dõi lịch chăm sóc cây."
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0007",
+      "start_seconds": 34.54,
+      "end_seconds": 38.38,
+      "text": "Cho là không chỉ làm kinh tế mà còn muốn thay đổi tư duy làm nghề cho bà con."
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0008",
+      "start_seconds": 38.94,
+      "end_seconds": 42.38,
+      "text": "Đừng sợ cực, đất nghệ chưa bao giờ ưu đãi ai một cách dễ dàng."
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0009",
+      "start_seconds": 43.16,
+      "end_seconds": 46.08,
+      "text": "Nhưng nếu bạn đủ kiên trì, đất sẽ không phụ công người."
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0010",
+      "start_seconds": 46.68,
+      "end_seconds": 51.72,
+      "text": "Đừng hỏi là cơ hội ở mô, cơ hội nằm ngay dưới bàn chân và trong khối ốc của mình mà thôi."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 2.234
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0006",
+  "source_file": "VV34-0006_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "06219895721b5cdc51e2b166f72d0b8c28abb924119c987cde814f67d7988987",
+  "original_source_sha256": "7192889703bf501d5fc7706589db0d9b69b71bc9a334afb79d769f87f5f448f6",
+  "condition": "C2",
+  "duration_seconds": 48.8775,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "với sự đầu tư bài bản trong danh tác chủ đầu tư và hoa kỳ di sản tức là hồ gươm lô đã trở thành chủ đầu tư cộng đồng nổi tiếng thu hút người du khách trong mùa hè mỗi năm thưởng thức khát xoan tham quan và thể hiện hoạt động ở làng lịch trị không thể thiếu khối mua vàng hết khi cho về nhà chất tẩu đặc biệt khi dìm cho tối mặc. cũng mang đến cảm hứng không khí làm hồng mô càng tươi nên hình nộm hình không bao giờ hết vẻ đẹp của kiến trúc cổ dù không phụ thuộc vào dân tình nhưng giá trị vẫn quá phiêu đặc sắc đang chờ đến chu kết thực thi về than khoan tránh tránh.",
+  "segments": [
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "với sự đầu tư bài bản trong danh tác chủ đầu tư và hoa kỳ di sản tức là hồ gươm lô đã trở thành chủ đầu tư cộng đồng nổi tiếng thu hút người du khách trong mùa hè mỗi năm thưởng thức khát xoan tham quan và thể hiện hoạt động ở làng lịch trị không thể thiếu khối mua vàng hết khi cho về nhà chất tẩu đặc biệt khi dìm cho tối mặc."
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 48.87,
+      "text": "cũng mang đến cảm hứng không khí làm hồng mô càng tươi nên hình nộm hình không bao giờ hết vẻ đẹp của kiến trúc cổ dù không phụ thuộc vào dân tình nhưng giá trị vẫn quá phiêu đặc sắc đang chờ đến chu kết thực thi về than khoan tránh tránh."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 4.025
+  }
+}

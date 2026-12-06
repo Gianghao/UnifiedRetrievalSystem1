@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0008",
+  "source_file": "VV34-0008_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "e50c1e58cf54e6bc497e35a866cee38e4b80665ce913e47c7203c448dbe54b24",
+  "original_source_sha256": "ad5488d657b29424c777825342f7421ad9d4bbf8a680d8c3e7bca41f967176dd",
+  "condition": "C4",
+  "duration_seconds": 62.005,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "MÙA ĐÔNG NHƯNG NỀN TRỜI NHẸ NHÕM MÀN HÌNH MỖI LÚC MỘT BỌNG DẦN NẮNG CŨNG HẲN LÊN CHẠY VÀO ẤM ÁP KHÔNG AI BỎ NGAY NHƯNG DƯỜNG NHƯ CẢ THÀNH PHỐ ĐỀU BIẾT ĐÊM QUA BẮC HỘI NGHỊ TẠI TRƯỜNG HỌC CỦA LỮ SINH TRONG VÕ NGHẼ NÊN BÀ CON KÉO ĐẾN NGÀY MỘT ĐÔNG KHI BÁC XUỐNG THÌ NGOÀI SÂN ĐÁ ĐÔNG NGHỊT CÒN TRONG NHÀ NGƯỜI NGỒI CHẶT MẤY HÀNG GHẾ BÁC LẦN LƯỢT TIẾP CÁC ĐOÀN HOÀNG MAI QUẢNG YÊN RỒI KIÊN QUAN ĐẾN ĐOÀN CHỦ NHÀ HẢI PHÒNG NGƯỜI ÂN CẬN GHÉ THĂM CÁC ĐOÀN VỀ TÌNH HÌNH SẢN XUẤT ĐỂ GIỐNG NHÂN DÂN NHẤT LÀ CÔNG NHÂN NÔNG DÂN TỪ SAU NGÀY CÁCH MẠNG THÀNH CÚNG ĐÃ CÓ THAY ĐỔI GÌ NHIỀU CHƯA CÔNG TÁC DIỄN DỌC LỐT RỌC RỐT Ở ĐỊA PHƯƠNG CƠ SỞ THẾ NÀO RỒI BÁC NÓI SƠ QUA VỀ THĂM BÁC VÀ ĐOÀN CHÍNH PHỦ TA ĐI THĂM ĐÀM PHÁN VỚI CHÍNH PHỦ PHÁP SAU KHI NÓI CHUYỆN BÁC LUÔN KHẲNG ĐỊNH VỀ SỨC MẠNH ĐOÀN KẾT DÂN TỘC NHẮC NHỞ MỌI NGƯỜI RA SỨC SẢN XUẤT KHẨN TIẾT KIỆM NÂNG CAO CẢNH GIÁC TRƯỚC MẶT ÂM MƯU CỦA KẺ THÙ",
+  "segments": [
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0001",
+      "start_seconds": 0.04,
+      "end_seconds": 0.64,
+      "text": "MÙA"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0002",
+      "start_seconds": 3.84,
+      "end_seconds": 18.96,
+      "text": "ĐÔNG NHƯNG NỀN TRỜI NHẸ NHÕM MÀN HÌNH MỖI LÚC MỘT BỌNG DẦN NẮNG CŨNG HẲN LÊN CHẠY VÀO ẤM ÁP KHÔNG AI BỎ NGAY NHƯNG DƯỜNG NHƯ CẢ THÀNH PHỐ ĐỀU BIẾT ĐÊM QUA BẮC HỘI NGHỊ TẠI TRƯỜNG HỌC CỦA LỮ SINH TRONG VÕ NGHẼ NÊN BÀ"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0003",
+      "start_seconds": 18.96,
+      "end_seconds": 34.08,
+      "text": "CON KÉO ĐẾN NGÀY MỘT ĐÔNG KHI BÁC XUỐNG THÌ NGOÀI SÂN ĐÁ ĐÔNG NGHỊT CÒN TRONG NHÀ NGƯỜI NGỒI CHẶT MẤY HÀNG GHẾ BÁC LẦN LƯỢT TIẾP CÁC ĐOÀN HOÀNG MAI QUẢNG YÊN RỒI KIÊN QUAN ĐẾN ĐOÀN CHỦ NHÀ HẢI PHÒNG NGƯỜI ÂN CẬN"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0004",
+      "start_seconds": 34.08,
+      "end_seconds": 49.16,
+      "text": "GHÉ THĂM CÁC ĐOÀN VỀ TÌNH HÌNH SẢN XUẤT ĐỂ GIỐNG NHÂN DÂN NHẤT LÀ CÔNG NHÂN NÔNG DÂN TỪ SAU NGÀY CÁCH MẠNG THÀNH CÚNG ĐÃ CÓ THAY ĐỔI GÌ NHIỀU CHƯA CÔNG TÁC DIỄN DỌC LỐT RỌC RỐT Ở ĐỊA PHƯƠNG CƠ SỞ THẾ NÀO RỒI BÁC NÓI SƠ QUA VỀ THĂM BÁC VÀ ĐOÀN CHÍNH PHỦ TA ĐI"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0005",
+      "start_seconds": 49.16,
+      "end_seconds": 60.32,
+      "text": "THĂM ĐÀM PHÁN VỚI CHÍNH PHỦ PHÁP SAU KHI NÓI CHUYỆN BÁC LUÔN KHẲNG ĐỊNH VỀ SỨC MẠNH ĐOÀN KẾT DÂN TỘC NHẮC NHỞ MỌI NGƯỜI RA SỨC SẢN XUẤT KHẨN TIẾT KIỆM NÂNG CAO CẢNH GIÁC TRƯỚC MẶT ÂM MƯU CỦA KẺ THÙ"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.046
+  }
+}

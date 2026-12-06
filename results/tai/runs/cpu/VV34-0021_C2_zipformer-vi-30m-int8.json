@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0021",
+  "source_file": "VV34-0021_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "79ed9eaaac4380efb992249187d350b3ea1a193e7e16e1b5f96ad13401f8216d",
+  "original_source_sha256": "321c9844bf8459eb2ed4c69e0f487bd9c6d91db65f0e0c18c657cd4de6da455f",
+  "condition": "C2",
+  "duration_seconds": 57.6575,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "XIN CHÀO QUÝ VỊ KHÁN GIẢ CỦA BẢNG TIN ĐÔ THỊ HAI TƯ GIỜ TÔI ĐANG ĐỨNG TẠI NÚT GIAO VÀ NHÀ NƯỚC NƠI VỚI CHÍNH THỨC KHÁNH THÀNH HỆ THỐNG LÀM ĐƯỜNG ƯU TIÊN CHO XE ĐIỆN TỰ HÀNH VÀ XE ĐẠP ĐÂY LÀ MỘT BƯỚC TIẾN QUAN TRỌNG TRONG LỘ TRÌNH ĐƯA HÀNG VÀO NĂM HAI KHÔNG BA MƯƠI SÁNG NAY THỜI TIẾT CÓ CHIẾC XE NẶNG TRÊN CÙNG NHỮNG NGÀY CUỐI TUẦN MỘT BÁC CAO TUỔI ĐANG ĐI DẠO TRÊN XE DƯỚI ĐÁT ĐÁ XE ĐÃ TIẾN LÊN KHOẢNG DÀI NGÀY XE ĐI BÁT TỐI THÌ ĐÚNG LÀ NHẤT SỰ THAY ĐỔI KHÔNG CHỈ LÀ HẠ TẦNG VÀ QUẢN LÝ THÓI QUEN CỦA NGƯỜI DÂN THEO GHI NHẬN CỦA CHÚNG TÔI LƯU LƯỢNG XE CÁ NHÂN SẼ XĂNG TẠI KHU VỰC ĐÔ ĐÃ ĐẠT MƯỜI LĂM PHẦN TRĂM SO VỚI THỜI TIẾT NĂM NGOÁI THAY VÀO ĐÓ HỆ THỐNG SCI LÊN TÀU ĐIỆN TRÊN CAO TUYẾN SỐ BA ĐÃ ĐẠT CÔNG SUẤT PHỤC VỤ TỐI ĐA VÀ CAO ĐIỂM ĐỂ HIỂU RÕ HƠN VIỆC CẢM NHẬN CỦA NGƯỜI DÂN CHÚNG TÔI ĐANG CÓ CUỘC TRÒ CHUYỆN NGẮN VỚI ÔNG NGUYỄN VĂN TÚ MỘT CƯ DÂN GẮN BÓ SAU",
+  "segments": [
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.72,
+      "text": "XIN CHÀO"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0002",
+      "start_seconds": 1.92,
+      "end_seconds": 14.72,
+      "text": "QUÝ VỊ KHÁN GIẢ CỦA BẢNG TIN ĐÔ THỊ HAI TƯ GIỜ TÔI ĐANG ĐỨNG TẠI NÚT GIAO VÀ NHÀ NƯỚC NƠI VỚI CHÍNH THỨC KHÁNH THÀNH HỆ THỐNG LÀM ĐƯỜNG ƯU TIÊN CHO XE ĐIỆN TỰ HÀNH VÀ XE ĐẠP ĐÂY LÀ MỘT BƯỚC TIẾN QUAN TRỌNG TRONG LỘ TRÌNH ĐƯA HÀNG"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0003",
+      "start_seconds": 16.2,
+      "end_seconds": 26.32,
+      "text": "VÀO NĂM HAI KHÔNG BA MƯƠI SÁNG NAY THỜI TIẾT CÓ CHIẾC XE NẶNG TRÊN CÙNG NHỮNG NGÀY CUỐI TUẦN MỘT BÁC CAO TUỔI ĐANG ĐI DẠO TRÊN XE DƯỚI ĐÁT ĐÁ XE ĐÃ TIẾN LÊN"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0004",
+      "start_seconds": 26.84,
+      "end_seconds": 30.6,
+      "text": "KHOẢNG DÀI NGÀY XE ĐI BÁT TỐI THÌ ĐÚNG LÀ NHẤT"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0005",
+      "start_seconds": 31.16,
+      "end_seconds": 46.2,
+      "text": "SỰ THAY ĐỔI KHÔNG CHỈ LÀ HẠ TẦNG VÀ QUẢN LÝ THÓI QUEN CỦA NGƯỜI DÂN THEO GHI NHẬN CỦA CHÚNG TÔI LƯU LƯỢNG XE CÁ NHÂN SẼ XĂNG TẠI KHU VỰC ĐÔ ĐÃ ĐẠT MƯỜI LĂM PHẦN TRĂM SO VỚI THỜI TIẾT NĂM NGOÁI THAY VÀO ĐÓ HỆ THỐNG SCI LÊN TÀU ĐIỆN TRÊN CAO TUYẾN SỐ BA"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0006",
+      "start_seconds": 46.2,
+      "end_seconds": 55.76,
+      "text": "ĐÃ ĐẠT CÔNG SUẤT PHỤC VỤ TỐI ĐA VÀ CAO ĐIỂM ĐỂ HIỂU RÕ HƠN VIỆC CẢM NHẬN CỦA NGƯỜI DÂN CHÚNG TÔI ĐANG CÓ CUỘC TRÒ CHUYỆN NGẮN VỚI ÔNG NGUYỄN VĂN TÚ MỘT CƯ DÂN GẮN BÓ"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0007",
+      "start_seconds": 56.2,
+      "end_seconds": 56.8,
+      "text": "SAU"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.518
+  }
+}

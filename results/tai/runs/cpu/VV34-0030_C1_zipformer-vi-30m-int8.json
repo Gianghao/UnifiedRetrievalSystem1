@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0030",
+  "source_file": "VV34-0030_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "07245d80090d608df614a4e8d71fdc52b4e0144a9ae242fbede0c7658945916e",
+  "original_source_sha256": "0d51e479b48ba6a158b5d061953f4fced35e14a739cd7f2c351fdc25642ca5dc",
+  "condition": "C1",
+  "duration_seconds": 72.48,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "PHỐ KHIẾN XƯA KIA LÀ THƯƠNG XOA THỨ NHẤT KINH KỲ THỨ GÌ PHỔ BIẾN SỰ GIAO THOA VĂN HÓA GIỮA NGƯỜI VIỆT NGƯỜI NHẬT ĐÃ TẠO NÊN MỘT QUỐC CÁCH RIÊNG BIỆT CHO NGƯỜI DÂN HƯNG YÊN CÙ KHÉO LÉO NHƯNG CŨNG RẤT TRỌNG NGHĨA ĐỊA VĂN HÓA TRÀ NHÃN CHÈ SEN NHÃN LỒNG CHỈ LÀ MÓN ĂN MÀ LÀM Ý THỨC TIẾP ĐÓ ANH QUÝ NGƯỜI HƯNG NIÊN TỰ HÀO VỀ ĐẶC SẢN QUÊ HƯƠNG MÌNH BAO NHIÊU THẾ CÓ Ý THỨC GÌ BẤY NHIÊU HIỆN NAY HÀNG TRĂM NÔNG DÂN ĐÃ ÁP DỤNG CÔNG NGHỆ VIỆT HÁT VÀ NGẮN GÃ QR TRUY XUẤT NGUỒN GỐC CHO TỪNG GỐC CÂY EM KHÔNG CHỈ TIÊU THỤ TRONG NƯỚC MÀ CÒN THẾ GIỚI SANG CẢ CHÂU ÂU MỸ NHẬT BẢN BÊN CẠNH CÁI NHÃN NHƯ LÀN ĐIỆU TRÀO TÀU CÁC CHỐNG QUÂN CŨNG ĐANG ĐƯỢC HỒI SINH MẠNH CÁC CÂU LẠC BỘ THANH NIÊN HÌNH NHỮNG EM ĐỘ TUỔI TIỂU HỌC XUNG XIN NƯỚC TÁO DÀI NGẤT VẼ NHỮNG CÂU HÁT CỔ TÔI TIN RẰNG VĂN HÓA RẤT ĐIỆU LINH KIỆN NÀY SẼ KHÔNG BAO GIỜ CẠN KẾT THÚC BUỔI CHIỀU VỚI DÒNG SÔNG NHƯ NHẮC NHỞ CHÚNG TA VỀ MỘT MIỀN QUÊ YÊN BÌNH MANG GIÁ TRỊ TRUYỀN THỐNG LỚN LÊN HÀNG ĐẦU TRONG",
+  "segments": [
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.6,
+      "text": "PHỐ"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0002",
+      "start_seconds": 2.68,
+      "end_seconds": 4.6,
+      "text": "KHIẾN XƯA KIA LÀ THƯƠNG"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0003",
+      "start_seconds": 5.04,
+      "end_seconds": 8.08,
+      "text": "XOA THỨ NHẤT KINH KỲ THỨ GÌ PHỔ BIẾN"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0004",
+      "start_seconds": 12.04,
+      "end_seconds": 18.0,
+      "text": "SỰ GIAO THOA VĂN HÓA GIỮA NGƯỜI VIỆT NGƯỜI NHẬT ĐÃ TẠO NÊN MỘT QUỐC CÁCH RIÊNG BIỆT CHO NGƯỜI DÂN HƯNG YÊN"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0005",
+      "start_seconds": 18.44,
+      "end_seconds": 20.96,
+      "text": "CÙ KHÉO LÉO NHƯNG CŨNG RẤT TRỌNG NGHĨA"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0006",
+      "start_seconds": 21.6,
+      "end_seconds": 33.52,
+      "text": "ĐỊA VĂN HÓA TRÀ NHÃN CHÈ SEN NHÃN LỒNG CHỈ LÀ MÓN ĂN MÀ LÀM Ý THỨC TIẾP ĐÓ ANH QUÝ NGƯỜI HƯNG NIÊN TỰ HÀO VỀ ĐẶC SẢN QUÊ HƯƠNG MÌNH BAO NHIÊU THẾ CÓ Ý THỨC GÌ BẤY NHIÊU HIỆN NAY HÀNG TRĂM"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0007",
+      "start_seconds": 33.96,
+      "end_seconds": 46.24,
+      "text": "NÔNG DÂN ĐÃ ÁP DỤNG CÔNG NGHỆ VIỆT HÁT VÀ NGẮN GÃ QR TRUY XUẤT NGUỒN GỐC CHO TỪNG GỐC CÂY EM KHÔNG CHỈ TIÊU THỤ TRONG NƯỚC MÀ CÒN THẾ GIỚI SANG CẢ CHÂU ÂU MỸ NHẬT BẢN BÊN CẠNH CÁI NHÃN NHƯ LÀN ĐIỆU TRÀO TÀU"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0008",
+      "start_seconds": 46.92,
+      "end_seconds": 56.48,
+      "text": "CÁC CHỐNG QUÂN CŨNG ĐANG ĐƯỢC HỒI SINH MẠNH CÁC CÂU LẠC BỘ THANH NIÊN HÌNH NHỮNG EM ĐỘ TUỔI TIỂU HỌC XUNG XIN NƯỚC TÁO DÀI NGẤT VẼ NHỮNG CÂU HÁT CỔ TÔI TIN RẰNG"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0009",
+      "start_seconds": 57.12,
+      "end_seconds": 61.68,
+      "text": "VĂN HÓA RẤT ĐIỆU LINH KIỆN NÀY SẼ KHÔNG BAO GIỜ CẠN KẾT THÚC BUỔI CHIỀU VỚI DÒNG SÔNG"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0010",
+      "start_seconds": 63.0,
+      "end_seconds": 64.72,
+      "text": "NHƯ NHẮC NHỞ CHÚNG TA VỀ"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0011",
+      "start_seconds": 67.24,
+      "end_seconds": 71.72,
+      "text": "MỘT MIỀN QUÊ YÊN BÌNH MANG GIÁ TRỊ TRUYỀN THỐNG LỚN LÊN HÀNG ĐẦU TRONG"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.823
+  }
+}

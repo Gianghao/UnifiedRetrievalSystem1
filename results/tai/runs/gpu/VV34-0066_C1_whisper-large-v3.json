@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0066",
+  "source_file": "VV34-0066_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "9fafd693e77f3cf4c26600bc030600d881a3a2e78521f946afae8eaf8fb610aa",
+  "original_source_sha256": "f1fb183ee24af85e1dc9a7c49e487fe0aa6d4f8699e28959e29f606161829376",
+  "condition": "C1",
+  "duration_seconds": 53.1,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Hãy subscribe cho kênh lalaschool Để không bỏ lỡ những video hấp dẫn Bây giờ bà con đã vô cùng vô tạo thông minh để theo dõi lịch trang sắp cây Choa không chỉ làm kinh tế mà còn thay đổi tư duy là nghề cho bà con Đừng sợ cực, đất nghệ chưa bao giờ ưu đãi àm một cách dễ dàng Nhưng nếu bạn để kiên trì, đất sẽ không phải con người Đừng hỏi là cơ hội ở mô, cơ hội nằm ngay dưới bàn chân và trong khối ốc của người ngoài thôi",
+  "segments": [
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 29.98,
+      "text": "Hãy subscribe cho kênh lalaschool Để không bỏ lỡ những video hấp dẫn"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 33.82,
+      "text": "Bây giờ bà con đã vô cùng vô tạo thông minh để theo dõi lịch trang sắp cây"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0003",
+      "start_seconds": 33.82,
+      "end_seconds": 38.4,
+      "text": "Choa không chỉ làm kinh tế mà còn thay đổi tư duy là nghề cho bà con"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0004",
+      "start_seconds": 38.4,
+      "end_seconds": 42.4,
+      "text": "Đừng sợ cực, đất nghệ chưa bao giờ ưu đãi àm một cách dễ dàng"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0005",
+      "start_seconds": 42.4,
+      "end_seconds": 46.06,
+      "text": "Nhưng nếu bạn để kiên trì, đất sẽ không phải con người"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0006",
+      "start_seconds": 46.06,
+      "end_seconds": 51.74,
+      "text": "Đừng hỏi là cơ hội ở mô, cơ hội nằm ngay dưới bàn chân và trong khối ốc của người ngoài thôi"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 4.174
+  }
+}

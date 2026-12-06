@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0030",
+  "source_file": "VV34-0030_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "07245d80090d608df614a4e8d71fdc52b4e0144a9ae242fbede0c7658945916e",
+  "original_source_sha256": "0d51e479b48ba6a158b5d061953f4fced35e14a739cd7f2c351fdc25642ca5dc",
+  "condition": "C1",
+  "duration_seconds": 72.48,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Phổ Hiến xưa kia là thương cả giảm bốt. Thứ nhất kinh kỳ, thứ nhì phổ hiến. Sự giao tra văn hóa giữa người Việt, người Hoa và người Nhật đã tạo nên một mốt cách riêng biệt cho người dân Hưng Yên. bằng cụ khéo léo nhưng cũng rất trọng biến, nghiêng tỉnh, văn hóa, trà nhãn, chè sen nhãn lòng chỉ là món ăn mà làm ý thức tiếp nãy khách quý ngừng nghiêng tự hào về đặc sản quý thương mình bao nhiêu thì lại có, ý thức gì mới nhiều hiện nay hàng trăm một nông dân đã áp dụng công nghệ viện app và ngăn web vr truy sát hoàn tất cho từng gốc cây app không chỉ tiêu thụ trong nước mà còn hướng dẫn thế giới sang cả châu Âu, Mỹ, Nhật Bản bên cạnh ngày nhãn như làn điệu chào tàu Hãy đăng ký kênh để ủng hộ kênh của mình nhé.",
+  "segments": [
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.0,
+      "text": "Phổ Hiến xưa kia là thương cả giảm bốt. Thứ nhất kinh kỳ, thứ nhì phổ hiến."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0002",
+      "start_seconds": 8.0,
+      "end_seconds": 18.0,
+      "text": "Sự giao tra văn hóa giữa người Việt, người Hoa và người Nhật đã tạo nên một mốt cách riêng biệt cho người dân Hưng Yên."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0003",
+      "start_seconds": 18.0,
+      "end_seconds": 24.4,
+      "text": "bằng cụ khéo léo nhưng cũng rất trọng biến, nghiêng tỉnh, văn hóa, trà nhãn, chè sen nhãn lòng"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0004",
+      "start_seconds": 24.4,
+      "end_seconds": 26.8,
+      "text": "chỉ là món ăn mà làm ý thức tiếp nãy"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0005",
+      "start_seconds": 26.8,
+      "end_seconds": 29.8,
+      "text": "khách quý ngừng nghiêng tự hào về đặc sản quý thương mình"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0006",
+      "start_seconds": 29.8,
+      "end_seconds": 33.4,
+      "text": "bao nhiêu thì lại có, ý thức gì mới nhiều hiện nay hàng trăm"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0007",
+      "start_seconds": 33.4,
+      "end_seconds": 36.8,
+      "text": "một nông dân đã áp dụng công nghệ viện app và ngăn web vr"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0008",
+      "start_seconds": 36.8,
+      "end_seconds": 39.2,
+      "text": "truy sát hoàn tất cho từng gốc cây"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0009",
+      "start_seconds": 39.2,
+      "end_seconds": 43.2,
+      "text": "app không chỉ tiêu thụ trong nước mà còn hướng dẫn thế giới sang cả châu Âu, Mỹ, Nhật Bản"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0010",
+      "start_seconds": 43.2,
+      "end_seconds": 46.2,
+      "text": "bên cạnh ngày nhãn như làn điệu chào tàu"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0011",
+      "start_seconds": 46.2,
+      "end_seconds": 72.48,
+      "text": "Hãy đăng ký kênh để ủng hộ kênh của mình nhé."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 8.299
+  }
+}

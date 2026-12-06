@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0156",
+  "source_file": "VV34-0156_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "2f96a4de95f1bdbefa82039b981a05e63c932010d9083d5ee3187d21102d19c9",
+  "original_source_sha256": "a920021f3e6e432db65bb83eb469a42913e009aae0319c18d7bb407c35235d48",
+  "condition": "C5",
+  "duration_seconds": 61.38,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Hay là bảo tám, thế hệ phát học, tụi bảo vụ, kiểu kiểu được chuyên thục của người thọ, người thọ, người thật thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật Nên hồn, gia đình, vợ chồng chỉ có một bản học em, gầm gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp g Dạ, tạm biệt.",
+  "segments": [
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "Hay là bảo tám, thế hệ phát học, tụi bảo vụ, kiểu kiểu được chuyên thục của người thọ, người thọ, người thật thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật, tụi bảo vụ, kiểu được chuyên thật"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "Nên hồn, gia đình, vợ chồng chỉ có một bản học em, gầm gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp gặp g"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 61.38,
+      "text": "Dạ, tạm biệt."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.894
+  }
+}

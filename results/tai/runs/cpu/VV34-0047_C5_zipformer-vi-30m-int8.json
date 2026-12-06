@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0047",
+  "source_file": "VV34-0047_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "7037d9cc8cabb37f710b3e90be91cfb4aa97685edd7795763f9056c2ff4e0412",
+  "original_source_sha256": "50f1e3d777f8805aff9e27a71e539cc49c2ffa37966963d534ea1e270184ff06",
+  "condition": "C5",
+  "duration_seconds": 54.24,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "ĐÓ LÀ ĐIỀU EM TRÂN TRỌNG NHẤT NHƯNG NẾU GIỮ KHƯ KHƯ CÁCH HÁCH RẰNG CÁC BẠN CÙNG TRANG HỨA SẼ KHÓ THỨC NHẬN EM CÚI LẠI TRÊN BÀN NHẠC RO PHI ĐỂ TẠO CẢM GIÁC GẦN GŨI CHI MỘT CHÚT NHƯNG PHẦN LUYẾN NGÁY KỸ THUẬT VANG RÈN NỀN NÀY THÌ EM TUYỆT ĐỐI GIỮ ĐÚNG PHẦN MỰC CỦA CÁC CỤ TRUYỀN LẠI VÂNG EM MUỐN CHỨNG MINH RẰNG CON HỌ CÓ THỂ SỐNG TRONG TAI NGHE CỦA NGƯỜI CHỊ HÀNG NGÀY CHỨ KHÔNG CHỈ Ở TRÊN SÂN KHẤU HỔ HÈ LÚC ĐẦU CÁC CỤ CŨNG HƠI NGẠC NHIÊN CÓ CỤ CÒN BẢO SAO LẠI ĐƯA TAY TRỐNG TIẾNG ĐÀN LẠ LẪM THẾ NÀY VÀO NHƯNG KHI NGHE KỸ THẤY EM VẪN GIỮ ĐƯỢC CÁI TÌNH CỦA CON HỌ CÁC CỤ LẠI ỦNG HỘ TẠI LỒNG GIỀNG MỌI NGƯỜI BÂY GIỜ CŨNG CỞI TRỄ HƠN NHIỀU CON HỌ LÀ TÌNH NGƯỜI TỈNH ĐẤT DÙ ĐI ĐÂU THẤY CẢNH NGƯỜI TA TỤ HỌP ĐÔNG ĐẢO EM LẠI NHỚ VỀ TIẾNG HÁT GIỮA BIỂN ANH LIỀN CHỊU QUÊ MÌNH",
+  "segments": [
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.6,
+      "text": "ĐÓ"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0002",
+      "start_seconds": 2.16,
+      "end_seconds": 6.32,
+      "text": "LÀ ĐIỀU EM TRÂN TRỌNG NHẤT NHƯNG NẾU GIỮ KHƯ KHƯ CÁCH HÁCH"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0003",
+      "start_seconds": 6.84,
+      "end_seconds": 22.08,
+      "text": "RẰNG CÁC BẠN CÙNG TRANG HỨA SẼ KHÓ THỨC NHẬN EM CÚI LẠI TRÊN BÀN NHẠC RO PHI ĐỂ TẠO CẢM GIÁC GẦN GŨI CHI MỘT CHÚT NHƯNG PHẦN LUYẾN NGÁY KỸ THUẬT VANG RÈN NỀN NÀY THÌ EM TUYỆT ĐỐI GIỮ ĐÚNG PHẦN MỰC CỦA CÁC CỤ TRUYỀN LẠI"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0004",
+      "start_seconds": 22.72,
+      "end_seconds": 37.88,
+      "text": "VÂNG EM MUỐN CHỨNG MINH RẰNG CON HỌ CÓ THỂ SỐNG TRONG TAI NGHE CỦA NGƯỜI CHỊ HÀNG NGÀY CHỨ KHÔNG CHỈ Ở TRÊN SÂN KHẤU HỔ HÈ LÚC ĐẦU CÁC CỤ CŨNG HƠI NGẠC NHIÊN CÓ CỤ CÒN BẢO SAO LẠI ĐƯA TAY TRỐNG TIẾNG ĐÀN LẠ LẪM THẾ NÀY VÀO"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0005",
+      "start_seconds": 37.88,
+      "end_seconds": 52.96,
+      "text": "NHƯNG KHI NGHE KỸ THẤY EM VẪN GIỮ ĐƯỢC CÁI TÌNH CỦA CON HỌ CÁC CỤ LẠI ỦNG HỘ TẠI LỒNG GIỀNG MỌI NGƯỜI BÂY GIỜ CŨNG CỞI TRỄ HƠN NHIỀU CON HỌ LÀ TÌNH NGƯỜI TỈNH ĐẤT DÙ ĐI ĐÂU THẤY CẢNH NGƯỜI TA TỤ HỌP ĐÔNG ĐẢO EM LẠI NHỚ VỀ TIẾNG HÁT GIỮA BIỂN ANH LIỀN"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0006",
+      "start_seconds": 52.96,
+      "end_seconds": 54.08,
+      "text": "CHỊU QUÊ MÌNH"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 1.648
+  }
+}

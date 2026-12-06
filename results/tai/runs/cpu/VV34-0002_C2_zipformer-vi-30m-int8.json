@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0002",
+  "source_file": "VV34-0002_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "508f141679609efaebff8acdadc0c759706eedcd3bfa9aabe491766561621070",
+  "original_source_sha256": "1c69183b38ec0f394c0890955aa1a9a4b940ea476947a78bba004b5651b90758",
+  "condition": "C2",
+  "duration_seconds": 53.52,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "ĐÂY LÀ C PIANO IVAN CHỦ YẾU LÀ HÌNH ẢNH TRONG MỘT GIA ĐÌNH GIÀU CÓ NGHỆ THUẬT NÊN ANH LÀ CA SĨ NỔI TIẾNG C OPEN GIÚP CHA LÀM VIỆC VỚI MỘT TRIỆU ANH LÀ GƯƠNG MẶT TRUYỀN THỐNG CỦA ĐẠI HỌC ÂM NHẠC QUỐC GIA UNES CHUYÊN GIA HAI MƯƠI PHẦN TƯ TẠI CÁC CUỘC THI TRONG LĨNH VỰC QUỐC TẾ ĐỒNG THỜI LÀ LỊCH SỬ SOLO CỦA GIA ĐÌNH LÀ VƯỢT QUỐC GIA CỦA VẬT THỂ MANG Ý NGHĨA TRONG KHI ĐÓ NỮ HỌC SINH VĂN DƯƠNG THÀNH CHÍN NĂM PHẦN TRĂM QUÝ HÓA PHÚ YÊN CŨ LÀ MỘT TRONG NHỮNG NỮ NGOẠI TRỪ KHẢ NĂNG CỦA VIỆT NAM VÀ CHÂU Á VÀ ĐÃ SÁNG TÁC TRUYỀN THANH LỚN TÁC PHẨM TỔ CHỨC CHO HỌC SINH CÁ NHÂN NHIỀU QUỐC GIA VÀ CÓ TRANH ĐƯỢC MƯỜI SÁU BÀI VĂN NGHỆ THUẬT QUỐC GIA TRÊN THẾ GIỚI",
+  "segments": [
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0001",
+      "start_seconds": 0.04,
+      "end_seconds": 1.08,
+      "text": "ĐÂY LÀ"
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0002",
+      "start_seconds": 2.08,
+      "end_seconds": 4.72,
+      "text": "C PIANO IVAN CHỦ YẾU"
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0003",
+      "start_seconds": 5.76,
+      "end_seconds": 6.36,
+      "text": "LÀ"
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0004",
+      "start_seconds": 7.36,
+      "end_seconds": 13.36,
+      "text": "HÌNH ẢNH TRONG MỘT GIA ĐÌNH GIÀU CÓ NGHỆ THUẬT NÊN ANH LÀ CA SĨ NỔI TIẾNG C OPEN"
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0005",
+      "start_seconds": 13.84,
+      "end_seconds": 15.48,
+      "text": "GIÚP CHA LÀM VIỆC VỚI"
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0006",
+      "start_seconds": 16.6,
+      "end_seconds": 17.76,
+      "text": "MỘT TRIỆU"
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0007",
+      "start_seconds": 18.64,
+      "end_seconds": 30.56,
+      "text": "ANH LÀ GƯƠNG MẶT TRUYỀN THỐNG CỦA ĐẠI HỌC ÂM NHẠC QUỐC GIA UNES CHUYÊN GIA HAI MƯƠI PHẦN TƯ TẠI CÁC CUỘC THI TRONG LĨNH VỰC QUỐC TẾ ĐỒNG THỜI LÀ LỊCH SỬ SOLO CỦA GIA ĐÌNH LÀ VƯỢT QUỐC GIA CỦA VẬT THỂ MANG Ý NGHĨA"
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0008",
+      "start_seconds": 31.0,
+      "end_seconds": 41.96,
+      "text": "TRONG KHI ĐÓ NỮ HỌC SINH VĂN DƯƠNG THÀNH CHÍN NĂM PHẦN TRĂM QUÝ HÓA PHÚ YÊN CŨ LÀ MỘT TRONG NHỮNG NỮ NGOẠI TRỪ KHẢ NĂNG CỦA VIỆT NAM VÀ CHÂU Á"
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0009",
+      "start_seconds": 42.52,
+      "end_seconds": 46.12,
+      "text": "VÀ ĐÃ SÁNG TÁC TRUYỀN THANH LỚN TÁC PHẨM TỔ CHỨC CHO"
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0010",
+      "start_seconds": 46.72,
+      "end_seconds": 52.44,
+      "text": "HỌC SINH CÁ NHÂN NHIỀU QUỐC GIA VÀ CÓ TRANH ĐƯỢC MƯỜI SÁU BÀI VĂN NGHỆ THUẬT QUỐC GIA TRÊN THẾ GIỚI"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 1.876
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0293",
+  "source_file": "VV34-0293_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "deff1f1db583e8b55f705c1115752f6fa6e758783c0d383d302bd4ff72d8f307",
+  "original_source_sha256": "be169b5d2b6477c246c9646e0f065aeea2c68a06fc49bebb0cee90dc52646310",
+  "condition": "C2",
+  "duration_seconds": 45.0725,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "họ vừa nói ồ ạt vừa nghi ngờ tai lặng ngáy tiếng nhái đường ốp quần tử mặt thường thường mặc của ông phật một người triều lệ trẻ chụp hình thái lộn trong bộ trang khoe một biển chúa lâu thành lớp hình trong gia an nhưng biệt thự được mò và ngầm nhái viết đường bè nội thơm bên nhau trả lời ép cổ thủ đưa em về hỏi nội thơm dà thơm lâu lâu. một tin nhắn của trang phục hà nội em hùng dũng đã nói thì trong khu vực kinh tế cũng nói trong lĩnh vực cảng mới lĩnh vực kinh tế cũng nói trong lĩnh vực cảng mới lĩnh vực cảng mới lĩnh vực cảng mới lĩnh vực cảng mới lĩnh vực cảng như vậy.",
+  "segments": [
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 29.92,
+      "text": "họ vừa nói ồ ạt vừa nghi ngờ tai lặng ngáy tiếng nhái đường ốp quần tử mặt thường thường mặc của ông phật một người triều lệ trẻ chụp hình thái lộn trong bộ trang khoe một biển chúa lâu thành lớp hình trong gia an nhưng biệt thự được mò và ngầm nhái viết đường bè nội thơm bên nhau trả lời ép cổ thủ đưa em về hỏi nội thơm dà thơm lâu lâu."
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 30.08,
+      "text": "một tin nhắn của trang phục hà nội em hùng dũng đã nói thì trong khu vực kinh tế cũng nói trong lĩnh vực cảng mới lĩnh vực kinh tế cũng nói trong lĩnh vực cảng mới lĩnh vực cảng mới lĩnh vực cảng mới lĩnh vực cảng mới lĩnh vực cảng như vậy."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 5.038
+  }
+}

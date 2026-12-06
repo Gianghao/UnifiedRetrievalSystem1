@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0047",
+  "source_file": "VV34-0047_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "b6cdfdee83dba87d680d72c38957f552f56997749411e31ef4b9474c801d6ea3",
+  "original_source_sha256": "50f1e3d777f8805aff9e27a71e539cc49c2ffa37966963d534ea1e270184ff06",
+  "condition": "C4",
+  "duration_seconds": 54.24,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Đó là điều em chân chỏ nhất, nhưng nếu giữ khư khư cách khác cũ, rằng các bạn củng trang lứa sẽ khó nhận. Em phối lại trên nhạc lo phi để tạo cảm giác gần gũi, chiêu một chút, nhưng phần luyên lấy, kỹ thuật vàng rèn nền nãy, thì em tuyệt đối dụng chuẩn mực của các cũ chuyển lại. Vong, em muốn chứng minh quần họ có thể sống trong tay nghe của người trẻ hàng ngày, chứ không chỉ ở trên sân khấu hội hè. Lúc đầu các cụ cũng hơi ngạc nhiên, có cụ con bảo, sau lại đưa chống, tiếng đàn lạ lậm thế này vào. Nhưng khi nghe kỹ, thế em vẫn giữ cái tình quan họ, các cụ lại ủng hộ, tại lần diềm mọi người bây giờ cũng cởi hơn nhiều, quan họ là tình người, tình đất. Dù đi đâu, thế cạnh người ta tụ hợp đảo, em lại nhớ về tiếng Hát dưỡng các liền anh liên trị hơi mình.",
+  "segments": [
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 6.0,
+      "text": "Đó là điều em chân chỏ nhất, nhưng nếu giữ khư khư cách khác cũ,"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0002",
+      "start_seconds": 6.0,
+      "end_seconds": 10.0,
+      "text": "rằng các bạn củng trang lứa sẽ khó nhận."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0003",
+      "start_seconds": 10.0,
+      "end_seconds": 14.0,
+      "text": "Em phối lại trên nhạc lo phi để tạo cảm giác gần gũi, chiêu một chút,"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0004",
+      "start_seconds": 14.0,
+      "end_seconds": 19.0,
+      "text": "nhưng phần luyên lấy, kỹ thuật vàng rèn nền nãy,"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0005",
+      "start_seconds": 19.0,
+      "end_seconds": 22.0,
+      "text": "thì em tuyệt đối dụng chuẩn mực của các cũ chuyển lại."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0006",
+      "start_seconds": 22.0,
+      "end_seconds": 28.0,
+      "text": "Vong, em muốn chứng minh quần họ có thể sống trong tay nghe của người trẻ hàng ngày,"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0007",
+      "start_seconds": 28.0,
+      "end_seconds": 34.0,
+      "text": "chứ không chỉ ở trên sân khấu hội hè. Lúc đầu các cụ cũng hơi ngạc nhiên, có cụ con bảo,"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0008",
+      "start_seconds": 34.0,
+      "end_seconds": 39.0,
+      "text": "sau lại đưa chống, tiếng đàn lạ lậm thế này vào. Nhưng khi nghe kỹ,"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0009",
+      "start_seconds": 39.0,
+      "end_seconds": 44.0,
+      "text": "thế em vẫn giữ cái tình quan họ, các cụ lại ủng hộ, tại lần diềm mọi người bây giờ"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0010",
+      "start_seconds": 44.0,
+      "end_seconds": 48.0,
+      "text": "cũng cởi hơn nhiều, quan họ là tình người, tình đất."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0011",
+      "start_seconds": 48.0,
+      "end_seconds": 52.0,
+      "text": "Dù đi đâu, thế cạnh người ta tụ hợp đảo, em lại nhớ về tiếng Hát"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0012",
+      "start_seconds": 52.0,
+      "end_seconds": 54.0,
+      "text": "dưỡng các liền anh liên trị hơi mình."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.001
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0293",
+  "source_file": "VV34-0293_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "23ef1a4761f6a1323210c78eedc3e5c161789b9c503b46bafd08446a2d399e11",
+  "original_source_sha256": "be169b5d2b6477c246c9646e0f065aeea2c68a06fc49bebb0cee90dc52646310",
+  "condition": "C5",
+  "duration_seconds": 45.0725,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "hắn vừa nói ồ ạt vừa nghĩ nghe tai lắng nghe tiếng nhái lục cóc cục thứ mật thừa hồn của ông phật ức một người triều đại người trẻ tốt chồng chìm tay nấu trộm trong bộ em vợ em múc nối lầu hàng lớp về khâu dà em luồn ruồi liệt bột và ngậm nhái viên đường bèn vào bến bàn trả lời em có đường đóng cuối cùng thoát nguệ luôn không dạy thuộc lao lao. bị mắt lại trông em như đang đuổi trong khu vực như những cái cửa trong vườn nhà hàng cũng có hai cái vườn cao với lẻ lẻ treo quá nên cuối vườn càng lên gần cấy.",
+  "segments": [
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "hắn vừa nói ồ ạt vừa nghĩ nghe tai lắng nghe tiếng nhái lục cóc cục thứ mật thừa hồn của ông phật ức một người triều đại người trẻ tốt chồng chìm tay nấu trộm trong bộ em vợ em múc nối lầu hàng lớp về khâu dà em luồn ruồi liệt bột và ngậm nhái viên đường bèn vào bến bàn trả lời em có đường đóng cuối cùng thoát nguệ luôn không dạy thuộc lao lao."
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 45.0,
+      "text": "bị mắt lại trông em như đang đuổi trong khu vực như những cái cửa trong vườn nhà hàng cũng có hai cái vườn cao với lẻ lẻ treo quá nên cuối vườn càng lên gần cấy."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 4.381
+  }
+}

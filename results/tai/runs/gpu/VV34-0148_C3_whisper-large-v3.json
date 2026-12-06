@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0148",
+  "source_file": "VV34-0148_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "5eaa1e764ccea6ef0d96b16d959ff4cd464d3b49c4ee25614a2bf2e5270d995c",
+  "original_source_sha256": "c6606e144dd34569959b65376faef68b89b6b1ced2b07216ff00648dbb392fc9",
+  "condition": "C3",
+  "duration_seconds": 47.3,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Làng lọc, cái làng quê lợi lói, bám quanh viền núi châm, ma làng, trước, đổi mới diễn ra càng dữ dội hơn, được xem là điểm nóng, với những biến động, xung đột, sai lầm, đầy thách thức, cam go của công cuộc cải cách rộn đất, Cùng với những biến chứng của căn bệnh quan liêu, cựa quyền, gây bể kết cánh của một số người nhân danh đảng, lợi dụng uy tín của đảng, của tập thể để mưu cầu danh lợi riêng cho chính mình. Với những toan tính thanh trừng lẫn nhau giữa các chi phái, dòng họ để tranh giành quyền lợi, mâm trên mâm dưới cho dòng họ, người thân và gia đình, đã khiến cho cuộc sống của người dân nơi đây càng khốn khổ hơn, rơi vào bi kịch.",
+  "segments": [
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0001",
+      "start_seconds": 0.7,
+      "end_seconds": 17.72,
+      "text": "Làng lọc, cái làng quê lợi lói, bám quanh viền núi châm, ma làng, trước, đổi mới diễn ra càng dữ dội hơn, được xem là điểm nóng, với những biến động, xung đột, sai lầm, đầy thách thức, cam go của công cuộc cải cách rộn đất,"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0002",
+      "start_seconds": 17.72,
+      "end_seconds": 30.8,
+      "text": "Cùng với những biến chứng của căn bệnh quan liêu, cựa quyền, gây bể kết cánh của một số người nhân danh đảng, lợi dụng uy tín của đảng, của tập thể để mưu cầu danh lợi riêng cho chính mình."
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0003",
+      "start_seconds": 31.3,
+      "end_seconds": 46.68,
+      "text": "Với những toan tính thanh trừng lẫn nhau giữa các chi phái, dòng họ để tranh giành quyền lợi, mâm trên mâm dưới cho dòng họ, người thân và gia đình, đã khiến cho cuộc sống của người dân nơi đây càng khốn khổ hơn, rơi vào bi kịch."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 5.799
+  }
+}

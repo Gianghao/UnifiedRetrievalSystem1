@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0379",
+  "source_file": "VV34-0379_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "47591b6a4f1966de034c90453be3927a5e6e4f0b503b6f0fd5729b96e59a6574",
+  "original_source_sha256": "c46d15343af6f849e5045b4e3354b1e90750a13bc97996bad9aaaab4967db40d",
+  "condition": "C5",
+  "duration_seconds": 76.115,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Tuấn có thấy mạnh mẽ thơ nên khi chuyển sang địa hạt bằng vơi, câu chữ của anh cũng bay bỏng, bay bỏng như những tiếng thơ, mưa bụi phơi phơi bay trên mái đầu, trên táo mẹ không hề ướt đầu ướt áo, bôi thường mưa, riêng hai là sương hay khói, bước bước mẹ đi khóng nhon, mật mầm nho nhói dưới chân, hình dạy thất lưng bằng gió thổi. Mình cứ tưởng mẹ thật đôi dòng riêng hộ bên lở, bên bồi bên nhớ bên thương, tiếng trèo đêm xuân, với những câu tả này hình tượng như đêm hồ lông ở bản viên, ban giải thật giá như sơ trị, khâu tấm đẹp bông bông bông, núi hồi xưa xẹp xuống gò ngực thiếu nữ với sáu gầy gò bông bông bông, đẹp bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông b Cảm nguyên thị thôi trang với những chuyện ngắn rất sữ tình, trẻ thù. Hòa nhìn xính đang kể về ước mơ và dự định của hai đứa ngày nay. Trái tim Hòa như được sợ ấm bởi cờ ngập tràn bằng sự của xính. Anh khẽ hút, người sợi tóc, mai băng bay của cô, nhật cái rõ rơi trên vai cô.",
+  "segments": [
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 26.66,
+      "text": "Tuấn có thấy mạnh mẽ thơ nên khi chuyển sang địa hạt bằng vơi, câu chữ của anh cũng bay bỏng, bay bỏng như những tiếng thơ, mưa bụi phơi phơi bay trên mái đầu, trên táo mẹ không hề ướt đầu ướt áo, bôi thường mưa, riêng hai là sương hay khói, bước bước mẹ đi khóng nhon, mật mầm nho nhói dưới chân, hình dạy thất lưng bằng gió thổi."
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0002",
+      "start_seconds": 26.66,
+      "end_seconds": 56.66,
+      "text": "Mình cứ tưởng mẹ thật đôi dòng riêng hộ bên lở, bên bồi bên nhớ bên thương, tiếng trèo đêm xuân, với những câu tả này hình tượng như đêm hồ lông ở bản viên, ban giải thật giá như sơ trị, khâu tấm đẹp bông bông bông, núi hồi xưa xẹp xuống gò ngực thiếu nữ với sáu gầy gò bông bông bông, đẹp bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông bông b"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0003",
+      "start_seconds": 56.66,
+      "end_seconds": 60.98,
+      "text": "Cảm nguyên thị thôi trang với những chuyện ngắn rất sữ tình, trẻ thù."
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0004",
+      "start_seconds": 61.8,
+      "end_seconds": 64.78,
+      "text": "Hòa nhìn xính đang kể về ước mơ và dự định của hai đứa ngày nay."
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0005",
+      "start_seconds": 65.48,
+      "end_seconds": 68.86,
+      "text": "Trái tim Hòa như được sợ ấm bởi cờ ngập tràn bằng sự của xính."
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0006",
+      "start_seconds": 69.66,
+      "end_seconds": 75.1,
+      "text": "Anh khẽ hút, người sợi tóc, mai băng bay của cô, nhật cái rõ rơi trên vai cô."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 3.465
+  }
+}

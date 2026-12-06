@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0156",
+  "source_file": "VV34-0156_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "329384437fff8e6302d17f83791881b98ffdbad4fba323f61b6850bdb2b01e14",
+  "original_source_sha256": "a920021f3e6e432db65bb83eb469a42913e009aae0319c18d7bb407c35235d48",
+  "condition": "C0",
+  "duration_seconds": 61.38,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "MỘT ĐÂY LÀ BẢO TÀNG GIÚP CHO THẾ HỆ BẠN ĐỌC ĐƯỢC HIỂU ĐƯỢC TRUYỀN THỐNG CỦA NHỮNG NGƯỜI MÒ NHỮNG NGƯỜI THỢ MỎ BÌNH THƯỜNG KHÔNG BIẾT ĐƯỢC CÁI NHÀ TỒI TÀN CỦA NÔNG DÂN THỜI PHONG KIẾN NGƯỜI ĐỌC XEM CHỊ BỊ LẬU TRONG TIỂU THUYẾT TẮT ĐÈN CỦA ĐẤT TỐ HỌ MUỐN VIẾT ĐƯỢC CUỘC ĐỜI THỢ MỎ KHI HỌ LÀM CHO CHỦ BÁT HÃY TỰ TÌM TRONG KHU MỎ ĐÂY LÀ GIAN NHÀ CỦA VỢ CHỒNG CHỊ LÊ MỘT GIA ĐÌNH MỘT KHU MỎ VỢ CHỒNG CHỈ CÓ MỘT PHẢN Ò BÉO PHU GẦM PHẢN MỘT CON PHẢN MỘT CÁI GẤU MỘT CÁI MAI MỘT CÁI CUỐC MỘT SỐ BÁT MỘT ÍT MUỐI MỘT CÁI HÒM ĐÃ MỌT TRONG HÒM MỘT BÊN ĐỰNG GẠO CÁ TRÍCH MỘT VẠN THU VÀ MỘT BÊN ĐỰNG QUẦN ÁO BÊN DƯỚI CÓ MỘT CÁI LÒ MỘT ÍT THAN MỘT CÁI MÓC LÒ MỘT CÁI CẶP MÀ RẤT LÀ NHIỀU MŨI DÀY VỎ TÁN THẠCH SỤP ĐỔ",
+  "segments": [
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.6,
+      "text": "MỘT"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0002",
+      "start_seconds": 2.72,
+      "end_seconds": 12.52,
+      "text": "ĐÂY LÀ BẢO TÀNG GIÚP CHO THẾ HỆ BẠN ĐỌC ĐƯỢC HIỂU ĐƯỢC TRUYỀN THỐNG CỦA NHỮNG NGƯỜI MÒ NHỮNG NGƯỜI THỢ MỎ BÌNH THƯỜNG KHÔNG BIẾT ĐƯỢC CÁI"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0003",
+      "start_seconds": 13.2,
+      "end_seconds": 28.2,
+      "text": "NHÀ TỒI TÀN CỦA NÔNG DÂN THỜI PHONG KIẾN NGƯỜI ĐỌC XEM CHỊ BỊ LẬU TRONG TIỂU THUYẾT TẮT ĐÈN CỦA ĐẤT TỐ HỌ MUỐN VIẾT ĐƯỢC CUỘC ĐỜI THỢ MỎ KHI HỌ LÀM CHO CHỦ BÁT HÃY TỰ TÌM TRONG KHU MỎ ĐÂY LÀ"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0004",
+      "start_seconds": 28.28,
+      "end_seconds": 39.24,
+      "text": "GIAN NHÀ CỦA VỢ CHỒNG CHỊ LÊ MỘT GIA ĐÌNH MỘT KHU MỎ VỢ CHỒNG CHỈ CÓ MỘT PHẢN Ò BÉO PHU GẦM PHẢN"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0005",
+      "start_seconds": 39.72,
+      "end_seconds": 55.0,
+      "text": "MỘT CON PHẢN MỘT CÁI GẤU MỘT CÁI MAI MỘT CÁI CUỐC MỘT SỐ BÁT MỘT ÍT MUỐI MỘT CÁI HÒM ĐÃ MỌT TRONG HÒM MỘT BÊN ĐỰNG GẠO CÁ TRÍCH MỘT VẠN THU VÀ MỘT BÊN ĐỰNG QUẦN ÁO BÊN DƯỚI CÓ MỘT CÁI LÒ"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0006",
+      "start_seconds": 55.0,
+      "end_seconds": 61.38,
+      "text": "MỘT ÍT THAN MỘT CÁI MÓC LÒ MỘT CÁI CẶP MÀ RẤT LÀ NHIỀU MŨI DÀY VỎ TÁN THẠCH SỤP ĐỔ"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.296
+  }
+}

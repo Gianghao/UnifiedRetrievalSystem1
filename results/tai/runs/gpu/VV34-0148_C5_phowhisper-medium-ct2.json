@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0148",
+  "source_file": "VV34-0148_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "5900971d57d8803eb46346006803659a84188d5a2c9d9734fab1080baa48b629",
+  "original_source_sha256": "c6606e144dd34569959b65376faef68b89b6b1ced2b07216ff00648dbb392fc9",
+  "condition": "C5",
+  "duration_seconds": 47.3,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "làng lọc cái làng quê lộc lói bàn quanh viền sâm mà đàn trước đổi mới diễn ra càng dữ dội hơn được xem là điểm nóng với những biến động xung đột lầm đầy thách thức cam go cuộc cải cách ruộng đất cùng với những biến chứng căn bệnh oan liêu cực gây bể kết cánh của một số người dân danh đạo sử dụng uy tín của tập thể để nhu cầu danh riêng. cho chính mình với những tính thanh trừng lẫn nhau giữa các chí phái lẫn họ để tranh giành quyền lợi mâm trên mâm cưới cho dòng họ người thân và gia đình đã khiến cuộc sống của người dân nơi đây càng khốn khổ hơn rơi vào bi kịch.",
+  "segments": [
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "làng lọc cái làng quê lộc lói bàn quanh viền sâm mà đàn trước đổi mới diễn ra càng dữ dội hơn được xem là điểm nóng với những biến động xung đột lầm đầy thách thức cam go cuộc cải cách ruộng đất cùng với những biến chứng căn bệnh oan liêu cực gây bể kết cánh của một số người dân danh đạo sử dụng uy tín của tập thể để nhu cầu danh riêng."
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 47.3,
+      "text": "cho chính mình với những tính thanh trừng lẫn nhau giữa các chí phái lẫn họ để tranh giành quyền lợi mâm trên mâm cưới cho dòng họ người thân và gia đình đã khiến cuộc sống của người dân nơi đây càng khốn khổ hơn rơi vào bi kịch."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 3.844
+  }
+}

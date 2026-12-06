@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0030",
+  "source_file": "VV34-0030_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "b4182c511f1822a1958def1f3146d5e19d9b5c93bb46bd131303f09ca5005a5e",
+  "original_source_sha256": "0d51e479b48ba6a158b5d061953f4fced35e14a739cd7f2c351fdc25642ca5dc",
+  "condition": "C5",
+  "duration_seconds": 72.48,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "XƯA THƯƠNG XÓM RẤT KINH KỲ THỨ GÌ KHÓ HIẾM GIAO THEO VĂN HÓA RẤT NHIỀU VIỆC NHIỀU ĐÃ TẠO NÊN MỘT PHONG CÁCH RIÊNG BIỆT CHO NGƯỜI THANH NIÊN CẦM CÙ KHÉO LÉO NHƯNG CŨNG RẤT TRỌNG NGHĨA ĐỊA VĂN HÓA CHẢ NHÃN CHÈ XE NHÃN CHỈ LÀ MÓN ĂN MÀ LÀM Y THỨC TIẾP THEO KHÁCH QUÝ HÀO VỀ ĐẶC SẮC QUÊ HƯƠNG MÌNH BAO NHIÊU THÌ CÓ Ý THỨC GÌ BẤY NHIÊU HIỆN NAY HÀNG TRĂM NÔNG DÂN ĐÃ ÁP DỤNG CÔNG NGHỆ VIỆT NAM VÀ GẮN BÓ ĐI XUẤT NGUỒN GỐC CHO CÂY THẾ GIỚI SANG CẢ CHÂU ÂU MỸ NHẬT BẢN BÊN CẠNH CÁI LÀN ĐIỆU CHÀO TÀU EM ĐÓNG QUÂN CŨNG ĐANG ĐƯỢC HỒI SINH VÀNH ĐAI BỐN THANH NIÊN EM ĐỘI TUYỂN HỌC SINH TRONG CỔ TÔI TIN RẰNG DÒNG VĂN HÓA RẤT NHIỀU NHỮNG KIẾN TRÚC NHẮC NHỞ CHÚNG TA VỀ QUÊ HƯƠNG MÌNH ĐEM BÁN GIÁ TRỊ BẢN ĐỒ SAU",
+  "segments": [
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0001",
+      "start_seconds": 3.12,
+      "end_seconds": 4.6,
+      "text": "XƯA THƯƠNG"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0002",
+      "start_seconds": 5.04,
+      "end_seconds": 8.16,
+      "text": "XÓM RẤT KINH KỲ THỨ GÌ KHÓ HIẾM"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0003",
+      "start_seconds": 12.32,
+      "end_seconds": 20.92,
+      "text": "GIAO THEO VĂN HÓA RẤT NHIỀU VIỆC NHIỀU ĐÃ TẠO NÊN MỘT PHONG CÁCH RIÊNG BIỆT CHO NGƯỜI THANH NIÊN CẦM CÙ KHÉO LÉO NHƯNG CŨNG RẤT TRỌNG NGHĨA"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0004",
+      "start_seconds": 21.64,
+      "end_seconds": 27.8,
+      "text": "ĐỊA VĂN HÓA CHẢ NHÃN CHÈ XE NHÃN CHỈ LÀ MÓN ĂN MÀ LÀM Y THỨC TIẾP THEO KHÁCH QUÝ"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0005",
+      "start_seconds": 28.24,
+      "end_seconds": 33.52,
+      "text": "HÀO VỀ ĐẶC SẮC QUÊ HƯƠNG MÌNH BAO NHIÊU THÌ CÓ Ý THỨC GÌ BẤY NHIÊU HIỆN NAY HÀNG TRĂM"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0006",
+      "start_seconds": 33.96,
+      "end_seconds": 36.56,
+      "text": "NÔNG DÂN ĐÃ ÁP DỤNG CÔNG NGHỆ VIỆT NAM VÀ GẮN BÓ"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0007",
+      "start_seconds": 37.2,
+      "end_seconds": 39.08,
+      "text": "ĐI XUẤT NGUỒN GỐC CHO CÂY"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0008",
+      "start_seconds": 41.16,
+      "end_seconds": 44.28,
+      "text": "THẾ GIỚI SANG CẢ CHÂU ÂU MỸ NHẬT BẢN BÊN CẠNH CÁI"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0009",
+      "start_seconds": 44.68,
+      "end_seconds": 46.24,
+      "text": "LÀN ĐIỆU CHÀO TÀU"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0010",
+      "start_seconds": 46.96,
+      "end_seconds": 53.48,
+      "text": "EM ĐÓNG QUÂN CŨNG ĐANG ĐƯỢC HỒI SINH VÀNH ĐAI BỐN THANH NIÊN EM ĐỘI TUYỂN HỌC SINH TRONG"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0011",
+      "start_seconds": 54.64,
+      "end_seconds": 56.44,
+      "text": "CỔ TÔI TIN RẰNG"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0012",
+      "start_seconds": 56.88,
+      "end_seconds": 59.56,
+      "text": "DÒNG VĂN HÓA RẤT NHIỀU NHỮNG KIẾN TRÚC"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0013",
+      "start_seconds": 63.24,
+      "end_seconds": 64.72,
+      "text": "NHẮC NHỞ CHÚNG TA VỀ"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0014",
+      "start_seconds": 67.6,
+      "end_seconds": 69.68,
+      "text": "QUÊ HƯƠNG MÌNH ĐEM BÁN GIÁ TRỊ"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0015",
+      "start_seconds": 70.68,
+      "end_seconds": 71.72,
+      "text": "BẢN ĐỒ SAU"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.786
+  }
+}

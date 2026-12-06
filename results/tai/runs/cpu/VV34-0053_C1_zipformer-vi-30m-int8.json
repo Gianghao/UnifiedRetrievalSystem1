@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0053",
+  "source_file": "VV34-0053_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "5a7e5f49fa8337d08403cd434e98ebfef3cad12af83d094d9670893e9f72fdea",
+  "original_source_sha256": "42df897a84bebad906eb57274e2435e69d6ecd079d8f17bb1f05f579815bc1d8",
+  "condition": "C1",
+  "duration_seconds": 80.2735,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "ĐỌC THEO LỐI ĐỀN THƯỢNG HÀNG NGÀN NGƯỜI DÂN TỪ KHẮP MỌI MIỀN TỔ QUỐC ĐÃ BẮT ĐẦU ĐỔ VỀ SO VỚI MỌI NĂM CÁC CÔNG TÁC TỔ CHỨC NĂM NAY LÀ ĐIỆN MỚI TRONG VIỆC PHÂN LUỒNG VÀ ỨNG DỤNG THỰC TẾ NÀO ĐỂ NGƯỜI DÂN TÌM HIỂU LỊCH SỬ MƯỜI TÁM ĐỜI VU HÙNG TÔI GẶP BÁC LỚN TUỔI TÊN LÀ HÙNG SƠN GỐC VIỆT TRÌ CON CHÁU CHUẨN BỊ NĂM LỄ BÁC CHIA SẺ DÙ LỄ DÂNG LÊN TỔ TIÊN PHẢI TỰ TAY MÌNH CHUẨN BỊ THÌ MỚI HÀNH TÂN NHÀ TÔI CÓ BÁNH CHƯNG ĐE BÁNH DÀY GIẤY TỜ MỜ SÁNG LÀM CẨN THẬN GIÀY THÌ CÁC CỤ MỚI TRỨNG CHO LÒNG THÀNH CỦA CON CHÁU BÁC HÙNG VỪA NÓI VỪA CHỈ TAY VỀ ĐỂ ĐẾN NHỮNG GIAN HÀNG TRƯNG BÀY SẢN PHẨM ĐỊA PHƯƠNG ANH XEM NHỮNG CÁI NÓN CHẠY KIA ĐỀU ĐƯỢC DỰNG BẰNG CHA VƯƠNG GIÀ CHẮC CHẮN VÀ MỘC MẠC HÙNG TRUNG DU CÂY VƯƠNG QUÊ TÔI NÓ DẠI DAI NHƯ SỨC SỐNG CỦA NGƯỜI VIỆT MÌNH VẬY HÓA PHÚ THỌ KHÔNG CHỈ GỌI LỄ HỘI MÀ CÒN NHỮNG ĐÊM HÁT XOAN BÊN MÁI ĐÌNH CỔ HÁT XOAN DI SẢN VĂN HÓA PHI VẬT THỂ GẦN BẢO VỆ KHẨN CẤP CỦA NHÂN LOẠI NGƯỜI ĐÂY ĐÃ HỒI SINH MẠNH MẼ CÁC VÙNG XOAN GỐC NHƯ AN THÁI VÙNG ĐỨC KHÔNG BAO GIỜ DỨT NHỮNG EM NHỎ MƯỜI TUỔI ĐÃ CÓ THỂ UỐN TAY NHỊP CHÂN THẦN HỘ HAY NHỮNG ĐIỆU KHÁCH",
+  "segments": [
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0001",
+      "start_seconds": 3.36,
+      "end_seconds": 18.76,
+      "text": "ĐỌC THEO LỐI ĐỀN THƯỢNG HÀNG NGÀN NGƯỜI DÂN TỪ KHẮP MỌI MIỀN TỔ QUỐC ĐÃ BẮT ĐẦU ĐỔ VỀ SO VỚI MỌI NĂM CÁC CÔNG TÁC TỔ CHỨC NĂM NAY LÀ ĐIỆN MỚI TRONG VIỆC PHÂN LUỒNG VÀ ỨNG DỤNG THỰC TẾ NÀO ĐỂ NGƯỜI DÂN TÌM HIỂU LỊCH SỬ MƯỜI TÁM ĐỜI VU HÙNG TÔI GẶP BÁC LỚN TUỔI TÊN LÀ HÙNG"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0002",
+      "start_seconds": 19.56,
+      "end_seconds": 31.64,
+      "text": "SƠN GỐC VIỆT TRÌ CON CHÁU CHUẨN BỊ NĂM LỄ BÁC CHIA SẺ DÙ LỄ DÂNG LÊN TỔ TIÊN PHẢI TỰ TAY MÌNH CHUẨN BỊ THÌ MỚI HÀNH TÂN NHÀ TÔI CÓ BÁNH CHƯNG ĐE BÁNH DÀY GIẤY TỜ MỜ SÁNG"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0003",
+      "start_seconds": 32.24,
+      "end_seconds": 41.44,
+      "text": "LÀM CẨN THẬN GIÀY THÌ CÁC CỤ MỚI TRỨNG CHO LÒNG THÀNH CỦA CON CHÁU BÁC HÙNG VỪA NÓI VỪA CHỈ TAY VỀ ĐỂ ĐẾN NHỮNG GIAN HÀNG TRƯNG BÀY SẢN PHẨM ĐỊA PHƯƠNG ANH XEM"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0004",
+      "start_seconds": 41.88,
+      "end_seconds": 48.4,
+      "text": "NHỮNG CÁI NÓN CHẠY KIA ĐỀU ĐƯỢC DỰNG BẰNG CHA VƯƠNG GIÀ CHẮC CHẮN VÀ MỘC MẠC HÙNG TRUNG DU"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0005",
+      "start_seconds": 49.16,
+      "end_seconds": 53.16,
+      "text": "CÂY VƯƠNG QUÊ TÔI NÓ DẠI DAI NHƯ SỨC SỐNG CỦA NGƯỜI VIỆT MÌNH VẬY"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0006",
+      "start_seconds": 53.6,
+      "end_seconds": 63.44,
+      "text": "HÓA PHÚ THỌ KHÔNG CHỈ GỌI LỄ HỘI MÀ CÒN NHỮNG ĐÊM HÁT XOAN BÊN MÁI ĐÌNH CỔ HÁT XOAN DI SẢN VĂN HÓA PHI VẬT THỂ GẦN BẢO VỆ KHẨN CẤP CỦA NHÂN LOẠI"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0007",
+      "start_seconds": 64.32,
+      "end_seconds": 66.08,
+      "text": "NGƯỜI ĐÂY ĐÃ HỒI SINH MẠNH MẼ"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0008",
+      "start_seconds": 66.92,
+      "end_seconds": 76.56,
+      "text": "CÁC VÙNG XOAN GỐC NHƯ AN THÁI VÙNG ĐỨC KHÔNG BAO GIỜ DỨT NHỮNG EM NHỎ MƯỜI TUỔI ĐÃ CÓ THỂ UỐN TAY NHỊP CHÂN THẦN HỘ HAY NHỮNG ĐIỆU KHÁCH"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 3.197
+  }
+}

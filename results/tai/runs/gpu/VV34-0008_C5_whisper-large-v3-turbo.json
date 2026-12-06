@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0008",
+  "source_file": "VV34-0008_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "e94b83f5a9ea93e8890b0ec7c90b83451ddc167472feb1773356f3c538906bd2",
+  "original_source_sha256": "ad5488d657b29424c777825342f7421ad9d4bbf8a680d8c3e7bca41f967176dd",
+  "condition": "C5",
+  "duration_seconds": 62.005,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Mùa đông như nền trời nhẹ nhỏ, mặt mỗi lúc một mỏng rời, nắng cũng không nên chạy vào ấm mắt, không hay bỏ tay. Nhưng dường như cả thành phố đã biết điểm cấp của nghị tại trường học của lữ sinh chó nghẹ. Nên bác con cho đến ngày 1 năm, khi bác khổ bác xuống thì ngoài sân đã đúng, còn trong nhà, người hỗ trợ mấy hạ ghế, rất lần lần, tiếp cận, đoạn, ai còn yên rồi kết năng, đến đoạn chủ nhà họp, người ấn cận thăm các đoạn về định sản xuất, về dấu nhân dân, tức là công nghiệp dấu nhân dân. Tự xong hãy cách bản thân công đã có thay đổi gì nhiều chưa? Chúng ta sẽ giảm điểm được giảm rốt ở những phương cơ sở thế nào. Với bác nói xưa qua về tháng 3 của bản chính phủ ta đi thăm, đảm bán với chính phủ Pháp. Khi nói chuyện, bác đô khẳng định về sức mạnh là rất dễ. Các nhà mọi người ra sức phản xuất, khẩn thiết kiệm, nâng cao cảnh giác, giúp đỡ âm vụ của kẻ thù.",
+  "segments": [
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 12.0,
+      "text": "Mùa đông như nền trời nhẹ nhỏ, mặt mỗi lúc một mỏng rời, nắng cũng không nên chạy vào ấm mắt, không hay bỏ tay."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0002",
+      "start_seconds": 12.0,
+      "end_seconds": 18.0,
+      "text": "Nhưng dường như cả thành phố đã biết điểm cấp của nghị tại trường học của lữ sinh chó nghẹ."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0003",
+      "start_seconds": 18.0,
+      "end_seconds": 39.0,
+      "text": "Nên bác con cho đến ngày 1 năm, khi bác khổ bác xuống thì ngoài sân đã đúng, còn trong nhà, người hỗ trợ mấy hạ ghế, rất lần lần, tiếp cận, đoạn, ai còn yên rồi kết năng, đến đoạn chủ nhà họp, người ấn cận thăm các đoạn về định sản xuất, về dấu nhân dân, tức là công nghiệp dấu nhân dân."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0004",
+      "start_seconds": 39.0,
+      "end_seconds": 42.94,
+      "text": "Tự xong hãy cách bản thân công đã có thay đổi gì nhiều chưa?"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0005",
+      "start_seconds": 42.94,
+      "end_seconds": 46.44,
+      "text": "Chúng ta sẽ giảm điểm được giảm rốt ở những phương cơ sở thế nào."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0006",
+      "start_seconds": 46.44,
+      "end_seconds": 51.4,
+      "text": "Với bác nói xưa qua về tháng 3 của bản chính phủ ta đi thăm, đảm bán với chính phủ Pháp."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0007",
+      "start_seconds": 51.4,
+      "end_seconds": 55.0,
+      "text": "Khi nói chuyện, bác đô khẳng định về sức mạnh là rất dễ."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0008",
+      "start_seconds": 55.0,
+      "end_seconds": 62.0,
+      "text": "Các nhà mọi người ra sức phản xuất, khẩn thiết kiệm, nâng cao cảnh giác, giúp đỡ âm vụ của kẻ thù."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 2.799
+  }
+}

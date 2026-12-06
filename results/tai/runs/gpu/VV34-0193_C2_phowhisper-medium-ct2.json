@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0193",
+  "source_file": "VV34-0193_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "6045b3ce98d337724e6d98192d9c206af17a0c9e2bd8f6bf7f2327a3698ffd27",
+  "original_source_sha256": "362602036e4852b8c1082e469ad0544dfa21b10c78be5d1d877b881315f9ea56",
+  "condition": "C2",
+  "duration_seconds": 73.94,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "lại nói những con cuốc chế phi tinh người ta bạc xương của nó là mùi yếu rất hiếm đốt lên thanh thản nhúng một đế vào nước cho đuối mùi thuốc thế là cứng sao không chắc nó ông bố huyết cũng vớt cái tấm thề to cồn cà bà con đường mùi này thổi lụi này tối nào ông cũng lần mò đi ghé hôm kéo mắt lui nhỏ. nhãn những người đã quá sợ trong thế rồi chưa thêm thế còn tự huyền phi tin cặp thi chứ ông đã thử việc bóng chết nhẹ như đua đệm nắp ngủ thế rồi ông ấm thế ngược từ đệm giá cảnh xa xuống cùng cả giun cải sức cỡ bắp của mỹ làm thế là kiếm bản lắm như đâu nhưng chẳng biết mà cả vòi vịt vì thế ai có việc gì hết muốn câu và. ai cũng có quyền đùa bẩn cẩu ngay cả cái tên quỳnh đẹp đẽ của người ta cũng biến báo thành quyền cầu quyền thành quyền và bây giờ chỉ bỗng là lào quyền.",
+  "segments": [
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "lại nói những con cuốc chế phi tinh người ta bạc xương của nó là mùi yếu rất hiếm đốt lên thanh thản nhúng một đế vào nước cho đuối mùi thuốc thế là cứng sao không chắc nó ông bố huyết cũng vớt cái tấm thề to cồn cà bà con đường mùi này thổi lụi này tối nào ông cũng lần mò đi ghé hôm kéo mắt lui nhỏ."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "nhãn những người đã quá sợ trong thế rồi chưa thêm thế còn tự huyền phi tin cặp thi chứ ông đã thử việc bóng chết nhẹ như đua đệm nắp ngủ thế rồi ông ấm thế ngược từ đệm giá cảnh xa xuống cùng cả giun cải sức cỡ bắp của mỹ làm thế là kiếm bản lắm như đâu nhưng chẳng biết mà cả vòi vịt vì thế ai có việc gì hết muốn câu và."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 60.02,
+      "text": "ai cũng có quyền đùa bẩn cẩu ngay cả cái tên quỳnh đẹp đẽ của người ta cũng biến báo thành quyền cầu quyền thành quyền và bây giờ chỉ bỗng là lào quyền."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 5.838
+  }
+}

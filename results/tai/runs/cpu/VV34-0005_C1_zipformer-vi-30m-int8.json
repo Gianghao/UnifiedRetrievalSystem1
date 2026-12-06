@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0005",
+  "source_file": "VV34-0005_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "e0f87752a551079c031481c570a0ea0df91cdad790af4893cb9bdca39cb4105f",
+  "original_source_sha256": "48afb42e4c8003721e48572a05da8f6d90acca61ad299787a3da9e4c79c26109",
+  "condition": "C1",
+  "duration_seconds": 61.2,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "CÁC TÁC PHẨM TRONG CUỘC THI VẼ TRANH NGÔI NHÀ MƠ ƯỚC NĂM HAI NGHÌN KHÔNG TRĂM SÁU MƯƠI SÁU CHỦ ĐỀ ĐÔ THỊ XANH HẠNH PHÚC CỦA HỌC SINH TRƯỜNG TIỂU HỌC BÙ QUỐC KHÁNH THẬT SỰ ĐA DẠNG VỀ MÀU SẮC VÀ HÌNH THỨC THỂ HIỆN CÓ EM CHỌN CÁC VẼ GIẢN DỊ CHỈ MỘT NỒI CƠM MẸ NẤU GỢI LÊN SỰ ẤM ÁP HẠNH PHÚC CỦA GIA ĐÌNH CÓ EM LẠI KHẮC HỌA DÒNG SÔNG DU LỊCH TẠI TRƯỜNG NƯỚC TRONG XANH HAI BÊN BỜ GIẤU BÓNG CÂY NHƯ MỘT MƠ ƯỚC VỀ MÔI TRƯỜNG SẠCH ĐẸP NHỮNG VẼ HỒN NHIÊN ẤY PHẢN KHÁNG VÀ PHẢN ÁNH KHÁT VỌNG CHÂN THÀNH CỦA TRẺ THƠ VỀ MỘT ĐÔ THỊ XANH AN TOÀN VÀ HẠNH PHÚC ĐỘI TRƯỜNG ĐỘI TRƯỞNG TRƯỜNG TIỂU HỌC BÙI QUỐC KHÁNH HỌA SĨ NGUYỄN THỊ THÚY HƯƠNG CHO BIẾT BUỔI GIAO LƯU NGHỆ THUẬT QUỐC TẾ LÀ CƠ HỘI GHI BÓNG ĐỂ HỌC SINH HÒA HIỆP ĐƯỢC TIẾP XÚC TRỰC TIẾP VỚI NHỮNG TÊN TUỔI LỚN CỦA HỘI HỌA VÀ MIẾU VIỆT NAM CŨNG NHƯ THẦY GIẤM ĐẤY KHÔNG CHỈ LÀ DỊP CÁC EM MỞ RỘNG TẦM NHÌN NUÔI DƯỠNG TÌNH YÊU NGHỆ THUẬT MÀ CÒN GÓP PHẦN GIÁO DỤC CÁC EM TÌNH YÊU THƯƠNG TRƯỜNG LỚP VÀ QUÊ HƯƠNG",
+  "segments": [
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.6,
+      "text": "CÁC"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0002",
+      "start_seconds": 1.08,
+      "end_seconds": 12.56,
+      "text": "TÁC PHẨM TRONG CUỘC THI VẼ TRANH NGÔI NHÀ MƠ ƯỚC NĂM HAI NGHÌN KHÔNG TRĂM SÁU MƯƠI SÁU CHỦ ĐỀ ĐÔ THỊ XANH HẠNH PHÚC CỦA HỌC SINH TRƯỜNG TIỂU HỌC BÙ QUỐC KHÁNH THẬT SỰ ĐA DẠNG VỀ MÀU SẮC VÀ HÌNH THỨC THỂ HIỆN"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0003",
+      "start_seconds": 13.32,
+      "end_seconds": 16.32,
+      "text": "CÓ EM CHỌN CÁC VẼ GIẢN DỊ CHỈ MỘT NỒI CƠM MẸ NẤU"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0004",
+      "start_seconds": 16.8,
+      "end_seconds": 31.92,
+      "text": "GỢI LÊN SỰ ẤM ÁP HẠNH PHÚC CỦA GIA ĐÌNH CÓ EM LẠI KHẮC HỌA DÒNG SÔNG DU LỊCH TẠI TRƯỜNG NƯỚC TRONG XANH HAI BÊN BỜ GIẤU BÓNG CÂY NHƯ MỘT MƠ ƯỚC VỀ MÔI TRƯỜNG SẠCH ĐẸP NHỮNG VẼ HỒN NHIÊN ẤY PHẢN KHÁNG VÀ PHẢN ÁNH KHÁT VỌNG CHÂN THÀNH CỦA"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0005",
+      "start_seconds": 31.92,
+      "end_seconds": 47.0,
+      "text": "TRẺ THƠ VỀ MỘT ĐÔ THỊ XANH AN TOÀN VÀ HẠNH PHÚC ĐỘI TRƯỜNG ĐỘI TRƯỞNG TRƯỜNG TIỂU HỌC BÙI QUỐC KHÁNH HỌA SĨ NGUYỄN THỊ THÚY HƯƠNG CHO BIẾT BUỔI GIAO LƯU NGHỆ THUẬT QUỐC TẾ LÀ CƠ HỘI GHI BÓNG ĐỂ HỌC SINH HÒA HIỆP ĐƯỢC TIẾP XÚC TRỰC TIẾP VỚI NHỮNG TÊN"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0006",
+      "start_seconds": 47.0,
+      "end_seconds": 50.16,
+      "text": "TUỔI LỚN CỦA HỘI HỌA VÀ MIẾU VIỆT NAM"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0007",
+      "start_seconds": 50.72,
+      "end_seconds": 51.88,
+      "text": "CŨNG NHƯ THẦY GIẤM"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0008",
+      "start_seconds": 52.6,
+      "end_seconds": 56.64,
+      "text": "ĐẤY KHÔNG CHỈ LÀ DỊP CÁC EM MỞ RỘNG TẦM NHÌN NUÔI DƯỠNG TÌNH YÊU NGHỆ THUẬT"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0009",
+      "start_seconds": 57.04,
+      "end_seconds": 61.0,
+      "text": "MÀ CÒN GÓP PHẦN GIÁO DỤC CÁC EM TÌNH YÊU THƯƠNG TRƯỜNG LỚP VÀ QUÊ HƯƠNG"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.434
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0005",
+  "source_file": "VV34-0005_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "21bcd4d258feebe5064004e10336641437fc7678dcac1489214cc4f4ba0c1185",
+  "original_source_sha256": "48afb42e4c8003721e48572a05da8f6d90acca61ad299787a3da9e4c79c26109",
+  "condition": "C5",
+  "duration_seconds": 61.2,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn Cảm ơn các bạn và các bạn đã quay lại video này. Cảm ơn các bạn và các bạn đã quay lại video này. Cảm ơn các bạn và các bạn đã quay lại video này. Tất nhiên, tất nhiên, tất nhiên, tất nhiên, tất nhiên.",
+  "segments": [
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "Các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn các bạn có thể nhìn"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 40.0,
+      "text": "Cảm ơn các bạn và các bạn đã quay lại video này."
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0003",
+      "start_seconds": 40.0,
+      "end_seconds": 50.0,
+      "text": "Cảm ơn các bạn và các bạn đã quay lại video này."
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0004",
+      "start_seconds": 50.0,
+      "end_seconds": 58.0,
+      "text": "Cảm ơn các bạn và các bạn đã quay lại video này."
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0005",
+      "start_seconds": 58.0,
+      "end_seconds": 60.0,
+      "text": "Tất nhiên, tất nhiên, tất nhiên, tất nhiên, tất nhiên."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.842
+  }
+}

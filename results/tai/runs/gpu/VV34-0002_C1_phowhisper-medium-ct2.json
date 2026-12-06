@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0002",
+  "source_file": "VV34-0002_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "07822df7fc7d6300b3d6d4226b3c190fed9342a49e6876989b767a8e02909432",
+  "original_source_sha256": "1c69183b38ec0f394c0890955aa1a9a4b940ea476947a78bba004b5651b90758",
+  "condition": "C1",
+  "duration_seconds": 53.52,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "nghệ sĩ piano iu li am luchesquin chính là một chương trình ma tại vũ trà rét trở thành trong một gia đình giàu truyền thống nghệ thuật với anh là ca sĩ nổi tiếng silvia dungard quétzcuần còn cha là nhạc sĩ chrys flores florescu anh là gương mặt trẻ nổi bật của đại học âm nhạc quốc gia vũ trà rét từng giành hơn hai mươi giải thưởng tại các cuộc thi trong nước và quốc tế đồng thời là nghệ sĩ solo của dàn nhạc giao vượt quốc gia đã phát hành romania nổi tiếng. trong khi đó nữ hoạ sĩ văn dương thành sinh năm một nghìn chín trăm sáu mươi tại tùy hoàng phú yên cũ là một trong những nữ hoạ sĩ tài năng của việt nam và châu á đã sáng tác hơn hai nghìn tác phẩm tổ chức hơn một trăm mười lăm triển lãm cá nhân ở nhiều quốc gia và có tranh được mười sáu bảo tàng nghệ thuật quốc gia trên thế giới sử dụng.",
+  "segments": [
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 1.0,
+      "text": "nghệ sĩ piano iu li am luchesquin chính là một chương trình ma tại vũ trà rét trở thành trong một gia đình giàu truyền thống nghệ thuật với anh là ca sĩ nổi tiếng silvia dungard quétzcuần còn cha là nhạc sĩ chrys flores florescu anh là gương mặt trẻ nổi bật của đại học âm nhạc quốc gia vũ trà rét từng giành hơn hai mươi giải thưởng tại các cuộc thi trong nước và quốc tế đồng thời là nghệ sĩ solo của dàn nhạc giao vượt quốc gia đã phát hành romania nổi tiếng."
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 31.0,
+      "text": "trong khi đó nữ hoạ sĩ văn dương thành sinh năm một nghìn chín trăm sáu mươi tại tùy hoàng phú yên cũ là một trong những nữ hoạ sĩ tài năng của việt nam và châu á đã sáng tác hơn hai nghìn tác phẩm tổ chức hơn một trăm mười lăm triển lãm cá nhân ở nhiều quốc gia và có tranh được mười sáu bảo tàng nghệ thuật quốc gia trên thế giới sử dụng."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 6.02
+  }
+}

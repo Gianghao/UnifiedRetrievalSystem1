@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0008",
+  "source_file": "VV34-0008_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "8d912c2de90f154caf1de18f48eb43165d17fc2d3e765052037176414e77d834",
+  "original_source_sha256": "ad5488d657b29424c777825342f7421ad9d4bbf8a680d8c3e7bca41f967176dd",
+  "condition": "C0",
+  "duration_seconds": 62.005,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Mùa đông nhưng nền trời nhẹ nhõm Màn mây mỗi lúc một bỗng dần Nắng cũng hẳn lên Trải vào ấm mát Không hay bỏ ai Nhưng dường như cả thành phố đều biết Đêm qua bác Hồ nghỉ tại trường Học của lữ sinh trong ngõ nghẹ Nên bà con kêu đến ngày một đông Khi bác Hồ bác xuống Thì ngoài sân đã đông nghịt Còn trong nhà Ngày hồi trật mấy hàng ghế Bác lần lần tiếp các đoàn hoàng gai Quảng Yên rồi Kiên An Đến đoàn chủ nhà ảnh phòng Người ân cần hỏi thăm các đoàn Về tình hình sản xuất, lệ dấu nhân dân Tức là công nhân, nông dân Từ sau ngày cách bạn thành công đã có thay đổi gì nhiều chưa Công tác diện dọc đói Diện dọc rốt ở địa phương cơ sở thế nào Rồi bác nói sư qua về chuyến Bác và đoàn chính phủ ta đi thăm Và đàm phán với chính phủ Pháp Trong khi nói chuyện Bác luôn khẳng định về sức mạnh đoàn kết dân tộc Nhắc nhở mỗi người ra sức sản xuất khẩn thiết kiệm nâng cao cảnh giác trước mọi âm mưu của kẻ thù.",
+  "segments": [
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 5.68,
+      "text": "Mùa đông nhưng nền trời nhẹ nhõm"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0002",
+      "start_seconds": 5.68,
+      "end_seconds": 7.68,
+      "text": "Màn mây mỗi lúc một bỗng dần"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0003",
+      "start_seconds": 7.68,
+      "end_seconds": 9.08,
+      "text": "Nắng cũng hẳn lên"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0004",
+      "start_seconds": 9.08,
+      "end_seconds": 10.22,
+      "text": "Trải vào ấm mát"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0005",
+      "start_seconds": 10.22,
+      "end_seconds": 11.5,
+      "text": "Không hay bỏ ai"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0006",
+      "start_seconds": 11.5,
+      "end_seconds": 14.14,
+      "text": "Nhưng dường như cả thành phố đều biết"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0007",
+      "start_seconds": 14.14,
+      "end_seconds": 15.62,
+      "text": "Đêm qua bác Hồ nghỉ tại trường"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0008",
+      "start_seconds": 15.62,
+      "end_seconds": 17.6,
+      "text": "Học của lữ sinh trong ngõ nghẹ"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0009",
+      "start_seconds": 17.6,
+      "end_seconds": 20.68,
+      "text": "Nên bà con kêu đến ngày một đông"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0010",
+      "start_seconds": 20.68,
+      "end_seconds": 22.72,
+      "text": "Khi bác Hồ bác xuống"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0011",
+      "start_seconds": 22.72,
+      "end_seconds": 24.3,
+      "text": "Thì ngoài sân đã đông nghịt"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0012",
+      "start_seconds": 24.3,
+      "end_seconds": 25.14,
+      "text": "Còn trong nhà"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0013",
+      "start_seconds": 25.14,
+      "end_seconds": 26.9,
+      "text": "Ngày hồi trật mấy hàng ghế"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0014",
+      "start_seconds": 26.9,
+      "end_seconds": 29.62,
+      "text": "Bác lần lần tiếp các đoàn hoàng gai"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0015",
+      "start_seconds": 29.62,
+      "end_seconds": 30.88,
+      "text": "Quảng Yên rồi Kiên An"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0016",
+      "start_seconds": 30.88,
+      "end_seconds": 33.16,
+      "text": "Đến đoàn chủ nhà ảnh phòng"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0017",
+      "start_seconds": 33.16,
+      "end_seconds": 35.0,
+      "text": "Người ân cần hỏi thăm các đoàn"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0018",
+      "start_seconds": 35.0,
+      "end_seconds": 37.28,
+      "text": "Về tình hình sản xuất, lệ dấu nhân dân"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0019",
+      "start_seconds": 37.28,
+      "end_seconds": 38.96,
+      "text": "Tức là công nhân, nông dân"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0020",
+      "start_seconds": 38.96,
+      "end_seconds": 42.06,
+      "text": "Từ sau ngày cách bạn thành công đã có thay đổi gì nhiều chưa"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0021",
+      "start_seconds": 42.06,
+      "end_seconds": 43.92,
+      "text": "Công tác diện dọc đói"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0022",
+      "start_seconds": 43.92,
+      "end_seconds": 45.76,
+      "text": "Diện dọc rốt ở địa phương cơ sở thế nào"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0023",
+      "start_seconds": 45.76,
+      "end_seconds": 47.76,
+      "text": "Rồi bác nói sư qua về chuyến"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0024",
+      "start_seconds": 47.76,
+      "end_seconds": 49.28,
+      "text": "Bác và đoàn chính phủ ta đi thăm"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0025",
+      "start_seconds": 49.28,
+      "end_seconds": 50.96,
+      "text": "Và đàm phán với chính phủ Pháp"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0026",
+      "start_seconds": 50.96,
+      "end_seconds": 52.18,
+      "text": "Trong khi nói chuyện"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0027",
+      "start_seconds": 52.18,
+      "end_seconds": 54.76,
+      "text": "Bác luôn khẳng định về sức mạnh đoàn kết dân tộc"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0028",
+      "start_seconds": 54.76,
+      "end_seconds": 56.66,
+      "text": "Nhắc nhở mỗi người ra sức sản xuất"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0029",
+      "start_seconds": 56.66,
+      "end_seconds": 58.56,
+      "text": "khẩn thiết kiệm nâng cao cảnh giác"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0030",
+      "start_seconds": 58.56,
+      "end_seconds": 59.82,
+      "text": "trước mọi âm mưu của kẻ thù."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 9.962
+  }
+}

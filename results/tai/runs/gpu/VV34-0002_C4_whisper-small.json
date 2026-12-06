@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0002",
+  "source_file": "VV34-0002_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "47c8b2a629679afe825dfccf84c9bec74a5b5c83c6167065b482cb5a4562c083",
+  "original_source_sha256": "1c69183b38ec0f394c0890955aa1a9a4b940ea476947a78bba004b5651b90758",
+  "condition": "C4",
+  "duration_seconds": 53.52,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Nghệ sĩ Piano Julian Ochescu xin năm 1993 tại Bucharest trưởng thành trong một gia đình dầu truyền thống nghệ thuật. Nghệ sĩ nổi tiếng Sylvia Dumitrescu, còn cha là nhạc sĩ Guterres Florin Ochescu. Anh là gương mặt trải nụ của đe học ấm nhạc hô gia Bú Charest, tương dành hơn 10 giải thưởng tại các cụ thí trong nước và quốc tế, giống thời nghệ sĩ solo của gián nhạc giao hướng hô gia đài phát thanh Romania nổi tiếng. Trong khi đó, họa sĩ Van Duong Thanh, sinh năm 1960 tại Tuy Hòa, phú yên cũ, là một trong những nữ họa sĩ tài năng của Việt Nam và Châu Á và đã xán tác hơn 2.000 phẩm, Tổ chức hơn 115 chỉnh lãng cá nhân tại nhiều quốc gia và có tranh được 16 bảo tăng niện thuật quốc gia trên thế giới sự tập.",
+  "segments": [
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 10.0,
+      "text": "Nghệ sĩ Piano Julian Ochescu xin năm 1993 tại Bucharest trưởng thành trong một gia đình dầu truyền thống nghệ thuật."
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0002",
+      "start_seconds": 10.0,
+      "end_seconds": 18.0,
+      "text": "Nghệ sĩ nổi tiếng Sylvia Dumitrescu, còn cha là nhạc sĩ Guterres Florin Ochescu."
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0003",
+      "start_seconds": 18.0,
+      "end_seconds": 25.6,
+      "text": "Anh là gương mặt trải nụ của đe học ấm nhạc hô gia Bú Charest, tương dành hơn 10 giải thưởng tại các cụ thí trong nước và quốc tế,"
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0004",
+      "start_seconds": 25.6,
+      "end_seconds": 30.36,
+      "text": "giống thời nghệ sĩ solo của gián nhạc giao hướng hô gia đài phát thanh Romania nổi tiếng."
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0005",
+      "start_seconds": 30.36,
+      "end_seconds": 38.12,
+      "text": "Trong khi đó, họa sĩ Van Duong Thanh, sinh năm 1960 tại Tuy Hòa, phú yên cũ,"
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0006",
+      "start_seconds": 38.12,
+      "end_seconds": 44.88,
+      "text": "là một trong những nữ họa sĩ tài năng của Việt Nam và Châu Á và đã xán tác hơn 2.000 phẩm,"
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0007",
+      "start_seconds": 44.88,
+      "end_seconds": 52.88,
+      "text": "Tổ chức hơn 115 chỉnh lãng cá nhân tại nhiều quốc gia và có tranh được 16 bảo tăng niện thuật quốc gia trên thế giới sự tập."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.049
+  }
+}

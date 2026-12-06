@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0024",
+  "source_file": "VV34-0024_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "8340f2bf27729e5de2ff7bd7d434aef532862908ce1d89c21cf0539ccf8a951f",
+  "original_source_sha256": "db8cd1548de326ed90b7253cb93b85c4d8064385aaae5bf1a01603398e14e440",
+  "condition": "C2",
+  "duration_seconds": 50.4,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Kếp mọi người không tặng tặng tự chí, anh còn có bản thân nân người sao trần đắng Ở đây, nhìn nhìn, lo chuyện vượt con đi em ạ, bình kén chọn là gì cho trường trời hả? Mẹ lo cho em lắm, cứ mỗi lần vượt xuống ở ăn tốt, lẹ lại trời dài Chết chúa, anh từng đau khổ ý tình, vậy mà không làm một tối yên ổn sao Anh em em có đứa nhóc tương cho mẹ, đần chưa Anh chưa cho mình sự chối bỏ và sẽ chấp nhận đến tao vào vụ Anh biết thư cho tui thật dài, tui nào đi, anh nhận được thư giảnh cụ như vậy. Thời đó, người ta có một ít con tình, anh tự khoảnh thật thật thư. Vì như thế, anh bán suốt trường mô hét, tận nghiệp, bình thường phai này để khủng hố cho anh vào về sâu. Anh đề lãng tỉnh chính tâm bộ, chơi rộng, có ai không, nếu anh không ra mối cùng chỉnh tâm ở chỗ này.",
+  "segments": [
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 5.04,
+      "text": "Kếp mọi người không tặng tặng tự chí, anh còn có bản thân nân người sao trần đắng"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0002",
+      "start_seconds": 5.04,
+      "end_seconds": 10.36,
+      "text": "Ở đây, nhìn nhìn, lo chuyện vượt con đi em ạ, bình kén chọn là gì cho trường trời hả?"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0003",
+      "start_seconds": 10.36,
+      "end_seconds": 15.12,
+      "text": "Mẹ lo cho em lắm, cứ mỗi lần vượt xuống ở ăn tốt, lẹ lại trời dài"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0004",
+      "start_seconds": 15.12,
+      "end_seconds": 20.0,
+      "text": "Chết chúa, anh từng đau khổ ý tình, vậy mà không làm một tối yên ổn sao"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0005",
+      "start_seconds": 20.0,
+      "end_seconds": 24.0,
+      "text": "Anh em em có đứa nhóc tương cho mẹ, đần chưa"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0006",
+      "start_seconds": 24.0,
+      "end_seconds": 27.64,
+      "text": "Anh chưa cho mình sự chối bỏ và sẽ chấp nhận đến tao vào vụ"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0007",
+      "start_seconds": 27.64,
+      "end_seconds": 33.64,
+      "text": "Anh biết thư cho tui thật dài, tui nào đi, anh nhận được thư giảnh cụ như vậy."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0008",
+      "start_seconds": 33.64,
+      "end_seconds": 37.64,
+      "text": "Thời đó, người ta có một ít con tình, anh tự khoảnh thật thật thư."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0009",
+      "start_seconds": 37.64,
+      "end_seconds": 43.64,
+      "text": "Vì như thế, anh bán suốt trường mô hét, tận nghiệp, bình thường phai này để khủng hố cho anh vào về sâu."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0010",
+      "start_seconds": 43.64,
+      "end_seconds": 47.64,
+      "text": "Anh đề lãng tỉnh chính tâm bộ, chơi rộng, có ai không,"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0011",
+      "start_seconds": 47.64,
+      "end_seconds": 50.4,
+      "text": "nếu anh không ra mối cùng chỉnh tâm ở chỗ này."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.075
+  }
+}

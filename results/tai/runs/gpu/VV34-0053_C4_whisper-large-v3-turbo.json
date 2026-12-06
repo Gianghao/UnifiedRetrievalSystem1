@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0053",
+  "source_file": "VV34-0053_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "5a9ba91dcdcc3e4e63238ad40d9463ee0f0b4f414216370eaf2c0c5dce0b0422",
+  "original_source_sha256": "42df897a84bebad906eb57274e2435e69d6ecd079d8f17bb1f05f579815bc1d8",
+  "condition": "C4",
+  "duration_seconds": 80.2735,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "dọc tháng với đền thượng hàng ngàn người dân từ khắp mọi miền tổ quốc đã bắt được về khác với năm các công tác tổng chức năm nay có nhiều mới trong việc phân luồng và dụng thực tế ảo để người dân thị trụ lịch sử 18 đời vô hùng chúng ta đến tuổi tên là Hùng một người dân gốc Việt chỉ đang muốn con cháu chuẩn bị mấy bác chia sẻ đủ lễ thương lên tổ tiên phải tự tay mình chuẩn tâm nhà tôi có bánh trưng ra bánh giày từ tờ mặt sáng cẩn thận như vậy thì các cụ mới chứng thành một con cháu bác hồ vừa nói và chỉ tay về kế những tan hàng trưng mà sản phẩm địa phương anh xem những cái lán chạy kia đều được dựng bằng cha và chắc chắn và mộc mạc cùng Trung Du cây bương quê tôi nó dạ dài như sức một người Việt mình vậy văn hóa phú thọ không chỉ gọi hội còn hát xoan bên máy đình cổ, hát xoan di sản văn hóa phi vật, cần bảo vệ khẩn cấp của nhân loại. Giờ đây đã hồi sinh mạnh mẽ. Tại các phường xoan gốc như An Thái, Phù Đức, tiếng hát không bao giờ. Những em nhỏ 10 tuổi đã có thể bắt tay, nhịp chân thuần tục, sang những điệu.",
+  "segments": [
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 9.3,
+      "text": "dọc tháng với đền thượng hàng ngàn người dân từ khắp mọi miền tổ quốc đã bắt được về khác với"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0002",
+      "start_seconds": 9.3,
+      "end_seconds": 14.58,
+      "text": "năm các công tác tổng chức năm nay có nhiều mới trong việc phân luồng và dụng thực tế ảo để"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0003",
+      "start_seconds": 14.58,
+      "end_seconds": 21.0,
+      "text": "người dân thị trụ lịch sử 18 đời vô hùng chúng ta đến tuổi tên là Hùng một người dân gốc Việt"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0004",
+      "start_seconds": 21.0,
+      "end_seconds": 27.24,
+      "text": "chỉ đang muốn con cháu chuẩn bị mấy bác chia sẻ đủ lễ thương lên tổ tiên phải tự tay mình chuẩn"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0005",
+      "start_seconds": 27.24,
+      "end_seconds": 34.32,
+      "text": "tâm nhà tôi có bánh trưng ra bánh giày từ tờ mặt sáng cẩn thận như vậy thì các cụ mới chứng"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0006",
+      "start_seconds": 34.32,
+      "end_seconds": 40.14,
+      "text": "thành một con cháu bác hồ vừa nói và chỉ tay về kế những tan hàng trưng mà sản phẩm địa phương"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0007",
+      "start_seconds": 40.14,
+      "end_seconds": 49.96,
+      "text": "anh xem những cái lán chạy kia đều được dựng bằng cha và chắc chắn và mộc mạc cùng Trung Du cây"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0008",
+      "start_seconds": 49.96,
+      "end_seconds": 56.76,
+      "text": "bương quê tôi nó dạ dài như sức một người Việt mình vậy văn hóa phú thọ không chỉ gọi hội còn"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0009",
+      "start_seconds": 56.76,
+      "end_seconds": 62.98,
+      "text": "hát xoan bên máy đình cổ, hát xoan di sản văn hóa phi vật, cần bảo vệ khẩn cấp của nhân loại."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0010",
+      "start_seconds": 64.38,
+      "end_seconds": 65.62,
+      "text": "Giờ đây đã hồi sinh mạnh mẽ."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0011",
+      "start_seconds": 66.8,
+      "end_seconds": 70.62,
+      "text": "Tại các phường xoan gốc như An Thái, Phù Đức, tiếng hát không bao giờ."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0012",
+      "start_seconds": 71.4,
+      "end_seconds": 75.82,
+      "text": "Những em nhỏ 10 tuổi đã có thể bắt tay, nhịp chân thuần tục, sang những điệu."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 3.148
+  }
+}

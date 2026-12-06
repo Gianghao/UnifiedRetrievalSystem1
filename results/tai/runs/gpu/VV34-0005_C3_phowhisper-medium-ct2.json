@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0005",
+  "source_file": "VV34-0005_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "5a9ca816e3a98c30e25ed5e5c801799b12c7c7dea444e850b062951865b78a08",
+  "original_source_sha256": "48afb42e4c8003721e48572a05da8f6d90acca61ad299787a3da9e4c79c26109",
+  "condition": "C3",
+  "duration_seconds": 61.2,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "các tác phẩm trong cuộc thi vẽ tranh ngôi nhà mơ ước năm hai nghìn không trăm hai mươi sáu chủ đề đồ rượu xanh hạnh phúc của học sinh trường tiểu học phú quốc khánh thật sự đa dạng về màu sắc và hình sự thể hiện có em chọn tới vẽ giản dị chỉ một nồi cơm nhẹ giàu gợi lên sứa mát hạnh phúc của gia đình có em lại khắc hoạ dòng sông tô lạnh tại trường nước trong xanh hai bên bờ rơi bông cây như một mơ ước về một trường sách đẹp nên ớt vẽ hồn nhiên ấy phản kháng nga phản ánh thật. hy vọng chân thành của trẻ thơ về một đô thị xanh an toàn bình phục hiếu trưởng hiếu trưởng trường tiểu học vua quốc ái nữ hoa sĩ nguyễn thị thế hương cho biết buổi giao lưu nghệ thuật quốc tế là cơ hội quý báu để học sinh hoàng liệt được tiếp xúc trực tiếp với những tiền tuổi lớn của hội họa và âm nhạc việt nam cũng như thế giới đấy không chỉ là dịp các em mở rộng tâm nhìn nuôi dạng tình yêu nghệ thuật mà còn góp phần giáo dục các em tình yêu thương cho lớn. và quê hương.",
+  "segments": [
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.92,
+      "text": "các tác phẩm trong cuộc thi vẽ tranh ngôi nhà mơ ước năm hai nghìn không trăm hai mươi sáu chủ đề đồ rượu xanh hạnh phúc của học sinh trường tiểu học phú quốc khánh thật sự đa dạng về màu sắc và hình sự thể hiện có em chọn tới vẽ giản dị chỉ một nồi cơm nhẹ giàu gợi lên sứa mát hạnh phúc của gia đình có em lại khắc hoạ dòng sông tô lạnh tại trường nước trong xanh hai bên bờ rơi bông cây như một mơ ước về một trường sách đẹp nên ớt vẽ hồn nhiên ấy phản kháng nga phản ánh thật."
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "hy vọng chân thành của trẻ thơ về một đô thị xanh an toàn bình phục hiếu trưởng hiếu trưởng trường tiểu học vua quốc ái nữ hoa sĩ nguyễn thị thế hương cho biết buổi giao lưu nghệ thuật quốc tế là cơ hội quý báu để học sinh hoàng liệt được tiếp xúc trực tiếp với những tiền tuổi lớn của hội họa và âm nhạc việt nam cũng như thế giới đấy không chỉ là dịp các em mở rộng tâm nhìn nuôi dạng tình yêu nghệ thuật mà còn góp phần giáo dục các em tình yêu thương cho lớn."
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 61.2,
+      "text": "và quê hương."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 6.518
+  }
+}

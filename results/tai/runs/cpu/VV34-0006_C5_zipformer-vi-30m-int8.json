@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0006",
+  "source_file": "VV34-0006_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "126b0e4a6bd5841a753cc9918de6d886ad3541079ee423d20e921b0fd65fe8e7",
+  "original_source_sha256": "7192889703bf501d5fc7706589db0d9b69b71bc9a334afb79d769f87f5f448f6",
+  "condition": "C5",
+  "duration_seconds": 48.8775,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "VỚI SỰ ĐẦU TƯ BÀI BẢN TRONG CÔNG TÁC BẢO TỒN VÀ PHÁT HUY DI SẢN LÀ CỤ HÙNG LÔ ĐÃ TRỞ THÀNH ĐỘI DU LỊCH CỘNG ĐỒNG TIẾN THU HÚT HÀNG NGHÌN LƯỢT KHÁCH VÀ NGOÀI NƯỚC MỖI NĂM THƯỞNG THỨC HÁT XOAN THAM QUAN VÀ TRẢI NGHIỆM NHIỀU HOẠT ĐỘNG Ở LÀNG LỊCH TRÌNH KHÔNG THỂ THIẾU CỦA MỖI ĐOÀN KHÁCH VỀ MIỀN ĐẤT TỔ ĐẶC BIỆT KHI DỊP VŨ TỔ HÙNG VƯƠNG ĐANG ĐẾN GẦN KHÔNG KHÍ LÀ CỤ HÙNG LÔ CÀNG TRỞ NÊN NHỘN NHỊP HƠN BAO GIỜ HẾT VẺ ĐẸP CỦA KIẾN TRÚC CỔ SỰ THÂN THIỆN CỦA NGƯỜI DÂN CÙNG NHỮNG GIÁ TRỊ VĂN HÓA PHI VẬT THỂ ĐẶC SẮC ĐANG CHỜ ĐÓN DU KHÁCH THẬP PHƯƠNG VỀ THAM QUAN TRẢI NGHIỆM",
+  "segments": [
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.6,
+      "text": "VỚI"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0002",
+      "start_seconds": 1.84,
+      "end_seconds": 6.96,
+      "text": "SỰ ĐẦU TƯ BÀI BẢN TRONG CÔNG TÁC BẢO TỒN VÀ PHÁT HUY DI SẢN"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0003",
+      "start_seconds": 7.36,
+      "end_seconds": 16.4,
+      "text": "LÀ CỤ HÙNG LÔ ĐÃ TRỞ THÀNH ĐỘI DU LỊCH CỘNG ĐỒNG TIẾN THU HÚT HÀNG NGHÌN LƯỢT KHÁCH VÀ NGOÀI NƯỚC MỖI NĂM"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0004",
+      "start_seconds": 18.08,
+      "end_seconds": 20.0,
+      "text": "THƯỞNG THỨC HÁT XOAN"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0005",
+      "start_seconds": 20.4,
+      "end_seconds": 23.2,
+      "text": "THAM QUAN VÀ TRẢI NGHIỆM NHIỀU HOẠT ĐỘNG Ở LÀNG"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0006",
+      "start_seconds": 23.84,
+      "end_seconds": 36.96,
+      "text": "LỊCH TRÌNH KHÔNG THỂ THIẾU CỦA MỖI ĐOÀN KHÁCH VỀ MIỀN ĐẤT TỔ ĐẶC BIỆT KHI DỊP VŨ TỔ HÙNG VƯƠNG ĐANG ĐẾN GẦN KHÔNG KHÍ LÀ CỤ HÙNG LÔ CÀNG TRỞ NÊN NHỘN NHỊP HƠN BAO GIỜ HẾT"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0007",
+      "start_seconds": 37.44,
+      "end_seconds": 47.68,
+      "text": "VẺ ĐẸP CỦA KIẾN TRÚC CỔ SỰ THÂN THIỆN CỦA NGƯỜI DÂN CÙNG NHỮNG GIÁ TRỊ VĂN HÓA PHI VẬT THỂ ĐẶC SẮC ĐANG CHỜ ĐÓN DU KHÁCH THẬP PHƯƠNG VỀ THAM QUAN TRẢI NGHIỆM"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 1.873
+  }
+}

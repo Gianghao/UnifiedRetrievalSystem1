@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0156",
+  "source_file": "VV34-0156_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "a44cd0c05ef5e3af0ab194ac729148aab93dc7b6ae8a0d685495422351f80e29",
+  "original_source_sha256": "a920021f3e6e432db65bb83eb469a42913e009aae0319c18d7bb407c35235d48",
+  "condition": "C4",
+  "duration_seconds": 61.38,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Đây là bảo tàng giúp thế hệ bạn đọc được hiểu được truyền thống của những người thợ mọc dân cường. Nhà tội tàn của nông dân thời phong kỳ, người đọc xem trị lậu trong tiểu thuyết tật của quốc tố, quân thuyết cuộc đời thợ mọc khi họ làm cho chủ pháp hay tự tìm trị phụ phạm. Đây là nhà vợ chồng chị Lý Lê, một gia đình phù mỏ. Vợ chồng chỉ có một phản ỏ vẹn, gầm phản, có một phản, một cái núi, một cái nai, một cái cuốc, một rổ bạc, một ít cuối, một cái hòm đã mọt trong hòm, một bên đựng gạo, cả trích, và mặt tô, một bên đựng quần áo, bên dưới một mẫu xúc lò, thang, một cái móc lò, một cái cặp nhà rất nhiều, đẹp, đáng thích",
+  "segments": [
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 10.96,
+      "text": "Đây là bảo tàng giúp thế hệ bạn đọc được hiểu được truyền thống của những người thợ mọc dân cường."
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0002",
+      "start_seconds": 12.96,
+      "end_seconds": 19.2,
+      "text": "Nhà tội tàn của nông dân thời phong kỳ, người đọc xem trị lậu trong tiểu thuyết tật của quốc tố,"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0003",
+      "start_seconds": 20.12,
+      "end_seconds": 26.78,
+      "text": "quân thuyết cuộc đời thợ mọc khi họ làm cho chủ pháp hay tự tìm trị phụ phạm."
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0004",
+      "start_seconds": 26.78,
+      "end_seconds": 33.82,
+      "text": "Đây là nhà vợ chồng chị Lý Lê, một gia đình phù mỏ."
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0005",
+      "start_seconds": 34.52,
+      "end_seconds": 45.42,
+      "text": "Vợ chồng chỉ có một phản ỏ vẹn, gầm phản, có một phản, một cái núi, một cái nai, một cái cuốc, một rổ bạc, một ít cuối,"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0006",
+      "start_seconds": 45.42,
+      "end_seconds": 55.84,
+      "text": "một cái hòm đã mọt trong hòm, một bên đựng gạo, cả trích, và mặt tô, một bên đựng quần áo, bên dưới một mẫu xúc lò, thang,"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0007",
+      "start_seconds": 55.84,
+      "end_seconds": 58.02,
+      "text": "một cái móc lò, một cái cặp"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0008",
+      "start_seconds": 58.02,
+      "end_seconds": 60.82,
+      "text": "nhà rất nhiều, đẹp, đáng thích"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 6.543
+  }
+}

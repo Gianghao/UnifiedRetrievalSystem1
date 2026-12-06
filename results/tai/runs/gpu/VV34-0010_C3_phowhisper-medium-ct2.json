@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0010",
+  "source_file": "VV34-0010_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "23db95a04dbca4796b863473a0a4759fa7c4b8a4e1c6eb6254ab27d12708af34",
+  "original_source_sha256": "88afb13a08137771347cde5c747b3947b934875b6babccddd8f42973594f102e",
+  "condition": "C3",
+  "duration_seconds": 47.1725,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "việc nghĩ để em làm phải hơn ngoài hai ông bố ra chỉ có anh và em thôi em ít tuổi hơn anh em nhận việc rượu bát anh làm việc khác cần hãy xem em thành nhỏ xách bát ý tứ chưa kia cách xắp xếp ấy thì dù có trông ghen cáo mấy cũng khó đổ lần trước còn đánh vỡ cả chồng bát cũng chỉ vì xếp trên to giỏ nhỏ những thứ gạo này vừa dẻo vừa thơm và ngọt mà lại hợp tủi tinh. ngoại em mình ở huế có rất nhiều thức ăn tươi ngon chịu mất không một tỷ và chịu để học cách làm món ăn của bà các chị sẽ được ăn ngón miệng mà lại không tốn tiền đặc biệt có món cá bống kho hố rất tiêu ăn với cánh rau tập tràng ngon tuyệt đẹp.",
+  "segments": [
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "việc nghĩ để em làm phải hơn ngoài hai ông bố ra chỉ có anh và em thôi em ít tuổi hơn anh em nhận việc rượu bát anh làm việc khác cần hãy xem em thành nhỏ xách bát ý tứ chưa kia cách xắp xếp ấy thì dù có trông ghen cáo mấy cũng khó đổ lần trước còn đánh vỡ cả chồng bát cũng chỉ vì xếp trên to giỏ nhỏ những thứ gạo này vừa dẻo vừa thơm và ngọt mà lại hợp tủi tinh."
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 47.172,
+      "text": "ngoại em mình ở huế có rất nhiều thức ăn tươi ngon chịu mất không một tỷ và chịu để học cách làm món ăn của bà các chị sẽ được ăn ngón miệng mà lại không tốn tiền đặc biệt có món cá bống kho hố rất tiêu ăn với cánh rau tập tràng ngon tuyệt đẹp."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 4.008
+  }
+}

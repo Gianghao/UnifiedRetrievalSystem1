@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0024",
+  "source_file": "VV34-0024_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "8340f2bf27729e5de2ff7bd7d434aef532862908ce1d89c21cf0539ccf8a951f",
+  "original_source_sha256": "db8cd1548de326ed90b7253cb93b85c4d8064385aaae5bf1a01603398e14e440",
+  "condition": "C2",
+  "duration_seconds": 50.4,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Anh còn có khoảng thời gian để ngươi sao chẳng đắng. Ở đây, chỉ nhận những project vợ con đi em ạ. Đừng kén chọn lần gì cho trường trời. Mẹ lo cho em lắm. Cứ mỗi lần ngồi xuống ở văn tâm, mẹ lại trở dài. Chết chúa, anh từng đau khổ với tình. Vậy mà không lại muốn tôi yên ổng sao? Anh muốn có đứa nhóc thất tương cho mẹ. Đần trường, anh chứa cho mình sự thối bỏ và sẽ chấp nhận những đau lòng. Anh biết thư cho tôi thật dài. Dạy, tôi nào đi nhìn anh cũng nhận được thơ thư dành cụ như vậy, thời đó người ta có nghĩ có tình, tự quản những người khác xa trời thư, anh bắt giữa trời mách, tự nghĩ mình là vài ngày để khủng hố cho anh em bởi vì sâu, anh đề ra tình trị tâm, trời đẹp cứ có mặt để mắt anh ra lối cùng trị tâm.",
+  "segments": [
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 4.8,
+      "text": "Anh còn có khoảng thời gian để ngươi sao chẳng đắng."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0002",
+      "start_seconds": 4.8,
+      "end_seconds": 8.0,
+      "text": "Ở đây, chỉ nhận những project vợ con đi em ạ."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0003",
+      "start_seconds": 8.0,
+      "end_seconds": 10.0,
+      "text": "Đừng kén chọn lần gì cho trường trời."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0004",
+      "start_seconds": 10.0,
+      "end_seconds": 12.0,
+      "text": "Mẹ lo cho em lắm."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0005",
+      "start_seconds": 12.0,
+      "end_seconds": 15.0,
+      "text": "Cứ mỗi lần ngồi xuống ở văn tâm, mẹ lại trở dài."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0006",
+      "start_seconds": 15.0,
+      "end_seconds": 18.0,
+      "text": "Chết chúa, anh từng đau khổ với tình."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0007",
+      "start_seconds": 18.0,
+      "end_seconds": 20.0,
+      "text": "Vậy mà không lại muốn tôi yên ổng sao?"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0008",
+      "start_seconds": 20.0,
+      "end_seconds": 23.0,
+      "text": "Anh muốn có đứa nhóc thất tương cho mẹ."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0009",
+      "start_seconds": 23.0,
+      "end_seconds": 27.0,
+      "text": "Đần trường, anh chứa cho mình sự thối bỏ và sẽ chấp nhận những đau lòng."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0010",
+      "start_seconds": 27.0,
+      "end_seconds": 29.0,
+      "text": "Anh biết thư cho tôi thật dài."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0011",
+      "start_seconds": 29.0,
+      "end_seconds": 37.82,
+      "text": "Dạy, tôi nào đi nhìn anh cũng nhận được thơ thư dành cụ như vậy, thời đó người ta có nghĩ có tình, tự quản những người khác xa trời thư,"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0012",
+      "start_seconds": 37.82,
+      "end_seconds": 49.64,
+      "text": "anh bắt giữa trời mách, tự nghĩ mình là vài ngày để khủng hố cho anh em bởi vì sâu, anh đề ra tình trị tâm, trời đẹp cứ có mặt để mắt anh ra lối cùng trị tâm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 2.121
+  }
+}

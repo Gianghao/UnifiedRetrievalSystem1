@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0000",
+  "source_file": "VV34-0000_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "47891b181a852145f49c42ddad7a673c584a614aabef60edcbbddf5d88df2f42",
+  "original_source_sha256": "4e8ef8b2b379e36bef2b662b677102489f0c10365bb5c43e6dbaae33c9d4b73a",
+  "condition": "C2",
+  "duration_seconds": 45.3,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Ý TƯỞNG CỦA HỆ XUẤT HIỆN XUYÊN SUỐT CHƯƠNG TRÌNH TRONG ĐÓ NỔI BẬT LÀ CUỘC HẸN TÁO QUÂN CHƯƠNG TRÌNH CÓ SỰ XUẤT HIỆN CỦA GIẢI PHÓNG TRONG CHƯƠNG TRÌNH GẶP NHAU CUỐI NĂM TÁO QUÂN THÂN QUEN NHƯ NGHỆ SĨ NHÂN DÂN HỘ CẢNH NGHỊ SĨ DÂN DÂN NGHỆ SĨ THẬM CHÍ DŨNG NGHỊ SĨ YÊU QUÝ QUANG THẮNG NGHỊ SĨ VÂN DUNG VÀ NGHỊ SĨ TRONG RỒI ĐÂY ĐỀU LÀ NHỮNG NGHỆ SĨ THƯỜNG XUYÊN GÓP MẶT TRONG RẤT NHIỀU CHƯƠNG TRÌNH MỤC TIÊU ẢNH ĐÀI TRUYỀN HÌNH VIỆT NAM ĐẶC BIỆT LÀ TRÊN KÊNH VTV BA",
+  "segments": [
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.76,
+      "text": "Ý TƯỞNG"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0002",
+      "start_seconds": 3.0,
+      "end_seconds": 11.04,
+      "text": "CỦA HỆ XUẤT HIỆN XUYÊN SUỐT CHƯƠNG TRÌNH TRONG ĐÓ NỔI BẬT LÀ CUỘC HẸN TÁO QUÂN CHƯƠNG TRÌNH CÓ SỰ XUẤT HIỆN CỦA GIẢI PHÓNG"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0003",
+      "start_seconds": 11.56,
+      "end_seconds": 15.08,
+      "text": "TRONG CHƯƠNG TRÌNH GẶP NHAU CUỐI NĂM TÁO QUÂN"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0004",
+      "start_seconds": 15.64,
+      "end_seconds": 19.92,
+      "text": "THÂN QUEN NHƯ NGHỆ SĨ NHÂN DÂN HỘ CẢNH NGHỊ SĨ DÂN DÂN"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0005",
+      "start_seconds": 21.0,
+      "end_seconds": 25.0,
+      "text": "NGHỆ SĨ THẬM CHÍ DŨNG NGHỊ SĨ YÊU QUÝ QUANG THẮNG"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0006",
+      "start_seconds": 25.56,
+      "end_seconds": 29.04,
+      "text": "NGHỊ SĨ VÂN DUNG VÀ NGHỊ SĨ TRONG RỒI"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0007",
+      "start_seconds": 29.56,
+      "end_seconds": 36.08,
+      "text": "ĐÂY ĐỀU LÀ NHỮNG NGHỆ SĨ THƯỜNG XUYÊN GÓP MẶT TRONG RẤT NHIỀU CHƯƠNG TRÌNH"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0008",
+      "start_seconds": 36.52,
+      "end_seconds": 37.4,
+      "text": "MỤC TIÊU"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0009",
+      "start_seconds": 37.88,
+      "end_seconds": 41.92,
+      "text": "ẢNH ĐÀI TRUYỀN HÌNH VIỆT NAM ĐẶC BIỆT LÀ TRÊN"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0010",
+      "start_seconds": 42.36,
+      "end_seconds": 44.56,
+      "text": "KÊNH VTV BA"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 1.628
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0293",
+  "source_file": "VV34-0293_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "23ef1a4761f6a1323210c78eedc3e5c161789b9c503b46bafd08446a2d399e11",
+  "original_source_sha256": "be169b5d2b6477c246c9646e0f065aeea2c68a06fc49bebb0cee90dc52646310",
+  "condition": "C5",
+  "duration_seconds": 45.0725,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Hắn vừa láo khẩu mặt, vừa nghiêng ngưỡng tay lặng nghe tiếng nhai rộng khóc của địa chỉ. Thứ mặt hờ hồn của ông phản ức mình vừa trường hướng trải, chậm chìm tay nó rụng. Trong bộ em, có em có bị mối lâu thăng lớp được không? Dạ em, đừng ngồi lượt bọt và ngầm nháy viếng đưa fan vào một bến và trả lời. Em có đưa đống cuối của em hoặc quẹt luôn không? Dạ thật lao lao, bị mắc là em không rõ em có đưa ra. Vậy trong khu vực như cái bụng đường, trong khu vực nhà thăng lớp cũng có cái bụng đường cao. Vậy lên em đã trèo qua, lên em đã trèo qua. Các bạn hãy đăng ký kênh để ủng hộ kênh của mình nhé.",
+  "segments": [
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 13.0,
+      "text": "Hắn vừa láo khẩu mặt, vừa nghiêng ngưỡng tay lặng nghe tiếng nhai rộng khóc của địa chỉ. Thứ mặt hờ hồn của ông phản ức mình vừa trường hướng trải, chậm chìm tay nó rụng."
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0002",
+      "start_seconds": 13.0,
+      "end_seconds": 16.28,
+      "text": "Trong bộ em, có em có bị mối lâu thăng lớp được không?"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0003",
+      "start_seconds": 16.84,
+      "end_seconds": 24.94,
+      "text": "Dạ em, đừng ngồi lượt bọt và ngầm nháy viếng đưa fan vào một bến và trả lời."
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0004",
+      "start_seconds": 25.5,
+      "end_seconds": 27.82,
+      "text": "Em có đưa đống cuối của em hoặc quẹt luôn không?"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0005",
+      "start_seconds": 28.38,
+      "end_seconds": 33.32,
+      "text": "Dạ thật lao lao, bị mắc là em không rõ em có đưa ra."
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0006",
+      "start_seconds": 33.76,
+      "end_seconds": 39.7,
+      "text": "Vậy trong khu vực như cái bụng đường, trong khu vực nhà thăng lớp cũng có cái bụng đường cao."
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0007",
+      "start_seconds": 39.84,
+      "end_seconds": 42.88,
+      "text": "Vậy lên em đã trèo qua, lên em đã trèo qua."
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0008",
+      "start_seconds": 43.0,
+      "end_seconds": 45.072,
+      "text": "Các bạn hãy đăng ký kênh để ủng hộ kênh của mình nhé."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 7.151
+  }
+}

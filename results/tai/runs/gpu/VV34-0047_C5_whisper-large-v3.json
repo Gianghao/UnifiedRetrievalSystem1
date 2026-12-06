@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0047",
+  "source_file": "VV34-0047_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "7037d9cc8cabb37f710b3e90be91cfb4aa97685edd7795763f9056c2ff4e0412",
+  "original_source_sha256": "50f1e3d777f8805aff9e27a71e539cc49c2ffa37966963d534ea1e270184ff06",
+  "condition": "C5",
+  "duration_seconds": 54.24,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Đó là điều em trân trọng nhất. Nhưng nếu giữ khư khư cách ác cũ, rằng các bạn cùng trang lưới sẽ khó xúc nhận, em hối lại trên nhạc bao phi để tạo cảm giác và ngồi lưới chiêu một chút. Nhưng phần nền nảy, kỹ thuật vang, rèn, nền nảy, thì em tuyệt đối xứng phần mực của các cụ truyền lại. Vâng, em muốn chứng minh, con họ có thể sống trong tay nghe của người xã hàng này, chứ không chỉ ở trên sân khấu hồn hè. Lúc đầu các cụ cũng hơi ngạc nhiên, có cụ còn bảo, sao lại đưa chống tiếng đàn lạ lậm thế này vào. Nhưng khi nghe kịp, thấy em vẫn giữ được cái tình của con họ, các cụ cũng ủng hộ. Tại lần diệm, mọi người bây giờ cũng còn nhiều, con họ là tình người, tình đất. Dù đi đâu, thế cạnh người ta tụ họp trong đảo, em lại nhớ về tiếng Pháp, sự phát huyền anh liên trị với mình.",
+  "segments": [
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 21.6,
+      "text": "Đó là điều em trân trọng nhất. Nhưng nếu giữ khư khư cách ác cũ, rằng các bạn cùng trang lưới sẽ khó xúc nhận, em hối lại trên nhạc bao phi để tạo cảm giác và ngồi lưới chiêu một chút. Nhưng phần nền nảy, kỹ thuật vang, rèn, nền nảy, thì em tuyệt đối xứng phần mực của các cụ truyền lại."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0002",
+      "start_seconds": 21.6,
+      "end_seconds": 31.1,
+      "text": "Vâng, em muốn chứng minh, con họ có thể sống trong tay nghe của người xã hàng này, chứ không chỉ ở trên sân khấu hồn hè."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0003",
+      "start_seconds": 31.8,
+      "end_seconds": 37.54,
+      "text": "Lúc đầu các cụ cũng hơi ngạc nhiên, có cụ còn bảo, sao lại đưa chống tiếng đàn lạ lậm thế này vào."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0004",
+      "start_seconds": 38.06,
+      "end_seconds": 42.42,
+      "text": "Nhưng khi nghe kịp, thấy em vẫn giữ được cái tình của con họ, các cụ cũng ủng hộ."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0005",
+      "start_seconds": 42.88,
+      "end_seconds": 47.74,
+      "text": "Tại lần diệm, mọi người bây giờ cũng còn nhiều, con họ là tình người, tình đất."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0006",
+      "start_seconds": 47.74,
+      "end_seconds": 53.58,
+      "text": "Dù đi đâu, thế cạnh người ta tụ họp trong đảo, em lại nhớ về tiếng Pháp, sự phát huyền anh liên trị với mình."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 7.446
+  }
+}

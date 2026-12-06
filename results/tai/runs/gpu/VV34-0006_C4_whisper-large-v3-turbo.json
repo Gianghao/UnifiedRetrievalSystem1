@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0006",
+  "source_file": "VV34-0006_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "77c0a25c3d8f3a8da121e80d04cac2241c771659d0089cb4bad2a084343ecf43",
+  "original_source_sha256": "7192889703bf501d5fc7706589db0d9b69b71bc9a334afb79d769f87f5f448f6",
+  "condition": "C4",
+  "duration_seconds": 48.8775,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Với sự đầu tư bài bản trong công tác bảo tồn và phát huy di sản, làng Cổ Hùng Lô đã trở thành điểm du lịch cộng đồng tiếng, thu hút hàng nghìn lượt khách trở về ngoài nước mỗi năm. Thưởng thức hát xoan Tham quan và trải nghiệm nhiều hoạt động ở làm nghề đã trở thành một lịch trình không thể thiếu của mỗi đoàn khách trở về miền đất tổ Đặc biệt, khi dịp dấu tổ Hồng Vương đang đến gần, không khí làng cổ hùng lô càng trở nên nhộn nhịp hơn bao giờ hết. Vẽ đẹp của kiến trúc cổ, sự thân thiện của người dân, cùng những giá trị văn hóa phi vật thể đặc sắc đang chờ đến du khách thập phương về tham quan, trải nghiệm.",
+  "segments": [
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 12.22,
+      "text": "Với sự đầu tư bài bản trong công tác bảo tồn và phát huy di sản, làng Cổ Hùng Lô đã trở thành điểm du lịch cộng đồng"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0002",
+      "start_seconds": 12.22,
+      "end_seconds": 17.16,
+      "text": "tiếng, thu hút hàng nghìn lượt khách trở về ngoài nước mỗi năm."
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0003",
+      "start_seconds": 17.16,
+      "end_seconds": 20.24,
+      "text": "Thưởng thức hát xoan"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0004",
+      "start_seconds": 20.24,
+      "end_seconds": 28.0,
+      "text": "Tham quan và trải nghiệm nhiều hoạt động ở làm nghề đã trở thành một lịch trình không thể thiếu của mỗi đoàn khách trở về miền đất tổ"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0005",
+      "start_seconds": 28.0,
+      "end_seconds": 36.44,
+      "text": "Đặc biệt, khi dịp dấu tổ Hồng Vương đang đến gần, không khí làng cổ hùng lô càng trở nên nhộn nhịp hơn bao giờ hết."
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0006",
+      "start_seconds": 36.44,
+      "end_seconds": 47.4,
+      "text": "Vẽ đẹp của kiến trúc cổ, sự thân thiện của người dân, cùng những giá trị văn hóa phi vật thể đặc sắc đang chờ đến du khách thập phương về tham quan, trải nghiệm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 1.79
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0000",
+  "source_file": "VV34-0000_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "a198fd3e6ca29eee70c6c05272618ba452edc269bc77695c0361fc7952fa99f6",
+  "original_source_sha256": "4e8ef8b2b379e36bef2b662b677102489f0c10365bb5c43e6dbaae33c9d4b73a",
+  "condition": "C5",
+  "duration_seconds": 45.3,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Hãy đăng ký kênh để ủng hộ kênh của mình nhé. Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn",
+  "segments": [
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 29.98,
+      "text": "Hãy đăng ký kênh để ủng hộ kênh của mình nhé."
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 45.3,
+      "text": "Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 1.943
+  }
+}

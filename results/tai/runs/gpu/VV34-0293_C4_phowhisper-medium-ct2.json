@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0293",
+  "source_file": "VV34-0293_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "9d29098e597a68011e02c5803d08b25e7657d7e9806792709c03567094160647",
+  "original_source_sha256": "be169b5d2b6477c246c9646e0f065aeea2c68a06fc49bebb0cee90dc52646310",
+  "condition": "C4",
+  "duration_seconds": 45.0725,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "hắn vừa lao khẩu bạt vừa nghiêng nghiêng tai lắng nghe tiếng nhai đổ cốc của bọn chiến sĩ gương mặt thơ thuần của ông phạm thất một nụ cười triệu miệng của người cha ông chợt dừng tay lao xụng họp trong bộ em có em muốn biến ngôi lầu thành lếu bịt không già em mừng vội nước bọt và ngậm nhai viếng đường phèn vào một mến mã trả lời em có đường trong khu vực bất ngoẻ niêm không dạ thuật lao lao. bít mắt thả em trong đó em cũng không đường ra bởi trong khu vực ni nhiều cây bục bục lắm trong vườn nhà thằng lều cũng có hai cây bục bục cao mấy lần em đã trèo qua nắp tắc lèn chuối ô vườn trèo lên ngọn cây.",
+  "segments": [
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "hắn vừa lao khẩu bạt vừa nghiêng nghiêng tai lắng nghe tiếng nhai đổ cốc của bọn chiến sĩ gương mặt thơ thuần của ông phạm thất một nụ cười triệu miệng của người cha ông chợt dừng tay lao xụng họp trong bộ em có em muốn biến ngôi lầu thành lếu bịt không già em mừng vội nước bọt và ngậm nhai viếng đường phèn vào một mến mã trả lời em có đường trong khu vực bất ngoẻ niêm không dạ thuật lao lao."
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 30.1,
+      "text": "bít mắt thả em trong đó em cũng không đường ra bởi trong khu vực ni nhiều cây bục bục lắm trong vườn nhà thằng lều cũng có hai cây bục bục cao mấy lần em đã trèo qua nắp tắc lèn chuối ô vườn trèo lên ngọn cây."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 4.81
+  }
+}

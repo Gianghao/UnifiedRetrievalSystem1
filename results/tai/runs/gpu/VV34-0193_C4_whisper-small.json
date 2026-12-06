@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0193",
+  "source_file": "VV34-0193_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "84fe892eabf560ee16be70316254013cf57d1c9005f8535d20e7721932b752e0",
+  "original_source_sha256": "362602036e4852b8c1082e469ad0544dfa21b10c78be5d1d877b881315f9ea56",
+  "condition": "C4",
+  "duration_seconds": 73.94,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Lai nỗi con quốc chết vì tình, người ta bảo sướng của nó là môi yếu rất nghiệm. Đột lên thanh thanh, nhụng một tỷ vang được cho đội tương uống. Thể là cự theo không, ông bộ quyết cụ vỡt cái cung thể cho câu cà, băng con đường buồn mế thuộc lụ này. Tội nào, ông cùng lân con đi ngã quốc kéo. Mặt mùi nhớn nhạc như người đã hóa rờ. Thế rôi, chưa tim thấy con quốc tử, phi tin, thiết chín ông đà tử. Ông chệt nhà như đua, để làm ngủ, thế rôi, ông không dây nữa. Tư đẩy, giá cạnh xa xụt, cầu cà xung cải sức cơ bắp của minh đi lên thế làm mượn cộng án. Làm như đâu, những chẳng biệt mà, cả voi vĩnh. Vì thế ai có việc gì cũng mượn cầu, và ai cũng có quyền đua bỡn cầu, ngay cải tên quyền đè của cầu người ta cùng biển, bảo thân quên, cầu quên, ánh quên, và bé sơ sẽ bọng lá lá quên.",
+  "segments": [
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 29.0,
+      "text": "Lai nỗi con quốc chết vì tình, người ta bảo sướng của nó là môi yếu rất nghiệm. Đột lên thanh thanh, nhụng một tỷ vang được cho đội tương uống. Thể là cự theo không, ông bộ quyết cụ vỡt cái cung thể cho câu cà, băng con đường buồn mế thuộc lụ này. Tội nào, ông cùng lân con đi ngã quốc kéo."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0002",
+      "start_seconds": 29.0,
+      "end_seconds": 32.52,
+      "text": "Mặt mùi nhớn nhạc như người đã hóa rờ."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0003",
+      "start_seconds": 32.52,
+      "end_seconds": 38.72,
+      "text": "Thế rôi, chưa tim thấy con quốc tử, phi tin, thiết chín ông đà tử."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0004",
+      "start_seconds": 38.72,
+      "end_seconds": 44.2,
+      "text": "Ông chệt nhà như đua, để làm ngủ, thế rôi, ông không dây nữa."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0005",
+      "start_seconds": 44.2,
+      "end_seconds": 51.56,
+      "text": "Tư đẩy, giá cạnh xa xụt, cầu cà xung cải sức cơ bắp của minh đi lên thế làm mượn cộng án."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0006",
+      "start_seconds": 51.56,
+      "end_seconds": 55.96,
+      "text": "Làm như đâu, những chẳng biệt mà, cả voi vĩnh."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0007",
+      "start_seconds": 55.96,
+      "end_seconds": 72.76,
+      "text": "Vì thế ai có việc gì cũng mượn cầu, và ai cũng có quyền đua bỡn cầu, ngay cải tên quyền đè của cầu người ta cùng biển, bảo thân quên, cầu quên, ánh quên, và bé sơ sẽ bọng lá lá quên."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.572
+  }
+}

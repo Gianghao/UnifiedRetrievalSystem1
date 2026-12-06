@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0053",
+  "source_file": "VV34-0053_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "75774594915fe39533c43d3f8b3ba7a01fbe334f8ae71deddb787773ead8be82",
+  "original_source_sha256": "42df897a84bebad906eb57274e2435e69d6ecd079d8f17bb1f05f579815bc1d8",
+  "condition": "C2",
+  "duration_seconds": 80.2735,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "ngọc theo lối đền thượng hàng ngàn người dân thời khắp mọi miền cũng đã bắt đầu được lấy so với mọi năm công tác tổ chức năm nay rộng nhiệt mới giúp việc phân luồng đẩy thuốc thực tế thành phố ra đảo từ mười tám năm trước gặp bác đến tuổi tên là hồng. và bánh dày trời nẻo sáng làm cẩn thận ngày bác mới trú nhau là mười con sáu bà cùng lời nói và chia tay về những tang bạc truyền thống sản phẩm địa phương xem những cái trái kem đều được bắn tre vương già và trắng toàn mộc mạc đều chung chung trước cây mương quê tôi nó tản ra như trồng người việt vậy hoa phú thọ không có lễ hội còn những tên áp xoăn mến mảnh bỏ mát xoăn. việc sản phẩm và nội thất đều là bệnh tật khó huyền ngoại. tiền lấy hồi sinh mạnh mẽ cho gốc như an thái................................................................................................................................................ hà hoa hoa hoa hoa hoa hoa hoa hoa hoa hoa hoa hoa hoa",
+  "segments": [
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "ngọc theo lối đền thượng hàng ngàn người dân thời khắp mọi miền cũng đã bắt đầu được lấy so với mọi năm công tác tổ chức năm nay rộng nhiệt mới giúp việc phân luồng đẩy thuốc thực tế thành phố ra đảo từ mười tám năm trước gặp bác đến tuổi tên là hồng."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "và bánh dày trời nẻo sáng làm cẩn thận ngày bác mới trú nhau là mười con sáu bà cùng lời nói và chia tay về những tang bạc truyền thống sản phẩm địa phương xem những cái trái kem đều được bắn tre vương già và trắng toàn mộc mạc đều chung chung trước cây mương quê tôi nó tản ra như trồng người việt vậy hoa phú thọ không có lễ hội còn những tên áp xoăn mến mảnh bỏ mát xoăn."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 80.27,
+      "text": "việc sản phẩm và nội thất đều là bệnh tật khó huyền ngoại. tiền lấy hồi sinh mạnh mẽ cho gốc như an thái................................................................................................................................................ hà hoa hoa hoa hoa hoa hoa hoa hoa hoa hoa hoa hoa hoa"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 9.045
+  }
+}

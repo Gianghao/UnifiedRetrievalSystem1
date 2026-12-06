@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0004",
+  "source_file": "VV34-0004_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "6b36b762c633a5ea4deb0eed12a60550845583a0a34206185f1e1a2066d8d2b2",
+  "original_source_sha256": "1fcbceec8bb64af7a8e8ab9854c979deb1ae59f6f3801dbbccca3bc4e4fdde19",
+  "condition": "C1",
+  "duration_seconds": 46.5,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "ĐỒNG BÀO CHIẾN SĨ HẢI PHÒNG CŨNG NHƯ CẢ MIỀN DUYÊN HẢI ĐÃ ĐOÀN KẾT KỶ LUẬT SIẾT CHẶT HÀNG NGŨ CHẤP HÀNH NGHIÊM CHỈNH LỆNH CỦA CHÍNH PHỦ ỦNG HỘ HỘI LIÊN HIỆP QUỐC DÂN VIỆT NAM HĂNG HÁI THỰC HÀNH ĐỜI SỐNG MỚI THANH NIÊN NAM NỮ HĂNG HÁI CÔNG TÁC DIỆT GIẶC DỐT DIỆT GIẶC ĐÓI SẴN SÀNG ĐỐI PHÓ VỚI GIẶC NGOẠI XÂM ĐÃ CÓ PHONG TRÀO TẬP TÀNH VÀ RÈN LUYỆN THÂN THỂ PHẢI VÌ NƯỚC KIẾN THIẾT QUỐC GIA NHƯ THẾ LÀ TỐT BÁC NHIỆT ĐIỆN BIỂU DƯƠNG CÁC TẦNG LỚP NHÂN DÂN THÀNH PHỐ ĐÃ HĂNG HÁI THỰC HIỆN ĐƯỢC SÁU VIỆC CÓ KẾT QUẢ TƯƠNG ĐỐI RÕ LÀ RA SỨC ỦNG HỘ CHÍNH PHỦ ĐOÀN KẾT THEO CHỈ ĐẠO CỦA LIÊN HIỆP QUỐC DÂN KỶ LUẬT MÙA MÀNG KHÁ TRÁNH KHỎI ĐÓI ĐÊ ĐIỀU GIỮ ĐƯỢC VỮNG KHỎI LỤT HĂNG HÁI THEO ĐỜI SỐNG MỚI",
+  "segments": [
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.6,
+      "text": "ĐỒNG"
+    },
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0002",
+      "start_seconds": 2.88,
+      "end_seconds": 17.92,
+      "text": "BÀO CHIẾN SĨ HẢI PHÒNG CŨNG NHƯ CẢ MIỀN DUYÊN HẢI ĐÃ ĐOÀN KẾT KỶ LUẬT SIẾT CHẶT HÀNG NGŨ CHẤP HÀNH NGHIÊM CHỈNH LỆNH CỦA CHÍNH PHỦ ỦNG HỘ HỘI LIÊN HIỆP QUỐC DÂN VIỆT NAM HĂNG HÁI THỰC HÀNH ĐỜI SỐNG MỚI THANH NIÊN NAM NỮ HĂNG HÁI CÔNG TÁC DIỆT GIẶC DỐT DIỆT GIẶC ĐÓI SẴN"
+    },
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0003",
+      "start_seconds": 17.92,
+      "end_seconds": 33.0,
+      "text": "SÀNG ĐỐI PHÓ VỚI GIẶC NGOẠI XÂM ĐÃ CÓ PHONG TRÀO TẬP TÀNH VÀ RÈN LUYỆN THÂN THỂ PHẢI VÌ NƯỚC KIẾN THIẾT QUỐC GIA NHƯ THẾ LÀ TỐT BÁC NHIỆT ĐIỆN BIỂU DƯƠNG CÁC TẦNG LỚP NHÂN DÂN THÀNH PHỐ ĐÃ HĂNG HÁI THỰC HIỆN ĐƯỢC SÁU VIỆC CÓ KẾT QUẢ TƯƠNG ĐỐI RÕ LÀ RA SỨC ỦNG"
+    },
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0004",
+      "start_seconds": 33.0,
+      "end_seconds": 34.2,
+      "text": "HỘ CHÍNH PHỦ"
+    },
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0005",
+      "start_seconds": 36.36,
+      "end_seconds": 46.12,
+      "text": "ĐOÀN KẾT THEO CHỈ ĐẠO CỦA LIÊN HIỆP QUỐC DÂN KỶ LUẬT MÙA MÀNG KHÁ TRÁNH KHỎI ĐÓI ĐÊ ĐIỀU GIỮ ĐƯỢC VỮNG KHỎI LỤT HĂNG HÁI THEO ĐỜI SỐNG MỚI"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 1.969
+  }
+}

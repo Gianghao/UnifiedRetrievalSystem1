@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0005",
+  "source_file": "VV34-0005_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "21bcd4d258feebe5064004e10336641437fc7678dcac1489214cc4f4ba0c1185",
+  "original_source_sha256": "48afb42e4c8003721e48572a05da8f6d90acca61ad299787a3da9e4c79c26109",
+  "condition": "C5",
+  "duration_seconds": 61.2,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "CẢM ƠN CÁC BẠN TRONG CUỘC VẼ TRANH NGÔI NHÀ MỚI SỐNG VUI SỐNG CHỦ ĐỀ XIN NHÀ NƯỚC ĐA DẠNG VỀ MÀU SẮC THỂ HIỆN CẬU ẤY GIẢN DỊ CHỈ MUỐN NỐI CƠ MẸ NÀO LÊN SỚM HẠNH PHÚC CỦA GIA ĐÌNH CẬU EM KHẮC HỌA GIÁO DU LỊCH TẠI TRƯỜNG NƯỚC TRONG XANH VÀ GIẤU BÓNG CÂY NHƯ MỘT MƠ ƯỚC VÀ MỘT TRÀNG SỨC ĐẸP CHÂN THÀNH CỦA TRẺ TÔI LÀ MỘT NGÔI SAO AN TOÀN HẠNH PHÚC Ở TRƯỜNG TIỂU HỌC MỘT BÁC GÁI NGHỆ SĨ NGUYỄN THỊ THÚY HƯƠNG BUỔI GIAO LƯU NGHỆ THUẬT QUỐC TẾ LÀM CƠ HỘI HY VỌNG ĐỂ HỌC SINH MỌI NGƯỜI ĐỀU TIẾP XÚC TRỰC TIẾP VỚI NHỮNG KẾT QUẢ ĐÓ HỘI VIÊN VIỆT NAM CÁC ĐỒNG CHÍ HỌC SINH CÁC EM MỞ RỘNG TẦM MẮT TÌNH YÊU MÀ CÒN HÁT ĐƯỢC TÌNH YÊU CỦA TRƯỜNG LỚP VÀ QUÊ HƯƠNG",
+  "segments": [
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 3.68,
+      "text": "CẢM ƠN CÁC BẠN TRONG CUỘC VẼ TRANH NGÔI NHÀ MỚI"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0002",
+      "start_seconds": 4.28,
+      "end_seconds": 6.2,
+      "text": "SỐNG VUI SỐNG CHỦ ĐỀ"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0003",
+      "start_seconds": 7.0,
+      "end_seconds": 7.88,
+      "text": "XIN NHÀ NƯỚC"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0004",
+      "start_seconds": 10.04,
+      "end_seconds": 12.48,
+      "text": "ĐA DẠNG VỀ MÀU SẮC THỂ HIỆN"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0005",
+      "start_seconds": 13.36,
+      "end_seconds": 16.16,
+      "text": "CẬU ẤY GIẢN DỊ CHỈ MUỐN NỐI CƠ MẸ NÀO"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0006",
+      "start_seconds": 17.16,
+      "end_seconds": 21.76,
+      "text": "LÊN SỚM HẠNH PHÚC CỦA GIA ĐÌNH CẬU EM KHẮC HỌA GIÁO DU LỊCH TẠI TRƯỜNG"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0007",
+      "start_seconds": 22.24,
+      "end_seconds": 26.56,
+      "text": "NƯỚC TRONG XANH VÀ GIẤU BÓNG CÂY NHƯ MỘT MƠ ƯỚC VÀ MỘT TRÀNG SỨC ĐẸP"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0008",
+      "start_seconds": 30.76,
+      "end_seconds": 35.96,
+      "text": "CHÂN THÀNH CỦA TRẺ TÔI LÀ MỘT NGÔI SAO AN TOÀN HẠNH PHÚC Ở TRƯỜNG"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0009",
+      "start_seconds": 36.8,
+      "end_seconds": 40.32,
+      "text": "TIỂU HỌC MỘT BÁC GÁI NGHỆ SĨ NGUYỄN THỊ THÚY HƯƠNG"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0010",
+      "start_seconds": 41.36,
+      "end_seconds": 47.84,
+      "text": "BUỔI GIAO LƯU NGHỆ THUẬT QUỐC TẾ LÀM CƠ HỘI HY VỌNG ĐỂ HỌC SINH MỌI NGƯỜI ĐỀU TIẾP XÚC TRỰC TIẾP VỚI NHỮNG KẾT QUẢ ĐÓ"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0011",
+      "start_seconds": 48.52,
+      "end_seconds": 50.08,
+      "text": "HỘI VIÊN VIỆT NAM"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0012",
+      "start_seconds": 52.6,
+      "end_seconds": 56.24,
+      "text": "CÁC ĐỒNG CHÍ HỌC SINH CÁC EM MỞ RỘNG TẦM MẮT TÌNH YÊU"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0013",
+      "start_seconds": 57.12,
+      "end_seconds": 58.08,
+      "text": "MÀ CÒN HÁT"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0014",
+      "start_seconds": 58.96,
+      "end_seconds": 60.92,
+      "text": "ĐƯỢC TÌNH YÊU CỦA TRƯỜNG LỚP VÀ QUÊ HƯƠNG"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.972
+  }
+}

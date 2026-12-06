@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0017",
+  "source_file": "VV34-0017_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "9a953136427bb09236a6783842baa0d254a231e44fa2719ec73567395ba7a513",
+  "original_source_sha256": "c0cc6b53d1f566499f6129edd1863e9909202936c8bfc27c032125fe5cc0e485",
+  "condition": "C0",
+  "duration_seconds": 70.0625,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Mùa Xuân năm 1789, vô quang Trung đại phá quân thanh, lê chiều thống lại trạy theo quân thanh, định tinh kế phục quốc tiếp, chẳng danh án ở lại lần trốn chăm dân gian. Vô quang Trung cử ngôi thời nhậm nhiều lần đến mời ông ra làm việc, nhưng ông kiến quyết cựu tuyệt tỏ rõ một lòng chung với nhà Lê qua cầu thư. Người sau bên mộ rơ tay trỏ, tìm sĩ đời lê cũ họ trần. Trong thời gian lánh mạn này, trần da nhán đã gặp nguyên gia thiệu. Một cựu thần nhà lê cũng kiên quyết cựu tuyệt làm quan với tây sơn. Hai vị cựu công thần này, cùng chí khí, lại là hai nhà thơ lớn, rất ý học tâm đầu. Đã gặp nhau là bàn chuyện thơ phố. Một lần, nguyên gia thiệu đọc cho bạn nghe bài thơ, khóc thị bằng mới làm có câu. Đập mảnh gương ra tìm lấy bóng, khép manh áo lại để riêng hơi. Trần danh án thán phục thơ quốc âm, cũng bóng bảy sâu sắc, biển diễn giải ra hán quan đệch so sánh, phá tói lăng hoa tầm cựu ảnh, trùng phong không tử hộ dư hương.",
+  "segments": [
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.0,
+      "text": "Mùa Xuân năm 1789, vô quang Trung đại phá quân thanh, lê chiều thống lại trạy theo quân thanh,"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0002",
+      "start_seconds": 8.0,
+      "end_seconds": 13.0,
+      "text": "định tinh kế phục quốc tiếp, chẳng danh án ở lại lần trốn chăm dân gian."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0003",
+      "start_seconds": 13.0,
+      "end_seconds": 22.0,
+      "text": "Vô quang Trung cử ngôi thời nhậm nhiều lần đến mời ông ra làm việc, nhưng ông kiến quyết cựu tuyệt tỏ rõ một lòng chung với nhà Lê qua cầu thư."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0004",
+      "start_seconds": 22.0,
+      "end_seconds": 27.4,
+      "text": "Người sau bên mộ rơ tay trỏ, tìm sĩ đời lê cũ họ trần."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0005",
+      "start_seconds": 27.4,
+      "end_seconds": 31.64,
+      "text": "Trong thời gian lánh mạn này, trần da nhán đã gặp nguyên gia thiệu."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0006",
+      "start_seconds": 31.64,
+      "end_seconds": 36.08,
+      "text": "Một cựu thần nhà lê cũng kiên quyết cựu tuyệt làm quan với tây sơn."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0007",
+      "start_seconds": 36.08,
+      "end_seconds": 42.44,
+      "text": "Hai vị cựu công thần này, cùng chí khí, lại là hai nhà thơ lớn, rất ý học tâm đầu."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0008",
+      "start_seconds": 42.44,
+      "end_seconds": 44.88,
+      "text": "Đã gặp nhau là bàn chuyện thơ phố."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0009",
+      "start_seconds": 44.88,
+      "end_seconds": 50.92,
+      "text": "Một lần, nguyên gia thiệu đọc cho bạn nghe bài thơ, khóc thị bằng mới làm có câu."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0010",
+      "start_seconds": 50.92,
+      "end_seconds": 56.44,
+      "text": "Đập mảnh gương ra tìm lấy bóng, khép manh áo lại để riêng hơi."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0011",
+      "start_seconds": 56.44,
+      "end_seconds": 60.68,
+      "text": "Trần danh án thán phục thơ quốc âm, cũng bóng bảy sâu sắc,"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0012",
+      "start_seconds": 60.68,
+      "end_seconds": 69.8,
+      "text": "biển diễn giải ra hán quan đệch so sánh, phá tói lăng hoa tầm cựu ảnh, trùng phong không tử hộ dư hương."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 5.021
+  }
+}

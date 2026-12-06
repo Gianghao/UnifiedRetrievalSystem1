@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0156",
+  "source_file": "VV34-0156_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "c9dc4c7e66199bbea8e038b15a267c8db89a51814b1d6d41037bf374ca451686",
+  "original_source_sha256": "a920021f3e6e432db65bb83eb469a42913e009aae0319c18d7bb407c35235d48",
+  "condition": "C2",
+  "duration_seconds": 61.38,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "đây là bản tàu cho thế hệ bán thảo từ thời điểm kiểu được truyền thống với người thợ lòng thường biết đến thế là tội tạng bằng thân tháp ký người đọc xem chỉ đạo trong kết tác kẻ khốn tố. với lại là một gia đình tiêu thụ nhất vợ chồng chị có một vài ngọn gấm thanh toán một ngọn bằng thanh mầm một cái toác một xổ bát một ít muối cảnh hòm đã ngọt ngào trong bồn một bên từng gã một cái trinh bên gã một đôi trên tất cả những quần áo nhưng lấy lò thay cái tóc lò gợi cảm đến mệt mỏi lắm. các tổ chức tiêu chí thường xuyên từng tâm hồn.",
+  "segments": [
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "đây là bản tàu cho thế hệ bán thảo từ thời điểm kiểu được truyền thống với người thợ lòng thường biết đến thế là tội tạng bằng thân tháp ký người đọc xem chỉ đạo trong kết tác kẻ khốn tố."
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "với lại là một gia đình tiêu thụ nhất vợ chồng chị có một vài ngọn gấm thanh toán một ngọn bằng thanh mầm một cái toác một xổ bát một ít muối cảnh hòm đã ngọt ngào trong bồn một bên từng gã một cái trinh bên gã một đôi trên tất cả những quần áo nhưng lấy lò thay cái tóc lò gợi cảm đến mệt mỏi lắm."
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 61.38,
+      "text": "các tổ chức tiêu chí thường xuyên từng tâm hồn."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 5.347
+  }
+}

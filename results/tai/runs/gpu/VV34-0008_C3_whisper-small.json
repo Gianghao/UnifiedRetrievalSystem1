@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0008",
+  "source_file": "VV34-0008_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "a0570e61421da2d7433d9d5ddd59da9d8324bbcb6c76c12472567608079d70e7",
+  "original_source_sha256": "ad5488d657b29424c777825342f7421ad9d4bbf8a680d8c3e7bca41f967176dd",
+  "condition": "C3",
+  "duration_seconds": 62.005,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Mùa đông như nền trời nhẹ nhõm, màn may mỗi lúc một mỏng dần, nắng cũng hựa nên chạy vào ấm mát, không hay bỏ hay. Nhưng rừng như cả thành phố được biết đêm qua bác hộ nghị tạch trưởng, học của lựa sinh trong ống nghệ. Nên bà con trông đến ngày 1 đông, khi bác hộ bác xuống thì ngoại dân đã đông nghịt còn trong nhà. Người hội trật mấy hãng ấy, bác lần đợt tiếp khắc đoàn hoàn gai, quảng yên, rồi kinh an, đến đoàn chủ nhà, phòng, người ân gần họng thăm khắc đoàn về tình hình trạng xuất, lệ giống nhân dân, rất là công nhân, nông dân, tự xong hệ cách bạn thành công đã có thể đủ gì nhiều trước, công tác diện dọc đó, diện dọc rỗ đợt địa phương gư sợ thế nào. Rồi bà nói xưa qua vệ chuyên bác phỏa đoàn chính phục ta đi thăm và đạm văn với chính phục phát. Trong khi nói chuyện, Bác đơn khẳng định về sức mạnh lận rất dân tộc, lắc nhỏ mọi người ra sức sản xuất, thở ảnh thích kiệm, nâng cao cảnh giác, sức mạnh âm mô cực kẹ thù.",
+  "segments": [
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 12.0,
+      "text": "Mùa đông như nền trời nhẹ nhõm, màn may mỗi lúc một mỏng dần, nắng cũng hựa nên chạy vào ấm mát, không hay bỏ hay."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0002",
+      "start_seconds": 12.0,
+      "end_seconds": 18.0,
+      "text": "Nhưng rừng như cả thành phố được biết đêm qua bác hộ nghị tạch trưởng, học của lựa sinh trong ống nghệ."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0003",
+      "start_seconds": 18.0,
+      "end_seconds": 25.0,
+      "text": "Nên bà con trông đến ngày 1 đông, khi bác hộ bác xuống thì ngoại dân đã đông nghịt còn trong nhà."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0004",
+      "start_seconds": 25.0,
+      "end_seconds": 46.0,
+      "text": "Người hội trật mấy hãng ấy, bác lần đợt tiếp khắc đoàn hoàn gai, quảng yên, rồi kinh an, đến đoàn chủ nhà, phòng, người ân gần họng thăm khắc đoàn về tình hình trạng xuất, lệ giống nhân dân, rất là công nhân, nông dân, tự xong hệ cách bạn thành công đã có thể đủ gì nhiều trước, công tác diện dọc đó, diện dọc rỗ đợt địa phương gư sợ thế nào."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0005",
+      "start_seconds": 46.0,
+      "end_seconds": 51.0,
+      "text": "Rồi bà nói xưa qua vệ chuyên bác phỏa đoàn chính phục ta đi thăm và đạm văn với chính phục phát."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0006",
+      "start_seconds": 51.0,
+      "end_seconds": 55.04,
+      "text": "Trong khi nói chuyện, Bác đơn khẳng định về sức mạnh lận rất dân tộc,"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0007",
+      "start_seconds": 55.04,
+      "end_seconds": 60.04,
+      "text": "lắc nhỏ mọi người ra sức sản xuất, thở ảnh thích kiệm, nâng cao cảnh giác, sức mạnh âm mô cực kẹ thù."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 6.574
+  }
+}

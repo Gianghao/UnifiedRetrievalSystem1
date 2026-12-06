@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0002",
+  "source_file": "VV34-0002_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "75c26250c5139444b52e5762e9b47817fb35834cdd92be7ff818fb3e43387db8",
+  "original_source_sha256": "1c69183b38ec0f394c0890955aa1a9a4b940ea476947a78bba004b5651b90758",
+  "condition": "C3",
+  "duration_seconds": 53.52,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "NGHỆ SĨ PIANO I WILLIAM OCHI SINH NĂM MỘT CHÍN CHÍN BA TẠI BUCHERS TRƯỞNG THÀNH TRONG MỘT GIA ĐÌNH GIÀU TRUYỀN THỐNG NGHỆ THUẬT MẸ ANH LÀ CA SĨ NỔI TIẾNG SYOVIA DOMIN CÒN CHA LÀ NHẠC SĨ KITCHERICE FLORIN OCHEZQUE ANH LÀ GƯƠNG MẶT TRẺ NỔI BẬT CỦA ĐẠI HỌC ÂM NHẠC QUỐC GIA BUCHERS TỪNG DÀNH HƠN HAI MƯƠI GIẢI THƯỞNG TẠI CÁC CUỘC THI TRONG NƯỚC VÀ QUỐC TẾ ĐỒNG THỜI LÀ NGHỆ SĨ SOLO CỦA GIA NHẠC GIAO HƯỞNG QUỐC GIA ĐÀI PHÁT THANH ROMANIA NỔI TIẾNG TRONG KHI ĐÓ NỮ HỌA SĨ VĂN DƯƠNG THANH SINH NĂM MỘT NGHÌN CHÍN TRĂM SÁU MƯƠI TẠI TUỔI HÒA PHÚ YÊN CŨ LÀ MỘT TRONG NHỮNG NỮ HỌA SĨ TÀI NĂNG CỦA VIỆT NAM VÀ CHÂU Á BÀ ĐÃ SÁNG TÁC HƠN HAI NGHÌN TÁC PHẨM TỔ CHỨC HƠN MỘT TRĂM MƯỜI LĂM TRIỂN LÃM CÁ NHÂN TẠI NHIỀU QUỐC GIA VÀ CÓ TRANH ĐƯỢC MƯỜI SÁU BẢO TÀNG NGHỆ THUẬT QUỐC GIA TRÊN THẾ GIỚI SƯU TẬP",
+  "segments": [
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.8,
+      "text": "NGHỆ SĨ"
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0002",
+      "start_seconds": 2.24,
+      "end_seconds": 13.4,
+      "text": "PIANO I WILLIAM OCHI SINH NĂM MỘT CHÍN CHÍN BA TẠI BUCHERS TRƯỞNG THÀNH TRONG MỘT GIA ĐÌNH GIÀU TRUYỀN THỐNG NGHỆ THUẬT MẸ ANH LÀ CA SĨ NỔI TIẾNG SYOVIA DOMIN"
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0003",
+      "start_seconds": 13.96,
+      "end_seconds": 29.64,
+      "text": "CÒN CHA LÀ NHẠC SĨ KITCHERICE FLORIN OCHEZQUE ANH LÀ GƯƠNG MẶT TRẺ NỔI BẬT CỦA ĐẠI HỌC ÂM NHẠC QUỐC GIA BUCHERS TỪNG DÀNH HƠN HAI MƯƠI GIẢI THƯỞNG TẠI CÁC CUỘC THI TRONG NƯỚC VÀ QUỐC TẾ ĐỒNG THỜI LÀ NGHỆ SĨ SOLO CỦA GIA NHẠC GIAO HƯỞNG QUỐC GIA ĐÀI PHÁT THANH ROMANIA"
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0004",
+      "start_seconds": 29.64,
+      "end_seconds": 45.0,
+      "text": "NỔI TIẾNG TRONG KHI ĐÓ NỮ HỌA SĨ VĂN DƯƠNG THANH SINH NĂM MỘT NGHÌN CHÍN TRĂM SÁU MƯƠI TẠI TUỔI HÒA PHÚ YÊN CŨ LÀ MỘT TRONG NHỮNG NỮ HỌA SĨ TÀI NĂNG CỦA VIỆT NAM VÀ CHÂU Á BÀ ĐÃ SÁNG TÁC HƠN HAI NGHÌN TÁC PHẨM"
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0005",
+      "start_seconds": 45.0,
+      "end_seconds": 52.76,
+      "text": "TỔ CHỨC HƠN MỘT TRĂM MƯỜI LĂM TRIỂN LÃM CÁ NHÂN TẠI NHIỀU QUỐC GIA VÀ CÓ TRANH ĐƯỢC MƯỜI SÁU BẢO TÀNG NGHỆ THUẬT QUỐC GIA TRÊN THẾ GIỚI SƯU TẬP"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.503
+  }
+}

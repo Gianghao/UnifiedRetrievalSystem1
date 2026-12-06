@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0008",
+  "source_file": "VV34-0008_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "e94b83f5a9ea93e8890b0ec7c90b83451ddc167472feb1773356f3c538906bd2",
+  "original_source_sha256": "ad5488d657b29424c777825342f7421ad9d4bbf8a680d8c3e7bca41f967176dd",
+  "condition": "C5",
+  "duration_seconds": 62.005,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Mùa đông nhưng nền trời nhẹ nhõm, mặt mỗi lúc một mộng dần, nắng cũng không nên chạy vào ấm mắt, không hay bỏ tay. Nhưng dường như cả thành phố đều biết nhiêm cấp vụ nghỉ tại trường, học của nữ sinh chó nghẹ. Nên bà con cho đến ngày 1 năm, khi bác xuống thì ngoài sân đã đúng, còn trong nhà, người ngồi chặt mấy hạng ghế, bác lần lần tiếp cận các đoạn ngoài, còn yên rồi kết thúc, đến đoạn chủ nhà phòng, người ân cận thân các đoạn về tình hình sản xuất, về giống nhân dân, tức là công nhân, tự xong hệ kết bạn thành công, đã có thay đổi gì nhiều chưa, Hãy đăng ký kênh để ủng hộ kênh của mình nhé.",
+  "segments": [
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 17.58,
+      "text": "Mùa đông nhưng nền trời nhẹ nhõm, mặt mỗi lúc một mộng dần, nắng cũng không nên chạy vào ấm mắt, không hay bỏ tay. Nhưng dường như cả thành phố đều biết nhiêm cấp vụ nghỉ tại trường, học của nữ sinh chó nghẹ."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0002",
+      "start_seconds": 17.58,
+      "end_seconds": 42.08,
+      "text": "Nên bà con cho đến ngày 1 năm, khi bác xuống thì ngoài sân đã đúng, còn trong nhà, người ngồi chặt mấy hạng ghế, bác lần lần tiếp cận các đoạn ngoài, còn yên rồi kết thúc, đến đoạn chủ nhà phòng, người ân cận thân các đoạn về tình hình sản xuất, về giống nhân dân, tức là công nhân, tự xong hệ kết bạn thành công, đã có thay đổi gì nhiều chưa,"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0003",
+      "start_seconds": 42.08,
+      "end_seconds": 62.005,
+      "text": "Hãy đăng ký kênh để ủng hộ kênh của mình nhé."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 5.971
+  }
+}

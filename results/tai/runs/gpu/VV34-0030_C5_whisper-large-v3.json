@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0030",
+  "source_file": "VV34-0030_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "b4182c511f1822a1958def1f3146d5e19d9b5c93bb46bd131303f09ca5005a5e",
+  "original_source_sha256": "0d51e479b48ba6a158b5d061953f4fced35e14a739cd7f2c351fdc25642ca5dc",
+  "condition": "C5",
+  "duration_seconds": 72.48,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "khiến xưa là thương, ẻ, giống mốt, rất kinh kỳ, thương nhịp, khó hiếm. Do theo văn hóa giữa người Việt nhiều hoài, người Việt đã tạo nên một mối cách riêng Việt cho người riêng riêng, cổ khéo léo nhưng cũng rất trọng giếng, yêu tình, văn hóa, chả nhãn, chè xe nhãn, Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn Hãy đăng ký kênh để ủng hộ kênh của mình nhé.",
+  "segments": [
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.0,
+      "text": "khiến xưa là thương, ẻ, giống mốt, rất kinh kỳ, thương nhịp, khó hiếm."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0002",
+      "start_seconds": 8.0,
+      "end_seconds": 14.0,
+      "text": "Do theo văn hóa giữa người Việt nhiều hoài,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0003",
+      "start_seconds": 14.0,
+      "end_seconds": 18.0,
+      "text": "người Việt đã tạo nên một mối cách riêng Việt cho người riêng riêng,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0004",
+      "start_seconds": 18.0,
+      "end_seconds": 21.0,
+      "text": "cổ khéo léo nhưng cũng rất trọng giếng,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0005",
+      "start_seconds": 21.0,
+      "end_seconds": 24.0,
+      "text": "yêu tình, văn hóa, chả nhãn, chè xe nhãn,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0006",
+      "start_seconds": 24.0,
+      "end_seconds": 53.98,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0007",
+      "start_seconds": 54.0,
+      "end_seconds": 72.48,
+      "text": "Hãy đăng ký kênh để ủng hộ kênh của mình nhé."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 4.588
+  }
+}

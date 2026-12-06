@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0005",
+  "source_file": "VV34-0005_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "09b6e174d95e3c7094753b5eb3b272979fb3d37c641b5ebfa746714ae9fc074f",
+  "original_source_sha256": "48afb42e4c8003721e48572a05da8f6d90acca61ad299787a3da9e4c79c26109",
+  "condition": "C4",
+  "duration_seconds": 61.2,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Các tập hợp trong cuộc thi vẽ tranh Ngôi nhà mơ ước năm 2026 chủ đề nối xanh hạnh phúc của học sinh tường tiểu học Vũ Quốc Khái thật sự đa dạng về màu sắc và hình thức thể hiện Cậu em vẽ giản dịnh chỉ một nồi cơm mẹ nấu gợi lên sướng hạnh phúc của gia đình, cậu em khắc họa dòng sông Tô Lịch cạnh trường Nước trong xanh Hai bên bờ dầu bóng cây Nhưng một mơ ước về một trường xe đẹp Nên vẽ hồn nhiên là ý phản ánh khát vọng Chân thành của trẻ Với một đô thị xanh An toàn và hạnh phúc Hiệu trường trường tiểu học Buổi quốc khái Nếu ảnh sĩ Nguyễn Thị Thúy Hường Với giao lưu nghệ thuật quốc tế Là cơ hội quý báu Để học sinh hoàng liệt được tiếp xúc Trực tiếp với những tiền tuổi lớn Của hội và âm nhạc Việt Nam Cũng như thế giới Đấy không chỉ là giúp các em mở rộng tầm nhìn Đối với những tình yêu nghệ thuật Mà còn góp phần giáo dục Các em tình yêu trường lớp và quê hương",
+  "segments": [
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 12.74,
+      "text": "Các tập hợp trong cuộc thi vẽ tranh Ngôi nhà mơ ước năm 2026 chủ đề nối xanh hạnh phúc của học sinh tường tiểu học Vũ Quốc Khái thật sự đa dạng về màu sắc và hình thức thể hiện"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0002",
+      "start_seconds": 12.74,
+      "end_seconds": 21.38,
+      "text": "Cậu em vẽ giản dịnh chỉ một nồi cơm mẹ nấu gợi lên sướng hạnh phúc của gia đình, cậu em khắc họa dòng sông Tô Lịch cạnh trường"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0003",
+      "start_seconds": 21.38,
+      "end_seconds": 22.96,
+      "text": "Nước trong xanh"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0004",
+      "start_seconds": 22.96,
+      "end_seconds": 24.26,
+      "text": "Hai bên bờ dầu bóng cây"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0005",
+      "start_seconds": 24.26,
+      "end_seconds": 26.24,
+      "text": "Nhưng một mơ ước về một trường xe đẹp"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0006",
+      "start_seconds": 26.24,
+      "end_seconds": 30.4,
+      "text": "Nên vẽ hồn nhiên là ý phản ánh khát vọng"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0007",
+      "start_seconds": 30.4,
+      "end_seconds": 32.1,
+      "text": "Chân thành của trẻ"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0008",
+      "start_seconds": 32.1,
+      "end_seconds": 33.12,
+      "text": "Với một đô thị xanh"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0009",
+      "start_seconds": 33.12,
+      "end_seconds": 34.48,
+      "text": "An toàn và hạnh phúc"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0010",
+      "start_seconds": 34.48,
+      "end_seconds": 37.22,
+      "text": "Hiệu trường trường tiểu học"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0011",
+      "start_seconds": 37.22,
+      "end_seconds": 38.38,
+      "text": "Buổi quốc khái"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0012",
+      "start_seconds": 38.38,
+      "end_seconds": 39.98,
+      "text": "Nếu ảnh sĩ Nguyễn Thị Thúy Hường"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0013",
+      "start_seconds": 39.98,
+      "end_seconds": 42.52,
+      "text": "Với giao lưu nghệ thuật quốc tế"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0014",
+      "start_seconds": 42.52,
+      "end_seconds": 44.08,
+      "text": "Là cơ hội quý báu"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0015",
+      "start_seconds": 44.08,
+      "end_seconds": 46.02,
+      "text": "Để học sinh hoàng liệt được tiếp xúc"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0016",
+      "start_seconds": 46.02,
+      "end_seconds": 47.8,
+      "text": "Trực tiếp với những tiền tuổi lớn"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0017",
+      "start_seconds": 47.8,
+      "end_seconds": 49.64,
+      "text": "Của hội và âm nhạc Việt Nam"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0018",
+      "start_seconds": 49.64,
+      "end_seconds": 51.38,
+      "text": "Cũng như thế giới"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0019",
+      "start_seconds": 51.38,
+      "end_seconds": 54.86,
+      "text": "Đấy không chỉ là giúp các em mở rộng tầm nhìn"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0020",
+      "start_seconds": 54.86,
+      "end_seconds": 56.14,
+      "text": "Đối với những tình yêu nghệ thuật"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0021",
+      "start_seconds": 56.14,
+      "end_seconds": 58.3,
+      "text": "Mà còn góp phần giáo dục"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0022",
+      "start_seconds": 58.3,
+      "end_seconds": 60.52,
+      "text": "Các em tình yêu trường lớp và quê hương"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 2.932
+  }
+}

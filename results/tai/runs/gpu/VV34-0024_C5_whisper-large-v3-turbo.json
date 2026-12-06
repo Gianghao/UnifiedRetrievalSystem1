@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0024",
+  "source_file": "VV34-0024_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "fdb1bad4afa86a1047aa679ddba2a762757cdb6d15dbf19ea5243edc39537143",
+  "original_source_sha256": "db8cd1548de326ed90b7253cb93b85c4d8064385aaae5bf1a01603398e14e440",
+  "condition": "C5",
+  "duration_seconds": 50.4,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Anh còn có khoảng thời gian nghỉ ngơi sau trận đắng, bà này, cũng lo chuyện vợ con đi em ạ, đừng kém chọn gì cho rừng trà, mẹ lo cho em lắm, cứ mỗi lần xuống ở hàng tầm, mẹ lại dưỡng dài. Chết chúa, anh từng đau khổ với tình, vậy mà anh muốn tôi yên ổng sao? Anh muốn có đứa nhóc thấp thương cho mẹ, tần trưa, anh chứa cho mình sự chối bỏ và sẽ chấp nhận đến đau lòng. Anh biết thư cho tôi thật dài. Tôi nào đi, anh sẽ nhận được lá thư giấy cộng như vậy. Thời đó, người ta có nghĩa có tình, anh đã khoảng những nỗi khát cao trời thư của người bệnh. Anh bảo trời mong ách, đừng nghĩa của mình một vài để củng cố cho anh em vào phê sâu. Anh đi tìm trịnh tâm, trời cũng có mắt, nên mắt anh cũng ra lối của trịnh tâm.",
+  "segments": [
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 14.74,
+      "text": "Anh còn có khoảng thời gian nghỉ ngơi sau trận đắng, bà này, cũng lo chuyện vợ con đi em ạ, đừng kém chọn gì cho rừng trà, mẹ lo cho em lắm, cứ mỗi lần xuống ở hàng tầm, mẹ lại dưỡng dài."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0002",
+      "start_seconds": 15.06,
+      "end_seconds": 29.3,
+      "text": "Chết chúa, anh từng đau khổ với tình, vậy mà anh muốn tôi yên ổng sao? Anh muốn có đứa nhóc thấp thương cho mẹ, tần trưa, anh chứa cho mình sự chối bỏ và sẽ chấp nhận đến đau lòng. Anh biết thư cho tôi thật dài."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0003",
+      "start_seconds": 30.0,
+      "end_seconds": 33.3,
+      "text": "Tôi nào đi, anh sẽ nhận được lá thư giấy cộng như vậy."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0004",
+      "start_seconds": 33.8,
+      "end_seconds": 38.38,
+      "text": "Thời đó, người ta có nghĩa có tình, anh đã khoảng những nỗi khát cao trời thư của người bệnh."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0005",
+      "start_seconds": 38.74,
+      "end_seconds": 43.82,
+      "text": "Anh bảo trời mong ách, đừng nghĩa của mình một vài để củng cố cho anh em vào phê sâu."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0006",
+      "start_seconds": 44.38,
+      "end_seconds": 49.64,
+      "text": "Anh đi tìm trịnh tâm, trời cũng có mắt, nên mắt anh cũng ra lối của trịnh tâm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 1.986
+  }
+}

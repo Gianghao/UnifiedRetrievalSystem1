@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0017",
+  "source_file": "VV34-0017_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "6bc2a0aaaf5513bd082b70c3e76d651b07f7883c90c1b1b6b6baf3effbe92622",
+  "original_source_sha256": "c0cc6b53d1f566499f6129edd1863e9909202936c8bfc27c032125fe5cc0e485",
+  "condition": "C2",
+  "duration_seconds": 70.0625,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "MÙA XUÂN NĂM MỘT NGHÌN BẢY TRĂM TÁM CHÍN VUA QUANG TRUNG ĐÁNH GIÁ QUÂN THANH LÊ SIÊU LỚN ĐÃ CHẠY THEO QUÂN THANH KẾ CỦA QUỐC TIẾP TỤC TRẦN THANH HÁI DỪNG LẠI LẬT CHỐN TRONG DÂN GIAN HỒ QUANG TRUNG CỬ NGÔI THỜI NHẬM NHIỀU LẦN TIẾNG MỜI ÔNG RA LÀM VIỆC NHƯNG ÔNG KIÊN QUYẾT CỰ TUYỆT TỎ RÕ MỘT LÒNG VỚI NHÀ LÊ QUANG THÊU NGÀY SAU ĐÊM MỘ GIƠ TAY TẢO KIẾP TIẾN SĨ ĐỀU LÊ VŨ HỘI TRẦN TRONG THỜI GIAN LÁNH NẠN NÀY TRẦN DANH ÁN ĐÃ GẶP NGUYỄN GIA THIỀU MỘT CỰU THẦN NHÀ LÊ CŨNG KIÊN QUYẾT CỰ TUYỆT LÀM QUAN VỚI TÂY SƠN ÔNG CÓ CỰU CÔNG THẦN NÀY CÙNG KHÍ LỆ LÀ HAI NHÀ THƠ ĐẮNG KHÁCH TÂM TRÍ HỌC TÂM ĐẦU ĐÃ GẶP NHAU LÀ BÀN CHÂN VÔ CÙNG TẮT MỘT LẦN NGUYỄN GIA THỪA CHO ANH EM CẦN THƠ KHÓC THẢ NỔI LÀNG CÓ CÂU ĐẬP MẢNH VƯƠN RA TIỀN LẤY BÓNG ÉP MANH ÁO LẠI ĐỂ CHIÊNG KHƠI TRẦN DANH ÁN THẮNG PHỤ THƠ QUỐC ÂM MÓNG BẢY SÂU SẮC KIỆM DIỄN GIẢI BA HÁNG HOA NGỌC SO SÁNH PHÁI LONG HOA TẦM CỰ PHONG TỬ HỘ DƯƠNG",
+  "segments": [
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.72,
+      "text": "MÙA XUÂN"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0002",
+      "start_seconds": 1.84,
+      "end_seconds": 16.84,
+      "text": "NĂM MỘT NGHÌN BẢY TRĂM TÁM CHÍN VUA QUANG TRUNG ĐÁNH GIÁ QUÂN THANH LÊ SIÊU LỚN ĐÃ CHẠY THEO QUÂN THANH KẾ CỦA QUỐC TIẾP TỤC TRẦN THANH HÁI DỪNG LẠI LẬT CHỐN TRONG DÂN GIAN HỒ QUANG TRUNG CỬ NGÔI THỜI NHẬM NHIỀU LẦN TIẾNG MỜI ÔNG RA"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0003",
+      "start_seconds": 16.84,
+      "end_seconds": 32.08,
+      "text": "LÀM VIỆC NHƯNG ÔNG KIÊN QUYẾT CỰ TUYỆT TỎ RÕ MỘT LÒNG VỚI NHÀ LÊ QUANG THÊU NGÀY SAU ĐÊM MỘ GIƠ TAY TẢO KIẾP TIẾN SĨ ĐỀU LÊ VŨ HỘI TRẦN TRONG THỜI GIAN LÁNH NẠN NÀY TRẦN DANH ÁN ĐÃ GẶP NGUYỄN GIA THIỀU MỘT"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0004",
+      "start_seconds": 32.08,
+      "end_seconds": 47.4,
+      "text": "CỰU THẦN NHÀ LÊ CŨNG KIÊN QUYẾT CỰ TUYỆT LÀM QUAN VỚI TÂY SƠN ÔNG CÓ CỰU CÔNG THẦN NÀY CÙNG KHÍ LỆ LÀ HAI NHÀ THƠ ĐẮNG KHÁCH TÂM TRÍ HỌC TÂM ĐẦU ĐÃ GẶP NHAU LÀ BÀN CHÂN VÔ CÙNG TẮT MỘT LẦN NGUYỄN GIA THỪA CHO"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0005",
+      "start_seconds": 47.4,
+      "end_seconds": 62.44,
+      "text": "ANH EM CẦN THƠ KHÓC THẢ NỔI LÀNG CÓ CÂU ĐẬP MẢNH VƯƠN RA TIỀN LẤY BÓNG ÉP MANH ÁO LẠI ĐỂ CHIÊNG KHƠI TRẦN DANH ÁN THẮNG PHỤ THƠ QUỐC ÂM MÓNG BẢY SÂU SẮC KIỆM DIỄN GIẢI BA HÁNG HOA"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0006",
+      "start_seconds": 62.44,
+      "end_seconds": 66.56,
+      "text": "NGỌC SO SÁNH PHÁI LONG HOA TẦM CỰ"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0007",
+      "start_seconds": 67.4,
+      "end_seconds": 69.44,
+      "text": "PHONG TỬ HỘ DƯƠNG"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 3.622
+  }
+}

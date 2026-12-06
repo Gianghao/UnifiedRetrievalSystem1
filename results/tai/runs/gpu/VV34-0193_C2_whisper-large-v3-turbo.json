@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0193",
+  "source_file": "VV34-0193_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "6045b3ce98d337724e6d98192d9c206af17a0c9e2bd8f6bf7f2327a3698ffd27",
+  "original_source_sha256": "362602036e4852b8c1082e469ad0544dfa21b10c78be5d1d877b881315f9ea56",
+  "condition": "C2",
+  "duration_seconds": 73.94,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn Những người đã quả sợ vụ trong thế rối, chưa thiết thể còn phụ tử, vì tiếp tục thêm chính ông đã dựng, ông chỉnh nghe những đùa về việc đếm nắp một thế, đùa ông ở dây lượng. Từ đấy, ra kênh xa xuống, cùng cả những cảnh sức cơ bác của mình, chỉ làm thế là một kiểm án, làm như đâu, nhưng chẳng biết, mà cả vội vị. Vì thế ai có việc gì, ông nguyện cầu. Và ai cũng có quyền đua bận cầu nhật, ngay cả cái tên quyền đẹp đẹp của một người tạo quyền Bảo thật quên, cầu quên, anh quên, và bây giờ, sĩ bỏng là lạc quên",
+  "segments": [
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 29.98,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 38.5,
+      "text": "Những người đã quả sợ vụ trong thế rối, chưa thiết thể còn phụ tử, vì tiếp tục thêm chính ông đã dựng,"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0003",
+      "start_seconds": 38.5,
+      "end_seconds": 44.0,
+      "text": "ông chỉnh nghe những đùa về việc đếm nắp một thế, đùa ông ở dây lượng."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0004",
+      "start_seconds": 44.0,
+      "end_seconds": 49.0,
+      "text": "Từ đấy, ra kênh xa xuống, cùng cả những cảnh sức cơ bác của mình,"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0005",
+      "start_seconds": 49.0,
+      "end_seconds": 56.0,
+      "text": "chỉ làm thế là một kiểm án, làm như đâu, nhưng chẳng biết, mà cả vội vị."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0006",
+      "start_seconds": 56.0,
+      "end_seconds": 59.0,
+      "text": "Vì thế ai có việc gì, ông nguyện cầu."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0007",
+      "start_seconds": 59.0,
+      "end_seconds": 66.0,
+      "text": "Và ai cũng có quyền đua bận cầu nhật, ngay cả cái tên quyền đẹp đẹp của một người tạo quyền"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0008",
+      "start_seconds": 66.0,
+      "end_seconds": 73.0,
+      "text": "Bảo thật quên, cầu quên, anh quên, và bây giờ, sĩ bỏng là lạc quên"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 2.172
+  }
+}

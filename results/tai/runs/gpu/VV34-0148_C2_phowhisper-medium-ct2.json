@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0148",
+  "source_file": "VV34-0148_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "af467353dbb2fde98eef172e2eaf960422d81ff22c8a0ccf10e23200c0e39291",
+  "original_source_sha256": "c6606e144dd34569959b65376faef68b89b6b1ced2b07216ff00648dbb392fc9",
+  "condition": "C2",
+  "duration_seconds": 47.3,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "làng lọc cái làng quen nói vảng quanh miền núi chắp ma là nước đổi mới diễn ra càng dữ dội hơn được xem là điểm nóng đến những biến động xung đột nhất sai lầm đầy thách thức cam go cuộc công cuộc cải cách ruộng đất theo phương những biến chứng của căn bệnh oan yếu cực huyền gây bể kết cánh của số số người dân sang đảng ngận dụng yến của tập thể để nhu cầu danh lợi riêng. cho chính mình kết với những toan tính thanh trừng lẫn nhau giữa các chì phái dòng họ để tranh giành quyền lợi mâm trên mâm dứa cho dòng họ đồng thân và gia đình quá đà khiến cho cuộc sống của người dân nơi đây càng khốn khổ hơn rơi vào bi kịch.",
+  "segments": [
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "làng lọc cái làng quen nói vảng quanh miền núi chắp ma là nước đổi mới diễn ra càng dữ dội hơn được xem là điểm nóng đến những biến động xung đột nhất sai lầm đầy thách thức cam go cuộc công cuộc cải cách ruộng đất theo phương những biến chứng của căn bệnh oan yếu cực huyền gây bể kết cánh của số số người dân sang đảng ngận dụng yến của tập thể để nhu cầu danh lợi riêng."
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 30.1,
+      "text": "cho chính mình kết với những toan tính thanh trừng lẫn nhau giữa các chì phái dòng họ để tranh giành quyền lợi mâm trên mâm dứa cho dòng họ đồng thân và gia đình quá đà khiến cho cuộc sống của người dân nơi đây càng khốn khổ hơn rơi vào bi kịch."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 3.85
+  }
+}

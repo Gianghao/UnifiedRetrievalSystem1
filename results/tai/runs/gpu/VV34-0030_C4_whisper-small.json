@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0030",
+  "source_file": "VV34-0030_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "5c9b5ab43cf2509fdcd15da0beef5e4a08c435ac87c0608766f0c6d281a5dc5b",
+  "original_source_sha256": "0d51e479b48ba6a158b5d061953f4fced35e14a739cd7f2c351fdc25642ca5dc",
+  "condition": "C4",
+  "duration_seconds": 72.48,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Phổ hiến xưa là thương cả xàm bốt, tất cả kinh kỳ thứ gì phổ hiến. Giáo thoại văn hóa rất người biết nhiều và người ta tạo nên một cách riêng biệt cho người dân yên. Cần cụ khảo léo nhưng cũng rất giọc với yên tỉnh văn hóa trà nhán, trà xe nhán không chỉ là món ăn mà là hình thức tiếp khách quý ngờ hương nhiên tửa về đa sức quyết hợp mình, bao nhiêu thứ lại có hình thức gì mấy nhiêu, hiện nay hãy trong ổn nống dân áp, giúp công nghề Việt Nam và ngắn quát quý rở, duy sất quản thúc cho tầng hệ, nãy không chỉ tiêu thương trong nước, còn những tầm kế giới sang cả châu Âu, Mỹ, Nhật Bản, Vinh Cà Khé, như là điệu trào đầu, các chống quân cung năng là hồi sinh mạch nữa, tại các lo lòng bố tình niên, Những gác đồ trẻ hoặc sùng sinh châm cáo, xa hài, ngân đẻ, những cơ hát cổ, chụp tư tin rằng ngầm văn lói của phục đất đeo lý niệt kiến, xong bao giờ kẹn. Chúc buổi chiều bây giờ xong lợi. Hồi qua anh nhé, nhé, nhé, nhé, nhạc chúng ta về. Mình quên bình là mà giá trích trật thúc tăng liệt năng đồ, xong lợi trẻ quá.",
+  "segments": [
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.0,
+      "text": "Phổ hiến xưa là thương cả xàm bốt, tất cả kinh kỳ thứ gì phổ hiến."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0002",
+      "start_seconds": 12.0,
+      "end_seconds": 18.0,
+      "text": "Giáo thoại văn hóa rất người biết nhiều và người ta tạo nên một cách riêng biệt cho người dân yên."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0003",
+      "start_seconds": 18.0,
+      "end_seconds": 24.0,
+      "text": "Cần cụ khảo léo nhưng cũng rất giọc với yên tỉnh văn hóa trà nhán, trà xe nhán"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0004",
+      "start_seconds": 24.0,
+      "end_seconds": 28.96,
+      "text": "không chỉ là món ăn mà là hình thức tiếp khách quý ngờ hương nhiên tửa về đa sức"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0005",
+      "start_seconds": 28.96,
+      "end_seconds": 33.76,
+      "text": "quyết hợp mình, bao nhiêu thứ lại có hình thức gì mấy nhiêu, hiện nay hãy trong"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0006",
+      "start_seconds": 33.76,
+      "end_seconds": 37.28,
+      "text": "ổn nống dân áp, giúp công nghề Việt Nam và ngắn quát quý rở,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0007",
+      "start_seconds": 37.28,
+      "end_seconds": 40.68,
+      "text": "duy sất quản thúc cho tầng hệ, nãy không chỉ tiêu thương trong nước,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0008",
+      "start_seconds": 40.68,
+      "end_seconds": 43.3,
+      "text": "còn những tầm kế giới sang cả châu Âu, Mỹ, Nhật Bản,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0009",
+      "start_seconds": 43.3,
+      "end_seconds": 47.02,
+      "text": "Vinh Cà Khé, như là điệu trào đầu,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0010",
+      "start_seconds": 47.02,
+      "end_seconds": 49.16,
+      "text": "các chống quân cung năng là hồi sinh mạch nữa,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0011",
+      "start_seconds": 49.16,
+      "end_seconds": 50.84,
+      "text": "tại các lo lòng bố tình niên,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0012",
+      "start_seconds": 50.84,
+      "end_seconds": 56.32,
+      "text": "Những gác đồ trẻ hoặc sùng sinh châm cáo, xa hài, ngân đẻ, những cơ hát cổ, chụp tư tin rằng"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0013",
+      "start_seconds": 56.32,
+      "end_seconds": 60.0,
+      "text": "ngầm văn lói của phục đất đeo lý niệt kiến, xong bao giờ kẹn."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0014",
+      "start_seconds": 60.0,
+      "end_seconds": 61.84,
+      "text": "Chúc buổi chiều bây giờ xong lợi."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0015",
+      "start_seconds": 61.84,
+      "end_seconds": 64.76,
+      "text": "Hồi qua anh nhé, nhé, nhé, nhé, nhạc chúng ta về."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0016",
+      "start_seconds": 67.28,
+      "end_seconds": 72.08,
+      "text": "Mình quên bình là mà giá trích trật thúc tăng liệt năng đồ, xong lợi trẻ quá."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.17
+  }
+}

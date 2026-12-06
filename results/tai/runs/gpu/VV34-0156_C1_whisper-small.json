@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0156",
+  "source_file": "VV34-0156_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "94c683326ab4215ae179b526041e3a82129ef12a1027270ce3f2063f37411156",
+  "original_source_sha256": "a920021f3e6e432db65bb83eb469a42913e009aae0319c18d7bb407c35235d48",
+  "condition": "C1",
+  "duration_seconds": 61.38,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "review_timestamps",
+  "review_status": "unreviewed",
+  "transcript_text": "Đây là bảo tạng cho thế hệ bán thọc tục tiền kêu được truyền thống của người mọi người, người thợ một thức giường, không biết là cháy. À, tội tạng mà lúc dân thọc một thiết, về đầu xem chỉ lậu trong cái tắc điểm của các tố, Quân hút được phụng đợi thở mỏ khi họ phụng đợi thẳng đàn cho chủ phát hay tìm trong phụng đợi thay thang các nhà vợ chẳng viết nè, một gia đình vợ, vợ chẳng chỉ có một bạn mò mè, gầm một bạn, có một bạn cách vâu, một cách nai, một cách quốc, một số bát, một ít cuối Cái hòm đã mọt trong hòm của bên được gạo cảnh trình và mọt đô Cái hòm bên được gạo cảnh trình và mọt đô Cái hòm bên được gạo cảnh trình và mọt đô Cái hòm bên được gạo cảnh trình và mọt đô Cái hòm bên được gạo cảnh trình và mọt đô Cái hòm bên được gạo cảnh trình và mọt đô Cái hòm bên được gạo cảnh trình và mọt đô Cái hòm bên được gạo cảnh trình và mọt đô Cái hòm bên được gạo cảnh trình và mọt đô Cái hòm bên được gạo cảnh trình và mọt đô Cảm ơn các bạn. Cảm ơn các bạn. Xin chào.",
+  "segments": [
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 13.0,
+      "text": "Đây là bảo tạng cho thế hệ bán thọc tục tiền kêu được truyền thống của người mọi người, người thợ một thức giường, không biết là cháy."
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0002",
+      "start_seconds": 13.0,
+      "end_seconds": 20.0,
+      "text": "À, tội tạng mà lúc dân thọc một thiết, về đầu xem chỉ lậu trong cái tắc điểm của các tố,"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0003",
+      "start_seconds": 20.0,
+      "end_seconds": 45.72,
+      "text": "Quân hút được phụng đợi thở mỏ khi họ phụng đợi thẳng đàn cho chủ phát hay tìm trong phụng đợi thay thang các nhà vợ chẳng viết nè, một gia đình vợ, vợ chẳng chỉ có một bạn mò mè, gầm một bạn, có một bạn cách vâu, một cách nai, một cách quốc, một số bát, một ít cuối"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0004",
+      "start_seconds": 45.72,
+      "end_seconds": 51.72,
+      "text": "Cái hòm đã mọt trong hòm của bên được gạo cảnh trình và mọt đô"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0005",
+      "start_seconds": 51.72,
+      "end_seconds": 52.72,
+      "text": "Cái hòm bên được gạo cảnh trình và mọt đô"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0006",
+      "start_seconds": 52.72,
+      "end_seconds": 53.72,
+      "text": "Cái hòm bên được gạo cảnh trình và mọt đô"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0007",
+      "start_seconds": 53.72,
+      "end_seconds": 54.72,
+      "text": "Cái hòm bên được gạo cảnh trình và mọt đô"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0008",
+      "start_seconds": 54.72,
+      "end_seconds": 55.72,
+      "text": "Cái hòm bên được gạo cảnh trình và mọt đô"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0009",
+      "start_seconds": 55.72,
+      "end_seconds": 56.72,
+      "text": "Cái hòm bên được gạo cảnh trình và mọt đô"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0010",
+      "start_seconds": 56.72,
+      "end_seconds": 57.72,
+      "text": "Cái hòm bên được gạo cảnh trình và mọt đô"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0011",
+      "start_seconds": 57.72,
+      "end_seconds": 58.72,
+      "text": "Cái hòm bên được gạo cảnh trình và mọt đô"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0012",
+      "start_seconds": 58.72,
+      "end_seconds": 59.72,
+      "text": "Cái hòm bên được gạo cảnh trình và mọt đô"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0013",
+      "start_seconds": 59.72,
+      "end_seconds": 60.72,
+      "text": "Cái hòm bên được gạo cảnh trình và mọt đô"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0014",
+      "start_seconds": 60.72,
+      "end_seconds": 61.38,
+      "text": "Cảm ơn các bạn."
+    }
+  ],
+  "timestamp_issues": [
+    {
+      "segment_number": 15,
+      "text": "Cảm ơn các bạn.",
+      "reason": "incomplete or invalid interval"
+    },
+    {
+      "segment_number": 16,
+      "text": "Xin chào.",
+      "reason": "incomplete or invalid interval"
+    }
+  ],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 5.825
+  }
+}

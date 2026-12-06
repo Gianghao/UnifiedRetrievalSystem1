@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0047",
+  "source_file": "VV34-0047_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "97a4edbdd55f3b1c32d25d3755d6a9c6391184456ef735ef2795c75657e05283",
+  "original_source_sha256": "50f1e3d777f8805aff9e27a71e539cc49c2ffa37966963d534ea1e270184ff06",
+  "condition": "C1",
+  "duration_seconds": 54.24,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Đó là điều em chân chọn nhất, nhưng nếu cứ giữ khứ khứ cách khát cũ, em rằng các bạn cùng trang lửa sẽ khó chấp nhận. Em phố lại trên nền nhạc bầu phí để tạo cảm giác và ngưỡi, chia một chút. Nhưng phần nguyên lấy, kỹ thuật vàng, ren, nền nãy thì em tuyệt đối dự đúng chuẩn mực của các cũ truyền lại. Vâng, em muốn chứng linh rằng, quan họ có thể sống trong tay nghe, của người trẻ hàng ngày, chứ không chỉ ở trên sân khấu hội hẻ. Lúc đầu các cục cũng hơi ngạc nhiên, có cục quân bảo, sau lại đưa tính chống, tiếng đàn lạ lậm thế này vào. Nhưng khi nghe kỷ, thế em vẫn giữ được cái tình của quan họ, các cục là ủng hộ, tại lần siềm, mọi người bây giờ cũng còi mở hơn nhiều. Quân họ là tình người, tình đất, dù đi đâu khí cạnh người ta tụ hợp đông đảo, em lại nhớ về tiếng Hát sửa các liền anh viên chỉ phê mình.",
+  "segments": [
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 10.0,
+      "text": "Đó là điều em chân chọn nhất, nhưng nếu cứ giữ khứ khứ cách khát cũ, em rằng các bạn cùng trang lửa sẽ khó chấp nhận."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0002",
+      "start_seconds": 10.0,
+      "end_seconds": 14.0,
+      "text": "Em phố lại trên nền nhạc bầu phí để tạo cảm giác và ngưỡi, chia một chút."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0003",
+      "start_seconds": 14.0,
+      "end_seconds": 22.0,
+      "text": "Nhưng phần nguyên lấy, kỹ thuật vàng, ren, nền nãy thì em tuyệt đối dự đúng chuẩn mực của các cũ truyền lại."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0004",
+      "start_seconds": 22.0,
+      "end_seconds": 31.5,
+      "text": "Vâng, em muốn chứng linh rằng, quan họ có thể sống trong tay nghe, của người trẻ hàng ngày, chứ không chỉ ở trên sân khấu hội hẻ."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0005",
+      "start_seconds": 31.5,
+      "end_seconds": 37.72,
+      "text": "Lúc đầu các cục cũng hơi ngạc nhiên, có cục quân bảo, sau lại đưa tính chống, tiếng đàn lạ lậm thế này vào."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0006",
+      "start_seconds": 37.72,
+      "end_seconds": 45.8,
+      "text": "Nhưng khi nghe kỷ, thế em vẫn giữ được cái tình của quan họ, các cục là ủng hộ, tại lần siềm, mọi người bây giờ cũng còi mở hơn nhiều."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0007",
+      "start_seconds": 45.8,
+      "end_seconds": 53.8,
+      "text": "Quân họ là tình người, tình đất, dù đi đâu khí cạnh người ta tụ hợp đông đảo, em lại nhớ về tiếng Hát sửa các liền anh viên chỉ phê mình."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 2.919
+  }
+}

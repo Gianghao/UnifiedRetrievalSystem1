@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0010",
+  "source_file": "VV34-0010_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "f6a0881cada28f47afb016b96d155b6527f9032d2da964a30b8a78086fd6f0bc",
+  "original_source_sha256": "88afb13a08137771347cde5c747b3947b934875b6babccddd8f42973594f102e",
+  "condition": "C4",
+  "duration_seconds": 47.1725,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Việc nghĩ để em làm phải hơn. Ngoài hai ông bộ ra, chỉ có anh và em thôi. Em ít tuổi hơn anh. Em nhận việc được, anh làm việc khác. Còn hãy xem, em thanh nó sắp. Bạn tự dự kia. Cách sắp xếp ấy thì dù có trong nguyên cáo, mấy cọ đầu, lân trường còn đánh vỡ vào trong bát cũng chỉ vi xếp đến to dưới nhỏ. Những thử gạo này vừa dẻo, vừa thơm và ngon mà lại hợp tự tin của anh em mình. Ở Huỳnh có rất nhiều thức ăn tươi ngon, chiêu mất khoảng 1 tỷ và chiêu đề học. Cách làm mọn ấn của ba, cả khi sẽ được ăn ngón miếng mà lại không tổn tiên. Đặc biệt, có món cá bọng khó hố rắc tiếu ăn với cánh Rau tập trang ngon hơn đấy ạ",
+  "segments": [
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 16.0,
+      "text": "Việc nghĩ để em làm phải hơn. Ngoài hai ông bộ ra, chỉ có anh và em thôi. Em ít tuổi hơn anh. Em nhận việc được, anh làm việc khác. Còn hãy xem, em thanh nó sắp. Bạn tự dự kia."
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0002",
+      "start_seconds": 16.92,
+      "end_seconds": 25.54,
+      "text": "Cách sắp xếp ấy thì dù có trong nguyên cáo, mấy cọ đầu, lân trường còn đánh vỡ vào trong bát cũng chỉ vi xếp đến to dưới nhỏ."
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0003",
+      "start_seconds": 26.04,
+      "end_seconds": 30.58,
+      "text": "Những thử gạo này vừa dẻo, vừa thơm và ngon mà lại hợp tự tin của anh em mình."
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0004",
+      "start_seconds": 30.74,
+      "end_seconds": 35.26,
+      "text": "Ở Huỳnh có rất nhiều thức ăn tươi ngon, chiêu mất khoảng 1 tỷ và chiêu đề học."
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0005",
+      "start_seconds": 36.32,
+      "end_seconds": 40.7,
+      "text": "Cách làm mọn ấn của ba, cả khi sẽ được ăn ngón miếng mà lại không tổn tiên."
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0006",
+      "start_seconds": 40.7,
+      "end_seconds": 44.88,
+      "text": "Đặc biệt, có món cá bọng khó hố rắc tiếu ăn với cánh"
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0007",
+      "start_seconds": 44.88,
+      "end_seconds": 46.36,
+      "text": "Rau tập trang ngon hơn đấy ạ"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 6.945
+  }
+}

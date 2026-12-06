@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0379",
+  "source_file": "VV34-0379_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "8f2ec14deb4680e1079417728eca6fdab9b95ac21cbfbc9db0b337718ee43546",
+  "original_source_sha256": "c46d15343af6f849e5045b4e3354b1e90750a13bc97996bad9aaaab4967db40d",
+  "condition": "C3",
+  "duration_seconds": 76.115,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn Diêm hộ bên lở Bên bồi bên nhớ bên thương Tiếng túng trèo đêm xuân Với những câu tả đầy hình tượng như Đêm mùa lông ở bản phiên Ban dài thật dài như sợi chỉ Khâu tấm đệm bông lau Núi Hỏi xưa Xẹp xuống như gò ngực thiếu nữ 16 gầy gò và lo âu Đệm bông lau nẹp đỏ Làng nguyên thị thu trang Với những chuyện ngắn rất chữ tình Trẻ trung Hòa nhìn xính đang kể về ước mơ và dự định Của hai đứa ngày nào Trái tim hòa như được sở ấm bởi nụ cười ngập tràn Nắng xuân cột xính Anh khẽ vuốt, mấy sợi tóc Mai băng bay của cô Nhật cảnh hoa đào rơi trên vai cô",
+  "segments": [
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 29.98,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 31.36,
+      "text": "Diêm hộ bên lở"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0003",
+      "start_seconds": 31.36,
+      "end_seconds": 33.6,
+      "text": "Bên bồi bên nhớ bên thương"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0004",
+      "start_seconds": 33.6,
+      "end_seconds": 36.28,
+      "text": "Tiếng túng trèo đêm xuân"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0005",
+      "start_seconds": 36.28,
+      "end_seconds": 38.82,
+      "text": "Với những câu tả đầy hình tượng như"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0006",
+      "start_seconds": 38.82,
+      "end_seconds": 40.56,
+      "text": "Đêm mùa lông ở bản phiên"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0007",
+      "start_seconds": 40.56,
+      "end_seconds": 43.2,
+      "text": "Ban dài thật dài như sợi chỉ"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0008",
+      "start_seconds": 43.2,
+      "end_seconds": 45.24,
+      "text": "Khâu tấm đệm bông lau"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0009",
+      "start_seconds": 45.24,
+      "end_seconds": 46.82,
+      "text": "Núi"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0010",
+      "start_seconds": 46.82,
+      "end_seconds": 49.82,
+      "text": "Hỏi xưa"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0011",
+      "start_seconds": 49.82,
+      "end_seconds": 52.0,
+      "text": "Xẹp xuống như gò ngực thiếu nữ"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0012",
+      "start_seconds": 52.0,
+      "end_seconds": 53.88,
+      "text": "16 gầy gò và lo âu"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0013",
+      "start_seconds": 53.88,
+      "end_seconds": 56.3,
+      "text": "Đệm bông lau nẹp đỏ"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0014",
+      "start_seconds": 56.3,
+      "end_seconds": 58.04,
+      "text": "Làng nguyên thị thu trang"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0015",
+      "start_seconds": 58.04,
+      "end_seconds": 60.16,
+      "text": "Với những chuyện ngắn rất chữ tình"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0016",
+      "start_seconds": 60.16,
+      "end_seconds": 61.02,
+      "text": "Trẻ trung"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0017",
+      "start_seconds": 61.02,
+      "end_seconds": 63.78,
+      "text": "Hòa nhìn xính đang kể về ước mơ và dự định"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0018",
+      "start_seconds": 63.78,
+      "end_seconds": 64.82,
+      "text": "Của hai đứa ngày nào"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0019",
+      "start_seconds": 64.82,
+      "end_seconds": 67.84,
+      "text": "Trái tim hòa như được sở ấm bởi nụ cười ngập tràn"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0020",
+      "start_seconds": 67.84,
+      "end_seconds": 68.88,
+      "text": "Nắng xuân cột xính"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0021",
+      "start_seconds": 68.88,
+      "end_seconds": 71.04,
+      "text": "Anh khẽ vuốt, mấy sợi tóc"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0022",
+      "start_seconds": 71.04,
+      "end_seconds": 72.78,
+      "text": "Mai băng bay của cô"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0023",
+      "start_seconds": 72.78,
+      "end_seconds": 75.12,
+      "text": "Nhật cảnh hoa đào rơi trên vai cô"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 2.695
+  }
+}

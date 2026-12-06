@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0006",
+  "source_file": "VV34-0006_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "d7b6af45bb579275a87ac615dfc143ba3517b62617c3d43a80f297d20d632909",
+  "original_source_sha256": "7192889703bf501d5fc7706589db0d9b69b71bc9a334afb79d769f87f5f448f6",
+  "condition": "C1",
+  "duration_seconds": 48.8775,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "với sự đầu tư bài bản trong công tác bảo tồn và phát huy di sản làng cổ hùng lô đã trở thành buổi du lịch cộng đồng nổi tiếng thu hút hàng nghìn lượt khách trong và ngoài nước mỗi năm thưởng thức hát xoan tham quan và trải nghiệm nhiều hoạt động làm lịch trình không thể thiếu của mỗi đoàn khách khi trở về miền đất tổ đặc biệt khi dìm ô tô hùng lô. phương đang đến gần không khí làm cổ hành lô càng trở nên nhộn nhịp hơn bao giờ hết vẻ đẹp của kiến trúc cổ sự thân thiện của người dân cùng những giá trị văn hoá phi và đặc sắc đang chờ đón du khách thập phương về tham quan trải nghiệm.",
+  "segments": [
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "với sự đầu tư bài bản trong công tác bảo tồn và phát huy di sản làng cổ hùng lô đã trở thành buổi du lịch cộng đồng nổi tiếng thu hút hàng nghìn lượt khách trong và ngoài nước mỗi năm thưởng thức hát xoan tham quan và trải nghiệm nhiều hoạt động làm lịch trình không thể thiếu của mỗi đoàn khách khi trở về miền đất tổ đặc biệt khi dìm ô tô hùng lô."
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 30.06,
+      "text": "phương đang đến gần không khí làm cổ hành lô càng trở nên nhộn nhịp hơn bao giờ hết vẻ đẹp của kiến trúc cổ sự thân thiện của người dân cùng những giá trị văn hoá phi và đặc sắc đang chờ đón du khách thập phương về tham quan trải nghiệm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 4.113
+  }
+}

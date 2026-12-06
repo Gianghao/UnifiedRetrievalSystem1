@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0156",
+  "source_file": "VV34-0156_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "2f96a4de95f1bdbefa82039b981a05e63c932010d9083d5ee3187d21102d19c9",
+  "original_source_sha256": "a920021f3e6e432db65bb83eb469a42913e009aae0319c18d7bb407c35235d48",
+  "condition": "C5",
+  "duration_seconds": 61.38,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "ĐÂY LÀ BẢO TÀNG THẾ HỆ BA SỌC DÙNG TIỀN KIỂU ĐƯỜNG TRUYỀN THỤ MỘT NGƯỜI THỢ MỘC CƯỜNG CHÁY TỒI TÀN KHỐNG CHÂN THÒ MẮT KÍNH NGƯỜI ĐỌC XEM CHỈ ĐẬU TRONG VIẾT TẮT ƯỚT ĐỐN MỐC THỌ KHI HỌ CHO CHỦ PHÁP HÃY TÌM CHO NHÀ VỢ CHỒNG MŨ LE MỘT GIA ĐÌNH HỌ VỢ CHỒNG CHỈ CÓ MỘT BẠN NHỎ GẦM MỘT BẰNG CÁCH DÙNG MỘT CÁI TAI CUỐC MỘT SỐ ÍT MUỐI CÁI MÒN ĐÁ MỌT TRONG MÒ BÊN CẢ MỘT CÁ TRÍCH CẢ QUẦN ÁO BÊN DƯỚI LÒ CÁI VÓC LÒ CẰM",
+  "segments": [
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.6,
+      "text": "ĐÂY"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0002",
+      "start_seconds": 2.88,
+      "end_seconds": 9.12,
+      "text": "LÀ BẢO TÀNG THẾ HỆ BA SỌC DÙNG TIỀN KIỂU ĐƯỜNG TRUYỀN THỤ MỘT NGƯỜI"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0003",
+      "start_seconds": 10.0,
+      "end_seconds": 11.28,
+      "text": "THỢ MỘC CƯỜNG"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0004",
+      "start_seconds": 11.88,
+      "end_seconds": 12.48,
+      "text": "CHÁY"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0005",
+      "start_seconds": 13.48,
+      "end_seconds": 23.12,
+      "text": "TỒI TÀN KHỐNG CHÂN THÒ MẮT KÍNH NGƯỜI ĐỌC XEM CHỈ ĐẬU TRONG VIẾT TẮT ƯỚT ĐỐN MỐC THỌ KHI HỌ"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0006",
+      "start_seconds": 24.0,
+      "end_seconds": 26.6,
+      "text": "CHO CHỦ PHÁP HÃY TÌM CHO"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0007",
+      "start_seconds": 28.56,
+      "end_seconds": 32.8,
+      "text": "NHÀ VỢ CHỒNG MŨ LE MỘT GIA ĐÌNH"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0008",
+      "start_seconds": 33.56,
+      "end_seconds": 37.6,
+      "text": "HỌ VỢ CHỒNG CHỈ CÓ MỘT BẠN NHỎ"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0009",
+      "start_seconds": 38.16,
+      "end_seconds": 38.88,
+      "text": "GẦM"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0010",
+      "start_seconds": 39.76,
+      "end_seconds": 42.72,
+      "text": "MỘT BẰNG CÁCH DÙNG MỘT CÁI TAI"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0011",
+      "start_seconds": 43.2,
+      "end_seconds": 48.08,
+      "text": "CUỐC MỘT SỐ ÍT MUỐI CÁI MÒN ĐÁ MỌT TRONG MÒ"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0012",
+      "start_seconds": 48.64,
+      "end_seconds": 51.04,
+      "text": "BÊN CẢ MỘT CÁ TRÍCH CẢ"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0013",
+      "start_seconds": 52.2,
+      "end_seconds": 53.96,
+      "text": "QUẦN ÁO BÊN DƯỚI"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0014",
+      "start_seconds": 54.6,
+      "end_seconds": 55.24,
+      "text": "LÒ"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0015",
+      "start_seconds": 56.4,
+      "end_seconds": 58.48,
+      "text": "CÁI VÓC LÒ CẰM"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.529
+  }
+}

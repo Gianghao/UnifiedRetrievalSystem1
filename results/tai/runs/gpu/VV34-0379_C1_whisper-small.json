@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0379",
+  "source_file": "VV34-0379_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "c66a31c9f3576001e7100cad801b738bf2f2aa5371652a731d77dcb6b79181bb",
+  "original_source_sha256": "c46d15343af6f849e5045b4e3354b1e90750a13bc97996bad9aaaab4967db40d",
+  "condition": "C1",
+  "duration_seconds": 76.115,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "tuần có thể mạnh mạng thơ nên khi chuyển sang địa hạt văn xoay, câu chữ của anh cũng bay bỏng bay bỏng như những tử thơ mưa bụi phơi phới bay trên máy đầu trên táo mẹ nhưng không hề, gất đầu, gất áo, bôi thử tiếng mưa, riêng hai là riêng hay khói mỗi mước mẹ đi còn non, mật mầm nhó nhói giấy chân, nhìn giả thân lưng bay theo gió thổ Tùng cứ tưởng mẹ thật cả đôi dòng, riêng hộp bên lở, bên bồi bên nhớ bên thương, thiên thủng trèo đêm xuân với những câu tả để hình tượng như đêm mùa rông ở bạn phiên, ban dài thật dài như xây trì, khâu tấm đệm ông lau, núi, hỏi xưa, xẹp xuống như gò ngực thiếu nướng, 16 gầy gò vào lâu Âu, đẹp bông lâu, đẹp tỏ, làm niên thị thu trang với những chuyện ngắn rất trữ tình, trẻ chung. Hoa Nhìn Sính đang kể về ước mơ và dư định của 2 đứa ngày nào. Trẻ tim Hoa như được xếm bởi lượu cười ngập tràn áng xuân của Sính. Anh khẽ vuốt mới sẽ tóc mai băng bay của cô, nhật kẻng hoa đào dơi trên vai cô.",
+  "segments": [
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 9.0,
+      "text": "tuần có thể mạnh mạng thơ nên khi chuyển sang địa hạt văn xoay, câu chữ của anh cũng bay bỏng"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0002",
+      "start_seconds": 9.0,
+      "end_seconds": 13.0,
+      "text": "bay bỏng như những tử thơ mưa bụi phơi phới bay trên máy đầu"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0003",
+      "start_seconds": 13.0,
+      "end_seconds": 20.0,
+      "text": "trên táo mẹ nhưng không hề, gất đầu, gất áo, bôi thử tiếng mưa, riêng hai là riêng hay khói"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0004",
+      "start_seconds": 20.0,
+      "end_seconds": 27.0,
+      "text": "mỗi mước mẹ đi còn non, mật mầm nhó nhói giấy chân, nhìn giả thân lưng bay theo gió thổ"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0005",
+      "start_seconds": 27.0,
+      "end_seconds": 32.0,
+      "text": "Tùng cứ tưởng mẹ thật cả đôi dòng, riêng hộp bên lở,"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0006",
+      "start_seconds": 32.0,
+      "end_seconds": 37.0,
+      "text": "bên bồi bên nhớ bên thương, thiên thủng trèo đêm xuân"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0007",
+      "start_seconds": 37.0,
+      "end_seconds": 41.0,
+      "text": "với những câu tả để hình tượng như đêm mùa rông ở bạn phiên,"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0008",
+      "start_seconds": 41.0,
+      "end_seconds": 46.0,
+      "text": "ban dài thật dài như xây trì, khâu tấm đệm ông lau,"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0009",
+      "start_seconds": 46.0,
+      "end_seconds": 52.0,
+      "text": "núi, hỏi xưa, xẹp xuống như gò ngực thiếu nướng,"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0010",
+      "start_seconds": 52.0,
+      "end_seconds": 61.0,
+      "text": "16 gầy gò vào lâu Âu, đẹp bông lâu, đẹp tỏ, làm niên thị thu trang với những chuyện ngắn rất trữ tình, trẻ chung."
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0011",
+      "start_seconds": 61.0,
+      "end_seconds": 65.0,
+      "text": "Hoa Nhìn Sính đang kể về ước mơ và dư định của 2 đứa ngày nào."
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0012",
+      "start_seconds": 65.0,
+      "end_seconds": 69.0,
+      "text": "Trẻ tim Hoa như được xếm bởi lượu cười ngập tràn áng xuân của Sính."
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0013",
+      "start_seconds": 69.0,
+      "end_seconds": 76.0,
+      "text": "Anh khẽ vuốt mới sẽ tóc mai băng bay của cô, nhật kẻng hoa đào dơi trên vai cô."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.193
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0008",
+  "source_file": "VV34-0008_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "c5befffc9321db9f419ee96e3cf4b1bce9a65bcb61ec172e51a9ae725271afbd",
+  "original_source_sha256": "ad5488d657b29424c777825342f7421ad9d4bbf8a680d8c3e7bca41f967176dd",
+  "condition": "C1",
+  "duration_seconds": 62.005,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Mùa đông nhưng nền trời nhẹ nhõm, mặt mây mỗi lúc một mộng giật, nắng cũng không nên trải vào ấm mát, không hay bỏ ai, nhưng dường như cả thành phố đều biết niêm cơ Bắc Hồ nghỉ tại trường học của lữ sinh trong ngõ nghẹ, nên bà con kêu đến ngày mộng đông, khi Bắc Hồ bác xuống thì ngoài sân đã đông nghỉ, còn trong nhà, người ngồi chặt mấy hàng ghế, bác lần lần tiếp các đoàn hoàng gai, Khoảng yên rồi kiên an Đến đoạn chủ nhà phòng Người ân cần thăm các đoạn Về tình hình sản xuất Để giống dân dân Tức là công nhân Dân dân tự sông Hãy cách bạn thành công Đã có thay đổi gì nhiều chưa Công tác diện dọc đó Diện dọc rốt Ở địa phương cơ sở thế nào Rồi bác nói xưa qua Về chuyến bác Hỏi đoạn chính phủ ta đi thăm Và đàm phán với chính phủ Pháp Trong khi nói chuyện Bác luôn khẳng định Về sức mạnh đặc biệt dân tộc Các nhà mỗi người bởi do sức phản xuất, khẩn thiết kiệm, nâng cao cảnh giác trước mọi âm mộng kẻ thù.",
+  "segments": [
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 29.6,
+      "text": "Mùa đông nhưng nền trời nhẹ nhõm, mặt mây mỗi lúc một mộng giật, nắng cũng không nên trải vào ấm mát, không hay bỏ ai, nhưng dường như cả thành phố đều biết niêm cơ Bắc Hồ nghỉ tại trường học của lữ sinh trong ngõ nghẹ, nên bà con kêu đến ngày mộng đông, khi Bắc Hồ bác xuống thì ngoài sân đã đông nghỉ, còn trong nhà, người ngồi chặt mấy hàng ghế, bác lần lần tiếp các đoàn hoàng gai,"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0002",
+      "start_seconds": 29.6,
+      "end_seconds": 30.88,
+      "text": "Khoảng yên rồi kiên an"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0003",
+      "start_seconds": 30.88,
+      "end_seconds": 32.98,
+      "text": "Đến đoạn chủ nhà phòng"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0004",
+      "start_seconds": 32.98,
+      "end_seconds": 34.98,
+      "text": "Người ân cần thăm các đoạn"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0005",
+      "start_seconds": 34.98,
+      "end_seconds": 36.02,
+      "text": "Về tình hình sản xuất"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0006",
+      "start_seconds": 36.02,
+      "end_seconds": 37.28,
+      "text": "Để giống dân dân"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0007",
+      "start_seconds": 37.28,
+      "end_seconds": 38.38,
+      "text": "Tức là công nhân"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0008",
+      "start_seconds": 38.38,
+      "end_seconds": 39.5,
+      "text": "Dân dân tự sông"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0009",
+      "start_seconds": 39.5,
+      "end_seconds": 40.5,
+      "text": "Hãy cách bạn thành công"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0010",
+      "start_seconds": 40.5,
+      "end_seconds": 42.06,
+      "text": "Đã có thay đổi gì nhiều chưa"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0011",
+      "start_seconds": 42.06,
+      "end_seconds": 43.84,
+      "text": "Công tác diện dọc đó"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0012",
+      "start_seconds": 43.84,
+      "end_seconds": 44.46,
+      "text": "Diện dọc rốt"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0013",
+      "start_seconds": 44.46,
+      "end_seconds": 45.76,
+      "text": "Ở địa phương cơ sở thế nào"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0014",
+      "start_seconds": 45.76,
+      "end_seconds": 47.36,
+      "text": "Rồi bác nói xưa qua"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0015",
+      "start_seconds": 47.36,
+      "end_seconds": 47.96,
+      "text": "Về chuyến bác"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0016",
+      "start_seconds": 47.96,
+      "end_seconds": 49.28,
+      "text": "Hỏi đoạn chính phủ ta đi thăm"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0017",
+      "start_seconds": 49.28,
+      "end_seconds": 50.96,
+      "text": "Và đàm phán với chính phủ Pháp"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0018",
+      "start_seconds": 50.96,
+      "end_seconds": 52.14,
+      "text": "Trong khi nói chuyện"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0019",
+      "start_seconds": 52.14,
+      "end_seconds": 53.46,
+      "text": "Bác luôn khẳng định"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0020",
+      "start_seconds": 53.46,
+      "end_seconds": 54.74,
+      "text": "Về sức mạnh đặc biệt dân tộc"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0021",
+      "start_seconds": 54.74,
+      "end_seconds": 55.88,
+      "text": "Các nhà mỗi người"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0022",
+      "start_seconds": 55.88,
+      "end_seconds": 59.8,
+      "text": "bởi do sức phản xuất, khẩn thiết kiệm, nâng cao cảnh giác trước mọi âm mộng kẻ thù."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 9.634
+  }
+}

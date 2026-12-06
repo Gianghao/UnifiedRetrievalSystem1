@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0002",
+  "source_file": "VV34-0002_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "113c27603a1dead73dbd5f8a30c9b63d0755822b3e9846c4723ad82f9d7be9f8",
+  "original_source_sha256": "1c69183b38ec0f394c0890955aa1a9a4b940ea476947a78bba004b5651b90758",
+  "condition": "C5",
+  "duration_seconds": 53.52,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Nhiếm sĩ tiền, Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ ti Sau khi đó, Thạch sĩ Văn Dương Hành xinh lạc 1.900 cung lạc, tuyệt vạc, phú yên, và một trong những họa xỉa trai năng phổ kế hoạch và châu đá. Và đã sáng tác hơn 2.000 phần, thuộc chiếc hơn 100.000 năm, chỉ có tánh nhân hạt nhiệm vụ ra, và có trang lực 1.6 bọt hành thật phục ra chính phía dưới sử dụng.",
+  "segments": [
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "Nhiếm sĩ tiền, Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ tiền. Nhiếm sĩ ti"
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 42.0,
+      "text": "Sau khi đó, Thạch sĩ Văn Dương Hành xinh lạc 1.900 cung lạc, tuyệt vạc, phú yên, và một trong những họa xỉa trai năng phổ kế hoạch và châu đá."
+    },
+    {
+      "source_id": "VV34-0002",
+      "segment_id": "VV34-0002:segment:0003",
+      "start_seconds": 42.0,
+      "end_seconds": 53.0,
+      "text": "Và đã sáng tác hơn 2.000 phần, thuộc chiếc hơn 100.000 năm, chỉ có tánh nhân hạt nhiệm vụ ra, và có trang lực 1.6 bọt hành thật phục ra chính phía dưới sử dụng."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.934
+  }
+}

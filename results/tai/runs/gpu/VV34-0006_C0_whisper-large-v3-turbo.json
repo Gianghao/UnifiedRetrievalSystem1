@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0006",
+  "source_file": "VV34-0006_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "99e1593797bf3a412257a982b056283d791ad81929bd764b0db9574a9416c30d",
+  "original_source_sha256": "7192889703bf501d5fc7706589db0d9b69b71bc9a334afb79d769f87f5f448f6",
+  "condition": "C0",
+  "duration_seconds": 48.8775,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Với sự đầu tư bài bản trong công tác bảo tồn và phát huy di sản Làng Cổ Hùng Lô đã trở thành điểm du lịch cộng đồng nổi tiếng Thu hút hàng nghìn lực khách trong và ngoài nước mỗi năm Thưởng thức hát soan, tham quan và trải nghiệm nhiều hoạt động ở làm nghề Đã trở thành một lịch trình không thể thiếu của mỗi đoàn khách khi trở về miền đất tổ Đặc biệt khi dịp số tổ Hồng Vương đang đến gần Không khí làng cổ Hồng Lô càng trở nên nhộn nhịp hơn bao giờ hết Vẽ đẹp của kiến trúc cổ, sự thân thiện của người dân Cùng những giá trị văn hóa phi vật thể đặc sắc Đang trở đến du khách thập phương về tham quan, trải nghiệm",
+  "segments": [
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 6.66,
+      "text": "Với sự đầu tư bài bản trong công tác bảo tồn và phát huy di sản"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0002",
+      "start_seconds": 6.66,
+      "end_seconds": 12.68,
+      "text": "Làng Cổ Hùng Lô đã trở thành điểm du lịch cộng đồng nổi tiếng"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0003",
+      "start_seconds": 12.68,
+      "end_seconds": 15.92,
+      "text": "Thu hút hàng nghìn lực khách trong và ngoài nước mỗi năm"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0004",
+      "start_seconds": 17.92,
+      "end_seconds": 22.94,
+      "text": "Thưởng thức hát soan, tham quan và trải nghiệm nhiều hoạt động ở làm nghề"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0005",
+      "start_seconds": 22.94,
+      "end_seconds": 27.58,
+      "text": "Đã trở thành một lịch trình không thể thiếu của mỗi đoàn khách khi trở về miền đất tổ"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0006",
+      "start_seconds": 27.58,
+      "end_seconds": 30.84,
+      "text": "Đặc biệt khi dịp số tổ Hồng Vương đang đến gần"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0007",
+      "start_seconds": 30.84,
+      "end_seconds": 36.64,
+      "text": "Không khí làng cổ Hồng Lô càng trở nên nhộn nhịp hơn bao giờ hết"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0008",
+      "start_seconds": 36.64,
+      "end_seconds": 41.02,
+      "text": "Vẽ đẹp của kiến trúc cổ, sự thân thiện của người dân"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0009",
+      "start_seconds": 41.02,
+      "end_seconds": 43.86,
+      "text": "Cùng những giá trị văn hóa phi vật thể đặc sắc"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0010",
+      "start_seconds": 43.86,
+      "end_seconds": 47.3,
+      "text": "Đang trở đến du khách thập phương về tham quan, trải nghiệm"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 1.871
+  }
+}

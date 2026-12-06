@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0156",
+  "source_file": "VV34-0156_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "a492a13f8e69273d240c1616ea3a2a4736b94e8ca119afb873c03d75957e7226",
+  "original_source_sha256": "a920021f3e6e432db65bb83eb469a42913e009aae0319c18d7bb407c35235d48",
+  "condition": "C3",
+  "duration_seconds": 61.38,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Đây là bảng tàng giúp cho thế hệ bản đọc được hiểu được truyền thống của những người thợ mọc nguyên cường. Không biết thật thế, nhà tội tàn của nông dân thời phong tiến, người đọc xem chỉ lậu trong tiểu thuyết tắt tiền của quốc tố, muốn giúp được cuộc đời tựa bỏ khi họ làm cho chủ pháp hay tự tìm chọn phục vọng. Đây là giam nhà vợ chồng chỉ dữ le. Một gia đình vô mò. Vợ chồng chỉ có một phạt ỏ mèo, gầm phạt, có một phạt một cái bấu, một cái vai, một cái cuốc, một cái sổ bát, một ít muối, một cái hòm đã mọt trong hòm, một bên đựng gạo, cá trình, và mặt tôm, một bên đựng quần áo. Bên dưới, một cái xúc lò, một cái thang, một cái móc lò, một cái cặp, nhà rất nhiều vũi, đẹp, tạm, tách dụng.",
+  "segments": [
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 10.96,
+      "text": "Đây là bảng tàng giúp cho thế hệ bản đọc được hiểu được truyền thống của những người thợ mọc nguyên cường."
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0002",
+      "start_seconds": 10.96,
+      "end_seconds": 26.8,
+      "text": "Không biết thật thế, nhà tội tàn của nông dân thời phong tiến, người đọc xem chỉ lậu trong tiểu thuyết tắt tiền của quốc tố, muốn giúp được cuộc đời tựa bỏ khi họ làm cho chủ pháp hay tự tìm chọn phục vọng."
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0003",
+      "start_seconds": 26.8,
+      "end_seconds": 52.7,
+      "text": "Đây là giam nhà vợ chồng chỉ dữ le. Một gia đình vô mò. Vợ chồng chỉ có một phạt ỏ mèo, gầm phạt, có một phạt một cái bấu, một cái vai, một cái cuốc, một cái sổ bát, một ít muối, một cái hòm đã mọt trong hòm, một bên đựng gạo, cá trình, và mặt tôm, một bên đựng quần áo."
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0004",
+      "start_seconds": 52.7,
+      "end_seconds": 61.02,
+      "text": "Bên dưới, một cái xúc lò, một cái thang, một cái móc lò, một cái cặp, nhà rất nhiều vũi, đẹp, tạm, tách dụng."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 7.483
+  }
+}

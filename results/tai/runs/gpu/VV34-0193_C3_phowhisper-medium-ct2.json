@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0193",
+  "source_file": "VV34-0193_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "ae5e24e8ba5d2218ec32a008ce850a00516a327c6e00d67a6f5c42ba34ddb751",
+  "original_source_sha256": "362602036e4852b8c1082e469ad0544dfa21b10c78be5d1d877b881315f9ea56",
+  "condition": "C3",
+  "duration_seconds": 73.94,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "lại nói những con cuốc chết vì tình người ta bảo xương của nó làm bùa yếu rất nghiêm đổ lên thành than nhúng một tý vào nước cho đối tượng cuống thế là cứ theo không ông bố quyết cứu vớt cái cung thê cho câu cá bằng con đường buồn mê thuộc lúc này tối nào ông cũng lần mò đi nghe cuốc kêu mặt mùi nhét. nhớ nhác như người đã hoá dỡ thế rồi chưa tìm thấy con quốc tử vì tình thế chính ông đã thử ông chết nhẹ như đùa đêm nằm ngủ thế rồi ông không dậy nữa từ đấy ra cảnh xa sút cậu cả dùng cái sức cơ bắp của mình đi làm thuê làm mượn kiếm ăn làm như trâu nhưng chẳng biết mà cả vòi vĩnh vì thế ai có việc gì cũng mượn cậu. ai cũng có quyền đùa bớn câu ngay cả cái tên quyền đẹp đẽ của cô người ta cũng biến báo thành quyền cầu quyền anh quyền và bây giờ sẽ bỗng là lào quyền.",
+  "segments": [
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "lại nói những con cuốc chết vì tình người ta bảo xương của nó làm bùa yếu rất nghiêm đổ lên thành than nhúng một tý vào nước cho đối tượng cuống thế là cứ theo không ông bố quyết cứu vớt cái cung thê cho câu cá bằng con đường buồn mê thuộc lúc này tối nào ông cũng lần mò đi nghe cuốc kêu mặt mùi nhét."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "nhớ nhác như người đã hoá dỡ thế rồi chưa tìm thấy con quốc tử vì tình thế chính ông đã thử ông chết nhẹ như đùa đêm nằm ngủ thế rồi ông không dậy nữa từ đấy ra cảnh xa sút cậu cả dùng cái sức cơ bắp của mình đi làm thuê làm mượn kiếm ăn làm như trâu nhưng chẳng biết mà cả vòi vĩnh vì thế ai có việc gì cũng mượn cậu."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 73.94,
+      "text": "ai cũng có quyền đùa bớn câu ngay cả cái tên quyền đẹp đẽ của cô người ta cũng biến báo thành quyền cầu quyền anh quyền và bây giờ sẽ bỗng là lào quyền."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 7.365
+  }
+}

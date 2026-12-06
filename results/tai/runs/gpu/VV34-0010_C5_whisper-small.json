@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0010",
+  "source_file": "VV34-0010_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "140f01cce0506531b1aa7ee6564782f24ada65930a9213b051d612a2b79b3da8",
+  "original_source_sha256": "88afb13a08137771347cde5c747b3947b934875b6babccddd8f42973594f102e",
+  "condition": "C5",
+  "duration_seconds": 47.1725,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Vì vậy em phải hướng ngoài hai ông bộ ra thì có anh và em thủ. Em íp tuổi hơn anh của em nhân việt lực. Anh là người khác. Và anh em em hai ông bảo sức, bạn tự dự kia. Bách các sẽ phải thi dô cỏ trong mềm cao để em có đồ lên trước. Còn anh bảo sức cũng thì mới xác đến có dự nhỏ. Những tự ra ngày vừa gì ông vừa thống, Mà là hợp tử tên của ảnh em mình có rất nhiều giấc ảnh tôi nói, chiều mất các áp tỷ và chiều đề hộp cách làm của mọi ảnh của ba. Cả thí sẽ được ảnh ngón mêu, mà là không tử tên mà biết, có món chả bộng khó, phố, rắc tiêu ảnh và cánh rất cho tập tăng ngọt nha.",
+  "segments": [
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 7.0,
+      "text": "Vì vậy em phải hướng ngoài hai ông bộ ra thì có anh và em thủ."
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0002",
+      "start_seconds": 7.0,
+      "end_seconds": 10.0,
+      "text": "Em íp tuổi hơn anh của em nhân việt lực."
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0003",
+      "start_seconds": 10.0,
+      "end_seconds": 11.0,
+      "text": "Anh là người khác."
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0004",
+      "start_seconds": 11.0,
+      "end_seconds": 16.0,
+      "text": "Và anh em em hai ông bảo sức, bạn tự dự kia."
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0005",
+      "start_seconds": 16.0,
+      "end_seconds": 20.0,
+      "text": "Bách các sẽ phải thi dô cỏ trong mềm cao"
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0006",
+      "start_seconds": 20.0,
+      "end_seconds": 22.0,
+      "text": "để em có đồ lên trước."
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0007",
+      "start_seconds": 22.0,
+      "end_seconds": 26.0,
+      "text": "Còn anh bảo sức cũng thì mới xác đến có dự nhỏ."
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0008",
+      "start_seconds": 26.0,
+      "end_seconds": 28.0,
+      "text": "Những tự ra ngày vừa gì ông vừa thống,"
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0009",
+      "start_seconds": 28.0,
+      "end_seconds": 46.0,
+      "text": "Mà là hợp tử tên của ảnh em mình có rất nhiều giấc ảnh tôi nói, chiều mất các áp tỷ và chiều đề hộp cách làm của mọi ảnh của ba. Cả thí sẽ được ảnh ngón mêu, mà là không tử tên mà biết, có món chả bộng khó, phố, rắc tiêu ảnh và cánh rất cho tập tăng ngọt nha."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.362
+  }
+}

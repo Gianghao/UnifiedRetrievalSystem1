@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0017",
+  "source_file": "VV34-0017_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "6bc2a0aaaf5513bd082b70c3e76d651b07f7883c90c1b1b6b6baf3effbe92622",
+  "original_source_sha256": "c0cc6b53d1f566499f6129edd1863e9909202936c8bfc27c032125fe5cc0e485",
+  "condition": "C2",
+  "duration_seconds": 70.0625,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Mùa xuân năm 1789, Vua Quang Trung đại gia Quân Thanh, Lê Chiến Thống lại triệu kêu Quân Thanh định tính kế phục quốc tiếp, giúp Trần Trần Trang trả lợi lãi lật trốn trong dân dân. Vua Quang Trung cử môi thời nhậm, nhiều lần đến mời ông giảng hữu, vì lòng kiên trọng cự kiệp tỏ rõ một lòng chung với nhà Lê qua khu vực đối. Ngày sau, đơn mộ sơ tay chở giúp bình sĩ đều lê vũ học trần. Trong thời gian lánh ngạc này, ông Trần Thanh Áng đã gặp Nguyễn Gia Tiểu, một cựu thần nhà lê cũng kê huyết cựu tuyệt, làng văn của Tây Sơn. Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn",
+  "segments": [
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 12.52,
+      "text": "Mùa xuân năm 1789, Vua Quang Trung đại gia Quân Thanh, Lê Chiến Thống lại triệu kêu Quân Thanh định tính kế phục quốc tiếp, giúp Trần Trần Trang trả lợi lãi lật trốn trong dân dân."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0002",
+      "start_seconds": 12.96,
+      "end_seconds": 22.08,
+      "text": "Vua Quang Trung cử môi thời nhậm, nhiều lần đến mời ông giảng hữu, vì lòng kiên trọng cự kiệp tỏ rõ một lòng chung với nhà Lê qua khu vực đối."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0003",
+      "start_seconds": 22.08,
+      "end_seconds": 36.08,
+      "text": "Ngày sau, đơn mộ sơ tay chở giúp bình sĩ đều lê vũ học trần. Trong thời gian lánh ngạc này, ông Trần Thanh Áng đã gặp Nguyễn Gia Tiểu, một cựu thần nhà lê cũng kê huyết cựu tuyệt, làng văn của Tây Sơn."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0004",
+      "start_seconds": 36.08,
+      "end_seconds": 66.06,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0005",
+      "start_seconds": 66.08,
+      "end_seconds": 69.02,
+      "text": "Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 8.141
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0066",
+  "source_file": "VV34-0066_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "c739ba1c9cdb1a8c952da4202509a83ac4f18798227d66491b39f59131d38bd4",
+  "original_source_sha256": "f1fb183ee24af85e1dc9a7c49e487fe0aa6d4f8699e28959e29f606161829376",
+  "condition": "C4",
+  "duration_seconds": 53.1,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Chúng tôi bắt đầu tìm được cả bản phân hữu cơ và ấp của những cưới nhỏng tòa của Israel, nắng mỉ trung, trái thịt ra, nếu không có cơn mạng sẽ không chịu nổi. Nhưng cái quan trọng nhất là niềm tin, ra bản nhau về sự làm được thì mình cũng làm được dân nghệ mình vốn chịu thương chịu khó mè, đó là niềm tự hào của cả vùng hiện tại chạy đang việc làm cho hơn 200 đồng địa phương, Chủ hiệu đã bà con dân tộc chỗ số, từ chỗ không biết chữ, giờ bà con đã biết lùng địa thoại thông minh để theo dõi lịch chăm sóc cây, cho là không chỉ làm ký tế, mà còn muốn thay đổi tươi duy, là mình cho bà con đừng sợ cực, đất nghệ bao giờ ưu đãi ai một cách dễ dàng, nhưng nếu bạn đủ chỉ, đất sẽ không phụ công người. Đừng hỏi là cơ hội ở mô, cơ hội nằm ngay dưới bàn chân trong khối óc của mình mà thôi.",
+  "segments": [
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 5.92,
+      "text": "Chúng tôi bắt đầu tìm được cả bản phân hữu cơ và ấp"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0002",
+      "start_seconds": 5.92,
+      "end_seconds": 13.44,
+      "text": "của những cưới nhỏng tòa của Israel, nắng mỉ trung, trái thịt ra, nếu không có cơn mạng sẽ không chịu nổi."
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0003",
+      "start_seconds": 13.44,
+      "end_seconds": 18.4,
+      "text": "Nhưng cái quan trọng nhất là niềm tin, ra bản nhau về sự làm được thì mình cũng làm được"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0004",
+      "start_seconds": 18.4,
+      "end_seconds": 22.64,
+      "text": "dân nghệ mình vốn chịu thương chịu khó mè, đó là niềm tự hào của cả vùng"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0005",
+      "start_seconds": 22.64,
+      "end_seconds": 26.52,
+      "text": "hiện tại chạy đang việc làm cho hơn 200 đồng địa phương,"
+    },
+    {
+      "source_id": "VV34-0066",
+      "segment_id": "VV34-0066:segment:0006",
+      "start_seconds": 26.52,
+      "end_seconds": 52.02,
+      "text": "Chủ hiệu đã bà con dân tộc chỗ số, từ chỗ không biết chữ, giờ bà con đã biết lùng địa thoại thông minh để theo dõi lịch chăm sóc cây, cho là không chỉ làm ký tế, mà còn muốn thay đổi tươi duy, là mình cho bà con đừng sợ cực, đất nghệ bao giờ ưu đãi ai một cách dễ dàng, nhưng nếu bạn đủ chỉ, đất sẽ không phụ công người. Đừng hỏi là cơ hội ở mô, cơ hội nằm ngay dưới bàn chân trong khối óc của mình mà thôi."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.305
+  }
+}

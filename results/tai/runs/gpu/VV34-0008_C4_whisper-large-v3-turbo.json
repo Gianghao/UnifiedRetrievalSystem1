@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0008",
+  "source_file": "VV34-0008_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "e50c1e58cf54e6bc497e35a866cee38e4b80665ce913e47c7203c448dbe54b24",
+  "original_source_sha256": "ad5488d657b29424c777825342f7421ad9d4bbf8a680d8c3e7bca41f967176dd",
+  "condition": "C4",
+  "duration_seconds": 62.005,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Mùa đông nhưng nền trời nhẹ nhõm, mà mỗi lúc một bọng giận, nắng cũng không nên chạy vào ấm mát, không hay bỏ ai. Nhưng dường như cả thành phố đều biết đêm cấp của nghỉ tại trường học của lữ sinh chó nghẹ. Nên bà con kéo đến ngày mục đông, khi bác bác xuống thì ngoài sân đã đung, còn trong nhà, người hồi chật mấy hạng ghế, bác lần lần tiếp các đoàn hoàn cai, quảng yên rồi kiến tranh, đến đoàn chủ nhà hàng phòng, người ân gần thăm các đoàn về tình hình sản xuất, để giấu nhân dân, nhất là công nhân, nông dân, tưởng sau ngày cách bạc thành công đã có thay đổi gì nhiều chưa, tác diện dọc dốt ở địa phương cơ sở thế nào. Rồi bằng nói xưa qua về bác và đoàn chính phủ ta đi thăm, đàm phán với chính phủ Pháp. Một khi nói chuyện, bác luôn khẳng định về sức mạnh đẩn các dân học, nhắc nhở mọi người ra sức sản xuất, thực hành thiết kiệm, nâng cao cảnh giác trước âm mưu của kẻ thù.",
+  "segments": [
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 18.0,
+      "text": "Mùa đông nhưng nền trời nhẹ nhõm, mà mỗi lúc một bọng giận, nắng cũng không nên chạy vào ấm mát, không hay bỏ ai. Nhưng dường như cả thành phố đều biết đêm cấp của nghỉ tại trường học của lữ sinh chó nghẹ."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0002",
+      "start_seconds": 18.0,
+      "end_seconds": 46.0,
+      "text": "Nên bà con kéo đến ngày mục đông, khi bác bác xuống thì ngoài sân đã đung, còn trong nhà, người hồi chật mấy hạng ghế, bác lần lần tiếp các đoàn hoàn cai, quảng yên rồi kiến tranh, đến đoàn chủ nhà hàng phòng, người ân gần thăm các đoàn về tình hình sản xuất, để giấu nhân dân, nhất là công nhân, nông dân, tưởng sau ngày cách bạc thành công đã có thay đổi gì nhiều chưa, tác diện dọc dốt ở địa phương cơ sở thế nào."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0003",
+      "start_seconds": 46.0,
+      "end_seconds": 51.0,
+      "text": "Rồi bằng nói xưa qua về bác và đoàn chính phủ ta đi thăm, đàm phán với chính phủ Pháp."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0004",
+      "start_seconds": 51.0,
+      "end_seconds": 62.0,
+      "text": "Một khi nói chuyện, bác luôn khẳng định về sức mạnh đẩn các dân học, nhắc nhở mọi người ra sức sản xuất, thực hành thiết kiệm, nâng cao cảnh giác trước âm mưu của kẻ thù."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 2.993
+  }
+}

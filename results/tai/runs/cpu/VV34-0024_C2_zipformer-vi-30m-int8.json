@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0024",
+  "source_file": "VV34-0024_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "8340f2bf27729e5de2ff7bd7d434aef532862908ce1d89c21cf0539ccf8a951f",
+  "original_source_sha256": "db8cd1548de326ed90b7253cb93b85c4d8064385aaae5bf1a01603398e14e440",
+  "condition": "C2",
+  "duration_seconds": 50.4,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "TIÊM CHÍ ANH CÒN CÓ KHOẢNG THỜI GIAN NGHỈ NGƠI SAU TRẬN ĐẮNG NÀY NHẤT LÀ LO CHUYỆN VỢ CON ĐI EM Ạ ĐỪNG KÉN CHỌN LÀM GÌ CHO TRƯỜNG RỒI MẸ LO CHO EM LẮM CỨ MỖI LẦN NHỔ XUỐNG BẬN RỒI MẸ LẠI TRƯỚT DÀI CHẾT CHỬA ANH TỪNG ĐAU KHỔ VỚI TÌNH VẬY MÀ ANH LẠI MUỐN TÔI YÊN ỔN SAO ANH EM CÓ ĐÔI NHÓC THẮP HƯƠNG CHO MẸ THẤY LÀ MỘT LẦN CHƯA ANH CHỨA CHO MÌNH SỰ CHỐI BỎ VÀ SẼ CHẤP NHẬN ĐẾN ĐAU LÒNG ANH VIẾT THƯ CHO TÔI THẬT DÀI TÔI NÀO TIN ANH NHẬN ĐƯỢC LÁ THƯ DÀNH CỤM NHƯ VẬY THỜI ĐÓ NGƯỜI TA CÓ NGHĨ CÓ TÌNH ANH LẠI BỎ TRONG NHỮNG KHÁT KHAO CHÁY THƯ CỦA MỘT BÍT ANH BẢO CHÚ CHỜ MÁCH ĐƯỢC NGHỈ MÌNH MỘT VÀI NGÀY ĐỂ KHỦNG BỐ CHO ANH EM VỀ QUÊ SÂU ANH LIỀN ĐI TÌM CHỊ TÂM TRỜI BUỒN CÓ MẮT NÊN BẮT ANH THAM GIA MỖI PHÚT CHỊ TÂM",
+  "segments": [
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.6,
+      "text": "TIÊM"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0002",
+      "start_seconds": 1.64,
+      "end_seconds": 16.84,
+      "text": "CHÍ ANH CÒN CÓ KHOẢNG THỜI GIAN NGHỈ NGƠI SAU TRẬN ĐẮNG NÀY NHẤT LÀ LO CHUYỆN VỢ CON ĐI EM Ạ ĐỪNG KÉN CHỌN LÀM GÌ CHO TRƯỜNG RỒI MẸ LO CHO EM LẮM CỨ MỖI LẦN NHỔ XUỐNG BẬN RỒI MẸ LẠI TRƯỚT DÀI CHẾT CHỬA ANH TỪNG ĐAU"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0003",
+      "start_seconds": 16.84,
+      "end_seconds": 20.2,
+      "text": "KHỔ VỚI TÌNH VẬY MÀ ANH LẠI MUỐN TÔI YÊN ỔN SAO"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0004",
+      "start_seconds": 20.8,
+      "end_seconds": 29.68,
+      "text": "ANH EM CÓ ĐÔI NHÓC THẮP HƯƠNG CHO MẸ THẤY LÀ MỘT LẦN CHƯA ANH CHỨA CHO MÌNH SỰ CHỐI BỎ VÀ SẼ CHẤP NHẬN ĐẾN ĐAU LÒNG ANH VIẾT THƯ CHO TÔI THẬT DÀI"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0005",
+      "start_seconds": 30.12,
+      "end_seconds": 45.24,
+      "text": "TÔI NÀO TIN ANH NHẬN ĐƯỢC LÁ THƯ DÀNH CỤM NHƯ VẬY THỜI ĐÓ NGƯỜI TA CÓ NGHĨ CÓ TÌNH ANH LẠI BỎ TRONG NHỮNG KHÁT KHAO CHÁY THƯ CỦA MỘT BÍT ANH BẢO CHÚ CHỜ MÁCH ĐƯỢC NGHỈ MÌNH MỘT VÀI NGÀY ĐỂ KHỦNG BỐ CHO ANH EM VỀ QUÊ SÂU ANH LIỀN ĐI TÌM"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0006",
+      "start_seconds": 45.24,
+      "end_seconds": 50.04,
+      "text": "CHỊ TÂM TRỜI BUỒN CÓ MẮT NÊN BẮT ANH THAM GIA MỖI PHÚT CHỊ TÂM"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.597
+  }
+}

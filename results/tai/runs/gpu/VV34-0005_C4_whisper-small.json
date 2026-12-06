@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0005",
+  "source_file": "VV34-0005_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "09b6e174d95e3c7094753b5eb3b272979fb3d37c641b5ebfa746714ae9fc074f",
+  "original_source_sha256": "48afb42e4c8003721e48572a05da8f6d90acca61ad299787a3da9e4c79c26109",
+  "condition": "C4",
+  "duration_seconds": 61.2,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Các hưởng trong cuộc thi vẽ tránh môi nhà mơ ước trong 2026 chủ đề nụi xanh ảnh vúc của học xuyên tường tiểu học buộc quốc khái thật sự đà dạng về màu sập và hình thức thể hiện Còn em có vẽ giản dịn chỉ một nối cơ mẹ nào gợi lên giữa mạng hạnh phúc của gia đình Còn em có khắc hoạ ròng sông tốt lịch tại trường Nước trong sáng 20 bờ giờ 4 cây, nhưng một mơ ước về một trường sẹp Nhưng nó vẽ hồn nhìn là phản ảnh khắc vọng, chân thành của trẻ cơ về một đốt tị xanh, an toàn và ảnh phúc, hiểu trường, hiểu trường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường Mà còn có phần trả dụng, các em tình yêu chờ lâu và quay hợp.",
+  "segments": [
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 5.24,
+      "text": "Các hưởng trong cuộc thi vẽ tránh môi nhà mơ ước trong 2026"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0002",
+      "start_seconds": 5.24,
+      "end_seconds": 12.52,
+      "text": "chủ đề nụi xanh ảnh vúc của học xuyên tường tiểu học buộc quốc khái thật sự đà dạng về màu sập và hình thức thể hiện"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0003",
+      "start_seconds": 12.52,
+      "end_seconds": 19.02,
+      "text": "Còn em có vẽ giản dịn chỉ một nối cơ mẹ nào gợi lên giữa mạng hạnh phúc của gia đình"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0004",
+      "start_seconds": 19.02,
+      "end_seconds": 22.02,
+      "text": "Còn em có khắc hoạ ròng sông tốt lịch tại trường"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0005",
+      "start_seconds": 22.02,
+      "end_seconds": 26.52,
+      "text": "Nước trong sáng 20 bờ giờ 4 cây, nhưng một mơ ước về một trường sẹp"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0006",
+      "start_seconds": 26.52,
+      "end_seconds": 56.52,
+      "text": "Nhưng nó vẽ hồn nhìn là phản ảnh khắc vọng, chân thành của trẻ cơ về một đốt tị xanh, an toàn và ảnh phúc, hiểu trường, hiểu trường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường, hiểu thường"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0007",
+      "start_seconds": 56.52,
+      "end_seconds": 60.52,
+      "text": "Mà còn có phần trả dụng, các em tình yêu chờ lâu và quay hợp."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 5.0
+  }
+}

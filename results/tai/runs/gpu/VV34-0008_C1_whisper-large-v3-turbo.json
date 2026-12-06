@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0008",
+  "source_file": "VV34-0008_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "c5befffc9321db9f419ee96e3cf4b1bce9a65bcb61ec172e51a9ae725271afbd",
+  "original_source_sha256": "ad5488d657b29424c777825342f7421ad9d4bbf8a680d8c3e7bca41f967176dd",
+  "condition": "C1",
+  "duration_seconds": 62.005,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Mùa đông nhưng nền trời nhẹ nhõm, mặt bay mỗi lúc một mộng giật, nắng cũng không nên chạy vào ấm mát, không hay bỏ ai. Nhưng dường như cả thành phố đều biết đêm qua bác Hồ nghỉ tại trường học của lữ sinh trong mẫu nghệ, nên bà con cho đến ngày mùa đông. Khi bác xuống thì ngoài sân đã đông nghỉ, còn trong nhà, người ngồi chặt mấy hạng ghế, bác lần lần tiếp các đoạn hoàng gai, quảng yên, rồi kiên an, đến đoạn chủ nhà, phòng, người ân gận thăm các đoạn về tình hình sản xuất, về dấu nhân dân, tức là công nhân, nông dân tự xong hãy cách bạc thành công đã có thay đổi gì nhiều chưa? Công tác hiện dọc đó, hiện dọc rốt ở địa phương cơ sở thế nào? Người bác nói xưa qua về chuyến bác và đoàn chính phủ ta đi thăm và đàm phán với chính phủ Pháp Trong khi nói chuyện, bác luôn khẳng định về sức mạnh nặng các dân tộc Bác nhờ mọi người ra sức sản xuất, khẩn thiết kiệm, nâng cao cảnh giác, chúc mọi âm mục của kẻ thù",
+  "segments": [
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 12.0,
+      "text": "Mùa đông nhưng nền trời nhẹ nhõm, mặt bay mỗi lúc một mộng giật, nắng cũng không nên chạy vào ấm mát, không hay bỏ ai."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0002",
+      "start_seconds": 12.0,
+      "end_seconds": 21.0,
+      "text": "Nhưng dường như cả thành phố đều biết đêm qua bác Hồ nghỉ tại trường học của lữ sinh trong mẫu nghệ, nên bà con cho đến ngày mùa đông."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0003",
+      "start_seconds": 21.0,
+      "end_seconds": 45.72,
+      "text": "Khi bác xuống thì ngoài sân đã đông nghỉ, còn trong nhà, người ngồi chặt mấy hạng ghế, bác lần lần tiếp các đoạn hoàng gai, quảng yên, rồi kiên an, đến đoạn chủ nhà, phòng, người ân gận thăm các đoạn về tình hình sản xuất, về dấu nhân dân, tức là công nhân, nông dân tự xong hãy cách bạc thành công đã có thay đổi gì nhiều chưa? Công tác hiện dọc đó, hiện dọc rốt ở địa phương cơ sở thế nào?"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0004",
+      "start_seconds": 45.72,
+      "end_seconds": 50.94,
+      "text": "Người bác nói xưa qua về chuyến bác và đoàn chính phủ ta đi thăm và đàm phán với chính phủ Pháp"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0005",
+      "start_seconds": 50.94,
+      "end_seconds": 54.74,
+      "text": "Trong khi nói chuyện, bác luôn khẳng định về sức mạnh nặng các dân tộc"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0006",
+      "start_seconds": 54.74,
+      "end_seconds": 59.8,
+      "text": "Bác nhờ mọi người ra sức sản xuất, khẩn thiết kiệm, nâng cao cảnh giác, chúc mọi âm mục của kẻ thù"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 2.669
+  }
+}

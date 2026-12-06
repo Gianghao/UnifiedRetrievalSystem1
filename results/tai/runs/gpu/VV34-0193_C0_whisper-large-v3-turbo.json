@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0193",
+  "source_file": "VV34-0193_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "3a5ef922d7dd1e6f5845a71b17ce55fc99cd9cc3af988c8d3cdda4522541f4f8",
+  "original_source_sha256": "362602036e4852b8c1082e469ad0544dfa21b10c78be5d1d877b881315f9ea56",
+  "condition": "C0",
+  "duration_seconds": 73.94,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Lại nói những con cuộc chết vi tinh, người ta bảo sướng của nó làm vô yếu rất nghiềm, đột lên thanh thán, nhũng một tỷ vào nước cho đối tượng uống, thế là cử theo không? Ông bổ quyết cụ vớt cái cung thế cho cầu cả Băng con đường bua mế thuộc lũ này Tội nào, ông cũng lân mò đi nghe cuộc kéo Mắt mùi nhớ nhạc như người đã hỏa giờ Thế rồi, chưa tìm thấy con cuộc tử Vì tin, thì chính ông đã tử Ông chết nhè như đua Đêm năm ngủ, thế rồi ông không dây nữa Từ đấy, giá cảnh xa sụt Cậu cả dùng cái sức cớ bắp của mình đi làm thuế làm mượn kiểm ăn, làm như trâu nhưng chẳng biết mà cả voi vĩnh, vì thế ai có việc gì cũng mượn cậu, và ai cũng có quyền đua bỡn cậu, ngay cả cái tên quên đẹp đẻ của cậu người ta cũng biết, bảo thân quên, cậu quên anh quên, và bấy giờ sẽ bỗng la lào quên.",
+  "segments": [
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 17.2,
+      "text": "Lại nói những con cuộc chết vi tinh, người ta bảo sướng của nó làm vô yếu rất nghiềm, đột lên thanh thán, nhũng một tỷ vào nước cho đối tượng uống, thế là cử theo không?"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0002",
+      "start_seconds": 17.2,
+      "end_seconds": 21.74,
+      "text": "Ông bổ quyết cụ vớt cái cung thế cho cầu cả"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0003",
+      "start_seconds": 21.74,
+      "end_seconds": 24.58,
+      "text": "Băng con đường bua mế thuộc lũ này"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0004",
+      "start_seconds": 24.58,
+      "end_seconds": 28.42,
+      "text": "Tội nào, ông cũng lân mò đi nghe cuộc kéo"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0005",
+      "start_seconds": 28.42,
+      "end_seconds": 32.0,
+      "text": "Mắt mùi nhớ nhạc như người đã hỏa giờ"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0006",
+      "start_seconds": 32.0,
+      "end_seconds": 35.62,
+      "text": "Thế rồi, chưa tìm thấy con cuộc tử"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0007",
+      "start_seconds": 35.62,
+      "end_seconds": 38.32,
+      "text": "Vì tin, thì chính ông đã tử"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0008",
+      "start_seconds": 38.32,
+      "end_seconds": 40.36,
+      "text": "Ông chết nhè như đua"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0009",
+      "start_seconds": 40.36,
+      "end_seconds": 43.74,
+      "text": "Đêm năm ngủ, thế rồi ông không dây nữa"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0010",
+      "start_seconds": 43.74,
+      "end_seconds": 46.36,
+      "text": "Từ đấy, giá cảnh xa sụt"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0011",
+      "start_seconds": 46.36,
+      "end_seconds": 72.3,
+      "text": "Cậu cả dùng cái sức cớ bắp của mình đi làm thuế làm mượn kiểm ăn, làm như trâu nhưng chẳng biết mà cả voi vĩnh, vì thế ai có việc gì cũng mượn cậu, và ai cũng có quyền đua bỡn cậu, ngay cả cái tên quên đẹp đẻ của cậu người ta cũng biết, bảo thân quên, cậu quên anh quên, và bấy giờ sẽ bỗng la lào quên."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 2.581
+  }
+}

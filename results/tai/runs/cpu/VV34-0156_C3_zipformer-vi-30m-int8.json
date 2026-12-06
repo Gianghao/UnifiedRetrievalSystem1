@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0156",
+  "source_file": "VV34-0156_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "a492a13f8e69273d240c1616ea3a2a4736b94e8ca119afb873c03d75957e7226",
+  "original_source_sha256": "a920021f3e6e432db65bb83eb469a42913e009aae0319c18d7bb407c35235d48",
+  "condition": "C3",
+  "duration_seconds": 61.38,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "MỘT ĐÂY LÀ BẢO TÀNG GIÚP CHO THẾ HỆ BẠN ĐỌC ĐƯỢC MỘT KIỂU HIỂU ĐƯỢC TRUYỀN THỐNG CỦA NHỮNG NGƯỜI MÒ NHỮNG NGƯỜI THỢ MỎ KHIÊN CƯỜNG KHÔNG BIẾT LÀ THẤY MỘT NHÀ TỒI TÀN CỦA NÔNG DÂN THỜI PHONG KIẾN NGƯỜI ĐỌC XEM CHỊ BỊ LẬU TRONG TIỂU THUYẾT TẮT TIỀN CỦA ĐẤT TỐ HỌ MUỐN BIẾT ĐƯỢC CUỘC ĐỜI THỢ MỎ KHI HỌ LÀM CHO CHỦ BÁT HÃY TỰ TIN CHỌN CỤ MỌC ĐÂY LÀ GIAN NHÀ CỦA VỢ CHỒNG CHỊ GIỮ LE MỘT TRONG GIA ĐÌNH THU MỎ VỢ CHỒNG CHỈ CÓ MỘT BẠN NHỎ BÉ GẦM CỦA MỘT BẠN CÁI GẤU MỘT CÁI MAI MỘT CÁI CUỐC MỘT SỐ BÁT MỘT ÍT MUỖI MỘT CÁI HÒM ĐÃ MỌT TRONG HÒM MỘT BÊN LỮNG GẠO CÁ CHÌ KẼ MÒ TÔM MỘT BÊN ĐƯỢC QUẦN ÁO BÊN DƯỚI CÓ MỘT CHIẾC LÒ MỘT ÍT THAN MỘT CÁI MÓC LÒ CÁI CẢM HỨA RẤT LÀ NHIỀU MUỖI VỀ BUỔI SÁNG SỦA",
+  "segments": [
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0001",
+      "start_seconds": 0.04,
+      "end_seconds": 0.64,
+      "text": "MỘT"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0002",
+      "start_seconds": 2.76,
+      "end_seconds": 12.8,
+      "text": "ĐÂY LÀ BẢO TÀNG GIÚP CHO THẾ HỆ BẠN ĐỌC ĐƯỢC MỘT KIỂU HIỂU ĐƯỢC TRUYỀN THỐNG CỦA NHỮNG NGƯỜI MÒ NHỮNG NGƯỜI THỢ MỎ KHIÊN CƯỜNG KHÔNG BIẾT LÀ THẤY MỘT"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0003",
+      "start_seconds": 13.2,
+      "end_seconds": 28.2,
+      "text": "NHÀ TỒI TÀN CỦA NÔNG DÂN THỜI PHONG KIẾN NGƯỜI ĐỌC XEM CHỊ BỊ LẬU TRONG TIỂU THUYẾT TẮT TIỀN CỦA ĐẤT TỐ HỌ MUỐN BIẾT ĐƯỢC CUỘC ĐỜI THỢ MỎ KHI HỌ LÀM CHO CHỦ BÁT HÃY TỰ TIN CHỌN CỤ MỌC ĐÂY LÀ"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0004",
+      "start_seconds": 28.28,
+      "end_seconds": 32.84,
+      "text": "GIAN NHÀ CỦA VỢ CHỒNG CHỊ GIỮ LE MỘT TRONG GIA ĐÌNH"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0005",
+      "start_seconds": 33.32,
+      "end_seconds": 38.88,
+      "text": "THU MỎ VỢ CHỒNG CHỈ CÓ MỘT BẠN NHỎ BÉ GẦM"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0006",
+      "start_seconds": 39.56,
+      "end_seconds": 54.6,
+      "text": "CỦA MỘT BẠN CÁI GẤU MỘT CÁI MAI MỘT CÁI CUỐC MỘT SỐ BÁT MỘT ÍT MUỖI MỘT CÁI HÒM ĐÃ MỌT TRONG HÒM MỘT BÊN LỮNG GẠO CÁ CHÌ KẼ MÒ TÔM MỘT BÊN ĐƯỢC QUẦN ÁO BÊN DƯỚI CÓ MỘT CHIẾC"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0007",
+      "start_seconds": 54.6,
+      "end_seconds": 61.38,
+      "text": "LÒ MỘT ÍT THAN MỘT CÁI MÓC LÒ CÁI CẢM HỨA RẤT LÀ NHIỀU MUỖI VỀ BUỔI SÁNG SỦA"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.242
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0053",
+  "source_file": "VV34-0053_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "a1f4b1c5777a8e4caeefd6319f9cf4e3e85aaf2701e5977c27a6ca3914123499",
+  "original_source_sha256": "42df897a84bebad906eb57274e2435e69d6ecd079d8f17bb1f05f579815bc1d8",
+  "condition": "C3",
+  "duration_seconds": 80.2735,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Lọc theo lối đến thượng, 2.000 người dân từ khắp mọi miền tổ quốc đã bắt đầu được về. Hặc với mọi năm, các công tác cộng chức năm nay có nhiều điện mới trong việc phân luồng và dũng thực két ảo để nền dân xin giấu lịch chữ 18.000 vô hùng. Chúng ta gặp bác đến tuổi, tên là Hùng, một người hình sân, rất về chỉ, đang quên cháu trận biện mâm lấy và chia sẻ. Đồ lễ dâng lên tổ tuyên phải tự tay mình chuẩn bị thì mới hành tâm nhà tôi vào bánh trưng, ra bánh dài từ tờ mở xá. Trại làm cận thận về thì các cục mảy trứng đang làm thành 1 con cháu. Bác phùng quần nói và trị tay về đến những tân hàng trưng mảy sản pháp địa phương. Hãy xem những cái làn chạy che đều được giữ bằng chạc, bưng già, sắc sắn ra mục mạc, đựng chất bông chung dù. Cái bưng quê tôi nó sạn ra như sức sống của người Việt mình vận. Văn hóa phú tỏ không chỉ có lế hốt, còn những đêm áp soán bên máy đình cổ. Áp soán, đi sản văn hóa phía vật thể, bên bạ kệ phân cấp của nhân lợi. Rồi đây đang hồi sinh mẹ nghe. Tại các vườn soán cấp như an thái, phú đức, nhưng nó không bao giờ rứt. Những em nhọc 10 tuổi thì đã có thể uống tay, dịp chân thân sục, và những điều cách.",
+  "segments": [
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.2,
+      "text": "Lọc theo lối đến thượng, 2.000 người dân từ khắp mọi miền tổ quốc đã bắt đầu được về."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0002",
+      "start_seconds": 8.2,
+      "end_seconds": 16.16,
+      "text": "Hặc với mọi năm, các công tác cộng chức năm nay có nhiều điện mới trong việc phân luồng và dũng thực két ảo để nền dân xin giấu lịch chữ 18.000 vô hùng."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0003",
+      "start_seconds": 16.16,
+      "end_seconds": 23.84,
+      "text": "Chúng ta gặp bác đến tuổi, tên là Hùng, một người hình sân, rất về chỉ, đang quên cháu trận biện mâm lấy và chia sẻ."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0004",
+      "start_seconds": 23.84,
+      "end_seconds": 31.84,
+      "text": "Đồ lễ dâng lên tổ tuyên phải tự tay mình chuẩn bị thì mới hành tâm nhà tôi vào bánh trưng, ra bánh dài từ tờ mở xá."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0005",
+      "start_seconds": 31.84,
+      "end_seconds": 35.84,
+      "text": "Trại làm cận thận về thì các cục mảy trứng đang làm thành 1 con cháu."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0006",
+      "start_seconds": 35.84,
+      "end_seconds": 40.84,
+      "text": "Bác phùng quần nói và trị tay về đến những tân hàng trưng mảy sản pháp địa phương."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0007",
+      "start_seconds": 40.84,
+      "end_seconds": 48.84,
+      "text": "Hãy xem những cái làn chạy che đều được giữ bằng chạc, bưng già, sắc sắn ra mục mạc, đựng chất bông chung dù."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0008",
+      "start_seconds": 48.84,
+      "end_seconds": 52.84,
+      "text": "Cái bưng quê tôi nó sạn ra như sức sống của người Việt mình vận."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0009",
+      "start_seconds": 52.84,
+      "end_seconds": 58.84,
+      "text": "Văn hóa phú tỏ không chỉ có lế hốt, còn những đêm áp soán bên máy đình cổ."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0010",
+      "start_seconds": 58.84,
+      "end_seconds": 63.84,
+      "text": "Áp soán, đi sản văn hóa phía vật thể, bên bạ kệ phân cấp của nhân lợi."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0011",
+      "start_seconds": 63.84,
+      "end_seconds": 65.84,
+      "text": "Rồi đây đang hồi sinh mẹ nghe."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0012",
+      "start_seconds": 65.84,
+      "end_seconds": 70.84,
+      "text": "Tại các vườn soán cấp như an thái, phú đức, nhưng nó không bao giờ rứt."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0013",
+      "start_seconds": 70.84,
+      "end_seconds": 76.84,
+      "text": "Những em nhọc 10 tuổi thì đã có thể uống tay, dịp chân thân sục, và những điều cách."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.427
+  }
+}

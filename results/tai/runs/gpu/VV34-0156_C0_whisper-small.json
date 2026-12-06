@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0156",
+  "source_file": "VV34-0156_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "329384437fff8e6302d17f83791881b98ffdbad4fba323f61b6850bdb2b01e14",
+  "original_source_sha256": "a920021f3e6e432db65bb83eb469a42913e009aae0319c18d7bb407c35235d48",
+  "condition": "C0",
+  "duration_seconds": 61.38,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Đây là bảo tàng phục vụ cho thế hệ bản đọc được kiểu điều được truyền thống của những người thợ mọc sinh cường. Một biến thật thấy, nhà tội tàn của Núc Trân Thời Phong Tiến về đọc xem chỉ lậu trong tiểu thuyết tạ tiền của quốc tất tố. Quân thức được cuộc đời tựa bỏ, đi họ, đạt cho chủ pháp, hãy tựa tìm trong cuộc bỏ. Đây là gia nhà có trọng chỉ nê, một gia đình có trọng chỉ có một phạt ồn em, Gầm, cạn, có một cái bấu, một cái nai, một cái quốc, một số bát, một ít cuối, một cái hòm đã mọt trong hòm, một bên đừng cào, cạn trích, cạn mạng tôm, một bên đừng quần áo, bên dưới, một cái mốc lòa, một ít thác, một cái mốc lòa, cái cặp, nhà rất nhiều cuối, dẹp, đạm, tạch sụp.",
+  "segments": [
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 11.0,
+      "text": "Đây là bảo tàng phục vụ cho thế hệ bản đọc được kiểu điều được truyền thống của những người thợ mọc sinh cường."
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0002",
+      "start_seconds": 11.0,
+      "end_seconds": 19.8,
+      "text": "Một biến thật thấy, nhà tội tàn của Núc Trân Thời Phong Tiến về đọc xem chỉ lậu trong tiểu thuyết tạ tiền của quốc tất tố."
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0003",
+      "start_seconds": 19.8,
+      "end_seconds": 27.16,
+      "text": "Quân thức được cuộc đời tựa bỏ, đi họ, đạt cho chủ pháp, hãy tựa tìm trong cuộc bỏ."
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0004",
+      "start_seconds": 27.16,
+      "end_seconds": 37.88,
+      "text": "Đây là gia nhà có trọng chỉ nê, một gia đình có trọng chỉ có một phạt ồn em,"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0005",
+      "start_seconds": 37.88,
+      "end_seconds": 61.38,
+      "text": "Gầm, cạn, có một cái bấu, một cái nai, một cái quốc, một số bát, một ít cuối, một cái hòm đã mọt trong hòm, một bên đừng cào, cạn trích, cạn mạng tôm, một bên đừng quần áo, bên dưới, một cái mốc lòa, một ít thác, một cái mốc lòa, cái cặp, nhà rất nhiều cuối, dẹp, đạm, tạch sụp."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.06
+  }
+}

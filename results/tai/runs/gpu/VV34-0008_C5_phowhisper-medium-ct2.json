@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0008",
+  "source_file": "VV34-0008_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "e94b83f5a9ea93e8890b0ec7c90b83451ddc167472feb1773356f3c538906bd2",
+  "original_source_sha256": "ad5488d657b29424c777825342f7421ad9d4bbf8a680d8c3e7bca41f967176dd",
+  "condition": "C5",
+  "duration_seconds": 62.005,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "mùa đông nhưng nền trời nhẹ nhõm mặc mỗi lúc một mậu rừng nắng hỗn hợp lên trải vào âm mát không hay bỏ qua nhưng dường như cả thành phố đều biết niêm cấp bổ kỵ tại trường học của nữ sinh chó nghèo nên bà con kéo đến ngày một đông khi bác hồ bác xuống thì ngoài sân đã đúc họ trong nhà ngồi chập mấy hành lý lần lượt tiếp gặp mùa hè. đến đoàn chủ nhà phòng người ân cần thông các đoàn về tình hình xuất xuất giống dân tức là công dân tự do ngày cách mạng thành công đã có thay đổi gì nhiều chưa tác viên giám đốc ở địa phương cơ sở thế hà vừa qua có sơ qua viện báo của đoàn chính phủ ta đi thăm đàm phán với chính phủ pháp khi nói chuyện pháp luôn khẳng định về sức mạnh lớn rất giảm nhịu mọi người do sức sản xuất khởi chế kiện nâng cao cảnh giác giúp âm mục miệt thu. có những giới hạn nói thì ông được.",
+  "segments": [
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "mùa đông nhưng nền trời nhẹ nhõm mặc mỗi lúc một mậu rừng nắng hỗn hợp lên trải vào âm mát không hay bỏ qua nhưng dường như cả thành phố đều biết niêm cấp bổ kỵ tại trường học của nữ sinh chó nghèo nên bà con kéo đến ngày một đông khi bác hồ bác xuống thì ngoài sân đã đúc họ trong nhà ngồi chập mấy hành lý lần lượt tiếp gặp mùa hè."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "đến đoàn chủ nhà phòng người ân cần thông các đoàn về tình hình xuất xuất giống dân tức là công dân tự do ngày cách mạng thành công đã có thay đổi gì nhiều chưa tác viên giám đốc ở địa phương cơ sở thế hà vừa qua có sơ qua viện báo của đoàn chính phủ ta đi thăm đàm phán với chính phủ pháp khi nói chuyện pháp luôn khẳng định về sức mạnh lớn rất giảm nhịu mọi người do sức sản xuất khởi chế kiện nâng cao cảnh giác giúp âm mục miệt thu."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 62.0,
+      "text": "có những giới hạn nói thì ông được."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 6.607
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0016",
+  "source_file": "VV34-0016_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "bcc172529ea59328ed663c73457a196c9bf191b3dd6d08692e4e9e0037e24925",
+  "original_source_sha256": "4b20164bc170634645f9b813a1d55ed1c31c9e9eef19cdb06e443df20a0b0280",
+  "condition": "C0",
+  "duration_seconds": 56.58,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "ngỡ được mỗi cháu thanh con gái đầu lòng của anh chị nhỏ sắc cháu ngoài thầy thủ hoàng thì tôi nói có là lắm chi để rồi hát cho bà con gái và cháu thanh cùng nghe chứ về ra mẹ cháu vẫn chưa ở cựu còn đi làm đồng xa được chứ cháu có thích được bồng em gái hay bồng em trai nói cho ông biết để ông hát mừng cháu rao ông già mù gật đầu mỉm cười tay thò vơi. thay mò lên dây đàn mọi người ngồi khoanh gốc đá xùm xịt bên ông sầm mấy con bò vẫn lim dim mắt ngủ bóp mép thuốc tan tan tù tiếng đàn bầu réo bắt tay dẫn theo lời ca của ông sầm bé thanh chưa hiểu hấu nghĩa lời ca nhưng hai mắt của bé lim dim bé lắng nghe tiếng đàn ông sầm những người ngồi cạnh bé thanh mặc luôn biến đổi theo từng lời ca của ông sầm.....................................................................",
+  "segments": [
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "ngỡ được mỗi cháu thanh con gái đầu lòng của anh chị nhỏ sắc cháu ngoài thầy thủ hoàng thì tôi nói có là lắm chi để rồi hát cho bà con gái và cháu thanh cùng nghe chứ về ra mẹ cháu vẫn chưa ở cựu còn đi làm đồng xa được chứ cháu có thích được bồng em gái hay bồng em trai nói cho ông biết để ông hát mừng cháu rao ông già mù gật đầu mỉm cười tay thò vơi."
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 56.58,
+      "text": "thay mò lên dây đàn mọi người ngồi khoanh gốc đá xùm xịt bên ông sầm mấy con bò vẫn lim dim mắt ngủ bóp mép thuốc tan tan tù tiếng đàn bầu réo bắt tay dẫn theo lời ca của ông sầm bé thanh chưa hiểu hấu nghĩa lời ca nhưng hai mắt của bé lim dim bé lắng nghe tiếng đàn ông sầm những người ngồi cạnh bé thanh mặc luôn biến đổi theo từng lời ca của ông sầm....................................................................."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 6.206
+  }
+}

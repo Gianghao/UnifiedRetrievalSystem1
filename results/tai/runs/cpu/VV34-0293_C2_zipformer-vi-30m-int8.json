@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0293",
+  "source_file": "VV34-0293_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "deff1f1db583e8b55f705c1115752f6fa6e758783c0d383d302bd4ff72d8f307",
+  "original_source_sha256": "be169b5d2b6477c246c9646e0f065aeea2c68a06fc49bebb0cee90dc52646310",
+  "condition": "C2",
+  "duration_seconds": 45.0725,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "HẮN VỪA LO CỔ VỪA NGÂY NGÔ MAI LẮNG NGHE TIẾNG NHAI MIỆNG NGÂM KHÚC CỦA GƯƠNG MẶT THỢ NGƯỜI KHÁC CỦA ÔNG PHẲNG ĐƯỢC THỪA TRƯỜNG DỪNG TAY LÊN XUỐNG NÓI TRONG BỐ EM EM BIẾT VUI LẦU THẰNG LƠ BIẾT KHÔNG DẠ EM NHÌN THẤY VỘI VÀ NƯỚC BỌ VÀ NGẬM NHAI RIÊNG ĐƯỜNG BÈN BÊN BẠN TRẢ LỜI EM CÓ MỘT ĐƯỜNG ĐEN NHƯ MỘT EM KHÔNG DẠ THẬT LÒNG VÌ MẮT MÀ EM MUỐN NGHE THƠ EM KHÔNG HIỂU ĐƯỢC BỞI TRONG KHU VỰC NÀY EM BỊ TRÚNG HUỐNG TRONG KHI BỌN NHÀ CŨNG CÓ ĐƯỢC CÁI MẢNH ĐẤT CAO VỚI LẦN EM LÀM TẤT CẢ NƯỚC UỐNG VÔ VƯỜN TRÈO LÊN NGỰC CHÁY",
+  "segments": [
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 5.64,
+      "text": "HẮN VỪA LO CỔ VỪA NGÂY NGÔ MAI LẮNG NGHE TIẾNG NHAI MIỆNG NGÂM KHÚC CỦA"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0002",
+      "start_seconds": 6.32,
+      "end_seconds": 10.36,
+      "text": "GƯƠNG MẶT THỢ NGƯỜI KHÁC CỦA ÔNG PHẲNG ĐƯỢC THỪA TRƯỜNG"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0003",
+      "start_seconds": 11.6,
+      "end_seconds": 19.8,
+      "text": "DỪNG TAY LÊN XUỐNG NÓI TRONG BỐ EM EM BIẾT VUI LẦU THẰNG LƠ BIẾT KHÔNG DẠ EM NHÌN THẤY VỘI VÀ NƯỚC BỌ"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0004",
+      "start_seconds": 20.32,
+      "end_seconds": 22.72,
+      "text": "VÀ NGẬM NHAI RIÊNG ĐƯỜNG BÈN"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0005",
+      "start_seconds": 23.56,
+      "end_seconds": 29.72,
+      "text": "BÊN BẠN TRẢ LỜI EM CÓ MỘT ĐƯỜNG ĐEN NHƯ MỘT EM KHÔNG DẠ THẬT LÒNG"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0006",
+      "start_seconds": 30.32,
+      "end_seconds": 37.52,
+      "text": "VÌ MẮT MÀ EM MUỐN NGHE THƠ EM KHÔNG HIỂU ĐƯỢC BỞI TRONG KHU VỰC NÀY EM BỊ TRÚNG HUỐNG TRONG KHI BỌN NHÀ"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0007",
+      "start_seconds": 38.0,
+      "end_seconds": 40.72,
+      "text": "CŨNG CÓ ĐƯỢC CÁI MẢNH ĐẤT CAO VỚI LẦN EM"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0008",
+      "start_seconds": 41.44,
+      "end_seconds": 45.072,
+      "text": "LÀM TẤT CẢ NƯỚC UỐNG VÔ VƯỜN TRÈO LÊN NGỰC CHÁY"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 1.375
+  }
+}

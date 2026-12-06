@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0008",
+  "source_file": "VV34-0008_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "e50c1e58cf54e6bc497e35a866cee38e4b80665ce913e47c7203c448dbe54b24",
+  "original_source_sha256": "ad5488d657b29424c777825342f7421ad9d4bbf8a680d8c3e7bca41f967176dd",
+  "condition": "C4",
+  "duration_seconds": 62.005,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Mùa đông như nền trở nhẹ nhõm, bàn bởi lúc một mộng dần, nắng cũng hẳn nên chạy vào ấm mát, không hay bỏ tay. Nhưng dường như, cả thành phố đợi biết đêm cấp phụ nghị tạch trường, học của lữ sinh chó nghe, nên bà con cho đến ngày 1 đông. Khi bác khổ bác xuống thì ngoại sân đã đung hịt, còn trong nhà, người hồi chặt mấy hàng ghế, bác lần đợt tiếp cắt đoàn hoặc ai, quảng yên, rồi kinh an, đến đoàn chủ nhà, hải phòng, người ân cận hợp thăm cắt đoàn về tình hình sản xuất, lệ giống nhân dân, rất là công nhân, nông dân, tự xong hải cách bạn thành công đã có thay đuổi gì nhiều chưa, tắc diện giọc gió, gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc Một khi nói chuyện, Bác luôn khẳng định về sức mạnh lần cất dân hợp lắc nhỏ mọi người ra sức sản xuất, khảnh thích kiện nâng cao cảnh giác chúc âm mô của kẻ thù.",
+  "segments": [
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 12.0,
+      "text": "Mùa đông như nền trở nhẹ nhõm, bàn bởi lúc một mộng dần, nắng cũng hẳn nên chạy vào ấm mát, không hay bỏ tay."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0002",
+      "start_seconds": 12.0,
+      "end_seconds": 21.0,
+      "text": "Nhưng dường như, cả thành phố đợi biết đêm cấp phụ nghị tạch trường, học của lữ sinh chó nghe, nên bà con cho đến ngày 1 đông."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0003",
+      "start_seconds": 21.0,
+      "end_seconds": 51.0,
+      "text": "Khi bác khổ bác xuống thì ngoại sân đã đung hịt, còn trong nhà, người hồi chặt mấy hàng ghế, bác lần đợt tiếp cắt đoàn hoặc ai, quảng yên, rồi kinh an, đến đoàn chủ nhà, hải phòng, người ân cận hợp thăm cắt đoàn về tình hình sản xuất, lệ giống nhân dân, rất là công nhân, nông dân, tự xong hải cách bạn thành công đã có thay đuổi gì nhiều chưa, tắc diện giọc gió, gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc gióc"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0004",
+      "start_seconds": 51.0,
+      "end_seconds": 60.0,
+      "text": "Một khi nói chuyện, Bác luôn khẳng định về sức mạnh lần cất dân hợp lắc nhỏ mọi người ra sức sản xuất, khảnh thích kiện nâng cao cảnh giác chúc âm mô của kẻ thù."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 6.726
+  }
+}

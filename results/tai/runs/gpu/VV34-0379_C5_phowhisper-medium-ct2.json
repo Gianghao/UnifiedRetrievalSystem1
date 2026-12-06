@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0379",
+  "source_file": "VV34-0379_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "47591b6a4f1966de034c90453be3927a5e6e4f0b503b6f0fd5729b96e59a6574",
+  "original_source_sha256": "c46d15343af6f849e5045b4e3354b1e90750a13bc97996bad9aaaab4967db40d",
+  "condition": "C5",
+  "duration_seconds": 76.115,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "tuấn có thế mạnh mẽ thơ nên khi chuyển sang đi hát văn phây câu chữ của anh cũng bay bổng bay bổng những tiếng thơ mưa bụi phơi phới bay trên mái đầu trên tà áo mẹ không hề ớt đầu ớt áo tôi thường mưa xiêng hai là sương hay khói mỗi bước mẹ đi có con bật mầm nho nhói dưới chân hình dạ thất lưng bản do gió thổi mình cứ tưởng mẹ thật đôi dòng. riêng hậu bên lời bên bồi bên nhớ bên thương tiếng tiếng trèo đêm xuân với những câu tả để hình tựa như đêm mùa đông ở bản phiên ban dài thật dài như sời chỉ khâu tấm đệm mông núi quẩy xưa xẹp xuống trên vòng ngực thiếu nữ với sáu gầy gò châu âu đẹp bông đẹp đỏ cả nguyễn thị thu trang với những truyền ngắn rất triệt để. trẻ trung hòa nhìn sính đang kể về ước mơ và dự định hai đứa sẽ tìm hòa như được sưởi ấm bởi cười ngập tràn ngập của sính anh sẽ vuốt với sợi tóc mai tăng bay của cô giật cái nó vào dây trên vai cô.",
+  "segments": [
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "tuấn có thế mạnh mẽ thơ nên khi chuyển sang đi hát văn phây câu chữ của anh cũng bay bổng bay bổng những tiếng thơ mưa bụi phơi phới bay trên mái đầu trên tà áo mẹ không hề ớt đầu ớt áo tôi thường mưa xiêng hai là sương hay khói mỗi bước mẹ đi có con bật mầm nho nhói dưới chân hình dạ thất lưng bản do gió thổi mình cứ tưởng mẹ thật đôi dòng."
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "riêng hậu bên lời bên bồi bên nhớ bên thương tiếng tiếng trèo đêm xuân với những câu tả để hình tựa như đêm mùa đông ở bản phiên ban dài thật dài như sời chỉ khâu tấm đệm mông núi quẩy xưa xẹp xuống trên vòng ngực thiếu nữ với sáu gầy gò châu âu đẹp bông đẹp đỏ cả nguyễn thị thu trang với những truyền ngắn rất triệt để."
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 60.04,
+      "text": "trẻ trung hòa nhìn sính đang kể về ước mơ và dự định hai đứa sẽ tìm hòa như được sưởi ấm bởi cười ngập tràn ngập của sính anh sẽ vuốt với sợi tóc mai tăng bay của cô giật cái nó vào dây trên vai cô."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 6.282
+  }
+}

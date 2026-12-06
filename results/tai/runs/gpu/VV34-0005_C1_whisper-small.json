@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0005",
+  "source_file": "VV34-0005_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "e0f87752a551079c031481c570a0ea0df91cdad790af4893cb9bdca39cb4105f",
+  "original_source_sha256": "48afb42e4c8003721e48572a05da8f6d90acca61ad299787a3da9e4c79c26109",
+  "condition": "C1",
+  "duration_seconds": 61.2,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Các tấm phần trong một phư vệ trạng ở nhà mưa hôm 2016 chủ đề vô dị xe nhà bốc của học sinh trường tìm các phút bất khải thật sự đa dạng về mô sợ và phí tư thể hiện Có em chọn tư vệ giản dịch chỉ muốn đôi cơm lại lòng, lợi lên sướng hoát hạnh phúc từ ra linh Có em lại khắc hoạc dòng xíu tư linh cạnh trường nước trong xanh hay mình bởi giờ bỗng cây đi mọc mơ lước bởi một trang xếp đẹp Nếu như hồn nhìn này, bạn khẳng ra, phản ảnh khắc vọng, chân thành có trẻ thơ về một đôi sánh, an toàn bạnh phúc, đôi trường, đôi trường cho thường học. Một quốc khái, nếu ảnh sĩ nguyễn thị thư hướng, cho biết, hồi giao riêng nghệ thủ quân tế ra cơ hồn, ghi vào một học sinh hoang liệt đều tiêu sức, trực tiếp với những tiền tuổi đơn của hội họa vào nhiều thế nam.",
+  "segments": [
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 5.4,
+      "text": "Các tấm phần trong một phư vệ trạng ở nhà mưa hôm 2016"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0002",
+      "start_seconds": 5.4,
+      "end_seconds": 13.0,
+      "text": "chủ đề vô dị xe nhà bốc của học sinh trường tìm các phút bất khải thật sự đa dạng về mô sợ và phí tư thể hiện"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0003",
+      "start_seconds": 13.0,
+      "end_seconds": 19.0,
+      "text": "Có em chọn tư vệ giản dịch chỉ muốn đôi cơm lại lòng, lợi lên sướng hoát hạnh phúc từ ra linh"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0004",
+      "start_seconds": 19.0,
+      "end_seconds": 22.0,
+      "text": "Có em lại khắc hoạc dòng xíu tư linh cạnh trường"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0005",
+      "start_seconds": 22.0,
+      "end_seconds": 27.0,
+      "text": "nước trong xanh hay mình bởi giờ bỗng cây đi mọc mơ lước bởi một trang xếp đẹp"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0006",
+      "start_seconds": 27.0,
+      "end_seconds": 37.5,
+      "text": "Nếu như hồn nhìn này, bạn khẳng ra, phản ảnh khắc vọng, chân thành có trẻ thơ về một đôi sánh, an toàn bạnh phúc, đôi trường, đôi trường cho thường học."
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0007",
+      "start_seconds": 37.5,
+      "end_seconds": 43.5,
+      "text": "Một quốc khái, nếu ảnh sĩ nguyễn thị thư hướng, cho biết, hồi giao riêng nghệ thủ quân tế ra cơ hồn,"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0008",
+      "start_seconds": 43.5,
+      "end_seconds": 50.5,
+      "text": "ghi vào một học sinh hoang liệt đều tiêu sức, trực tiếp với những tiền tuổi đơn của hội họa vào nhiều thế nam."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 6.519
+  }
+}

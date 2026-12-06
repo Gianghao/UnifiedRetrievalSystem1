@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0017",
+  "source_file": "VV34-0017_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "2404213853dfe72bfb787c7645f464fa3a823e95b12e5d4f91ac73423543540e",
+  "original_source_sha256": "c0cc6b53d1f566499f6129edd1863e9909202936c8bfc27c032125fe5cc0e485",
+  "condition": "C5",
+  "duration_seconds": 70.0625,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Mùa xuân năm 1709, Vô Quang Trung đại sá Quân Thanh, Lê Chiêu Thấn lại trị kêu Quân Thanh định tinh kế khổ quốc tiếp, giúp Trần Thanh Á ở lại, trốn trong dân gian. Vô Quang Trung cử ngôn nhậm, nhiều lần đến mời ông ra ngành viện, nhưng ông kiên cất cự tuyệt tỏ rõ một lòng chung với nhà Lê Hoa Khô Thương. Người sau đền mộ dơ tay chở giúp đình sĩ đều lên của họ Trần. Trong thời gian lãng mạng này, Trần danh án đã gặp Nguyễn Gia Tiều. Một cựu thần nhà Lê cũng kiên quyết cựu tuyệt làn quan với Tây Sơn. Hai vị nụ công thần này cùng trí khí là hai nhà thơ lớn, rất lý học âm đầu, đã gặp nhau là bản truyền thơ của Lê. Một lần, Nguyễn Gia Tiều đọc cho bạn nhỏ bản thơ, Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn",
+  "segments": [
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 13.0,
+      "text": "Mùa xuân năm 1709, Vô Quang Trung đại sá Quân Thanh, Lê Chiêu Thấn lại trị kêu Quân Thanh định tinh kế khổ quốc tiếp, giúp Trần Thanh Á ở lại, trốn trong dân gian."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0002",
+      "start_seconds": 13.0,
+      "end_seconds": 22.0,
+      "text": "Vô Quang Trung cử ngôn nhậm, nhiều lần đến mời ông ra ngành viện, nhưng ông kiên cất cự tuyệt tỏ rõ một lòng chung với nhà Lê Hoa Khô Thương."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0003",
+      "start_seconds": 22.0,
+      "end_seconds": 27.0,
+      "text": "Người sau đền mộ dơ tay chở giúp đình sĩ đều lên của họ Trần."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0004",
+      "start_seconds": 27.0,
+      "end_seconds": 31.0,
+      "text": "Trong thời gian lãng mạng này, Trần danh án đã gặp Nguyễn Gia Tiều."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0005",
+      "start_seconds": 31.0,
+      "end_seconds": 36.0,
+      "text": "Một cựu thần nhà Lê cũng kiên quyết cựu tuyệt làn quan với Tây Sơn."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0006",
+      "start_seconds": 36.0,
+      "end_seconds": 42.0,
+      "text": "Hai vị nụ công thần này cùng trí khí là hai nhà thơ lớn, rất lý học âm đầu,"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0007",
+      "start_seconds": 42.0,
+      "end_seconds": 45.0,
+      "text": "đã gặp nhau là bản truyền thơ của Lê."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0008",
+      "start_seconds": 45.0,
+      "end_seconds": 48.0,
+      "text": "Một lần, Nguyễn Gia Tiều đọc cho bạn nhỏ bản thơ,"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0009",
+      "start_seconds": 48.0,
+      "end_seconds": 70.062,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 2.905
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0008",
+  "source_file": "VV34-0008_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "a0570e61421da2d7433d9d5ddd59da9d8324bbcb6c76c12472567608079d70e7",
+  "original_source_sha256": "ad5488d657b29424c777825342f7421ad9d4bbf8a680d8c3e7bca41f967176dd",
+  "condition": "C3",
+  "duration_seconds": 62.005,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "mùa đông nhưng nền trời nhẹ nhõm mặn mây mỗi lúc một vọng dần nắng cũng hẳn lên trải vàng ấm áp không hay bỏ ai nhưng dường như cả thành phố đều biết đêm qua bác hồ nghỉ tại trường học của nữ sinh trong ngõ nghề nên bà con kéo đến ngày một đông khi bác hồ bác xuống thì ngoài sân đã đông nghịt còn trong nhà người hồi chật mấy hàng ghế bác lần lượt tiếp các đoàn hoàng gai quảng yên. nia rồi kiên an đến đoàn chủ nhà hải phòng người ăn cần hỏi thăm các đoàn về tình hình sản xuất để giấu nhân dân nhất là công nhân nông dân tự do ngày cách mạng thành công đã có thay đổi gì nhiều chưa công tác diễn giọng đó diễn giọng dâu tuổi địa phương cơ sở thế nào người bảo nói sơ qua về chuyện bác gọi đoàn chinh phục ta đi thăm và đàm phán với chinh phục phát trong khi nói chuyện bác luôn khẳng định về sức bài luận rất dân tộc nhắc nhở mọi người do sức sản xuất khởiết kiệm nâng cao cảnh giác trước mọi âm mưu của kẻ cảm ơn và hẹn gặp lại.",
+  "segments": [
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "mùa đông nhưng nền trời nhẹ nhõm mặn mây mỗi lúc một vọng dần nắng cũng hẳn lên trải vàng ấm áp không hay bỏ ai nhưng dường như cả thành phố đều biết đêm qua bác hồ nghỉ tại trường học của nữ sinh trong ngõ nghề nên bà con kéo đến ngày một đông khi bác hồ bác xuống thì ngoài sân đã đông nghịt còn trong nhà người hồi chật mấy hàng ghế bác lần lượt tiếp các đoàn hoàng gai quảng yên."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "nia rồi kiên an đến đoàn chủ nhà hải phòng người ăn cần hỏi thăm các đoàn về tình hình sản xuất để giấu nhân dân nhất là công nhân nông dân tự do ngày cách mạng thành công đã có thay đổi gì nhiều chưa công tác diễn giọng đó diễn giọng dâu tuổi địa phương cơ sở thế nào người bảo nói sơ qua về chuyện bác gọi đoàn chinh phục ta đi thăm và đàm phán với chinh phục phát trong khi nói chuyện bác luôn khẳng định về sức bài luận rất dân tộc nhắc nhở mọi người do sức sản xuất khởiết kiệm nâng cao cảnh giác trước mọi âm mưu của kẻ"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 62.0,
+      "text": "cảm ơn và hẹn gặp lại."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 6.528
+  }
+}

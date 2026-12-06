@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0024",
+  "source_file": "VV34-0024_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "5ea4b655412a6ea07e064db20065bc477faf0ee19c3eb7c35d5c1bd693b2ad72",
+  "original_source_sha256": "db8cd1548de326ed90b7253cb93b85c4d8064385aaae5bf1a01603398e14e440",
+  "condition": "C3",
+  "duration_seconds": 50.4,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "yên trí anh còn có khoảng thời gian nghỉ ngơi sau trận đánh mà này cũng lo chuyện vợ con đi em ạ đừng kén chọn làm gì cho rườm rà mẹ lo cho em lắm cứ mỗi lần nổ súng ở hàng rồng là mẹ lại thở dài chết chúa anh từng đau khổ với tình vậy mà anh lại muốn tôi yên ổn sao anh muốn có đứa nhóc thắp hương cho mẹ cuộc tần chưa anh chứa cho mình sự chối bò và sự chấp nhận đến đau lòng anh viết thư cho tôi thật dài. tôi nào tin lại nhận được lá thư dày cộm như vậy thời đó người ta có nghĩ có tình hay nỡ quẳng đi nỗi át cao chờ thư của người lính anh bảo dưới trời nóng mạnh đừng nghỉ ở quảng bình một vài ngày để củng cố cho anh em ở bê sâu anh liền đi tìm chị tâm trời cũng có mắt nên mạnh anh tìm ra lối của chị tâm.",
+  "segments": [
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "yên trí anh còn có khoảng thời gian nghỉ ngơi sau trận đánh mà này cũng lo chuyện vợ con đi em ạ đừng kén chọn làm gì cho rườm rà mẹ lo cho em lắm cứ mỗi lần nổ súng ở hàng rồng là mẹ lại thở dài chết chúa anh từng đau khổ với tình vậy mà anh lại muốn tôi yên ổn sao anh muốn có đứa nhóc thắp hương cho mẹ cuộc tần chưa anh chứa cho mình sự chối bò và sự chấp nhận đến đau lòng anh viết thư cho tôi thật dài."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 50.4,
+      "text": "tôi nào tin lại nhận được lá thư dày cộm như vậy thời đó người ta có nghĩ có tình hay nỡ quẳng đi nỗi át cao chờ thư của người lính anh bảo dưới trời nóng mạnh đừng nghỉ ở quảng bình một vài ngày để củng cố cho anh em ở bê sâu anh liền đi tìm chị tâm trời cũng có mắt nên mạnh anh tìm ra lối của chị tâm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 4.9
+  }
+}

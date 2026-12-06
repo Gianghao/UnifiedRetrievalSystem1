@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0030",
+  "source_file": "VV34-0030_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "5c9b5ab43cf2509fdcd15da0beef5e4a08c435ac87c0608766f0c6d281a5dc5b",
+  "original_source_sha256": "0d51e479b48ba6a158b5d061953f4fced35e14a739cd7f2c351fdc25642ca5dc",
+  "condition": "C4",
+  "duration_seconds": 72.48,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "phổ hiến xưa là thương cả sau mốt kinh kỳ thứ nhì phổ hiến giao theo văn hóa giữa người Việt người Hoa và Việt đã tạo nên một phốt cách riêng Việt cho người Hưng Yên cần cố khéo léo nhưng cũng rất trọng giá nghe tỉnh văn hóa trà nhãn chè sen nhãn không chỉ là món ăn mà là ý thức tiếp hay khách quý người hương yên tự hào về đặc sắc quý thương mình bao nhiêu thì lại có ý thức gì mới nhiều hiện nay hàng trăm ôn nông dân đã áp dụng công nghệ Việt khác và ngắn máy QR, truy sát hoàn thuộc cho tầng nước Tây. Nghĩa không chỉ tiêu thú trong nước, còn tầm thế giới sang cả châu Âu, Mỹ, Nhật Bản, bên cạnh thế giới như làn điệu chào tàu. Các chống quân cũng đang đẩy hồi sinh mạch nguy hiểm tại các bộ thanh niên, Những em đồ tiểu học, sùng sĩnh trong cái áo dài, ngân gãi trên cầu mắt cổ. Tôi tin rằng, anh ngầm văn hóa cùng phục đất đeo linh nhiên kiện, sẽ không bao giờ kẹt, chúc buổi chiều về dòng sông lửa, và ngoan nhẹ, như nhắc nhở chúng ta về.",
+  "segments": [
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 7.98,
+      "text": "phổ hiến xưa là thương cả sau mốt kinh kỳ thứ nhì phổ hiến"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0002",
+      "start_seconds": 7.98,
+      "end_seconds": 17.4,
+      "text": "giao theo văn hóa giữa người Việt người Hoa và Việt đã tạo nên một phốt cách riêng Việt cho"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0003",
+      "start_seconds": 17.4,
+      "end_seconds": 24.24,
+      "text": "người Hưng Yên cần cố khéo léo nhưng cũng rất trọng giá nghe tỉnh văn hóa trà nhãn chè sen nhãn"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0004",
+      "start_seconds": 24.24,
+      "end_seconds": 29.76,
+      "text": "không chỉ là món ăn mà là ý thức tiếp hay khách quý người hương yên tự hào về đặc sắc quý thương"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0005",
+      "start_seconds": 29.76,
+      "end_seconds": 35.46,
+      "text": "mình bao nhiêu thì lại có ý thức gì mới nhiều hiện nay hàng trăm ôn nông dân đã áp dụng công"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0006",
+      "start_seconds": 35.46,
+      "end_seconds": 40.62,
+      "text": "nghệ Việt khác và ngắn máy QR, truy sát hoàn thuộc cho tầng nước Tây. Nghĩa không chỉ tiêu"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0007",
+      "start_seconds": 40.62,
+      "end_seconds": 45.72,
+      "text": "thú trong nước, còn tầm thế giới sang cả châu Âu, Mỹ, Nhật Bản, bên cạnh thế giới như làn điệu"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0008",
+      "start_seconds": 45.72,
+      "end_seconds": 50.7,
+      "text": "chào tàu. Các chống quân cũng đang đẩy hồi sinh mạch nguy hiểm tại các bộ thanh niên,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0009",
+      "start_seconds": 50.7,
+      "end_seconds": 54.84,
+      "text": "Những em đồ tiểu học, sùng sĩnh trong cái áo dài, ngân gãi trên cầu mắt cổ."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0010",
+      "start_seconds": 55.3,
+      "end_seconds": 58.72,
+      "text": "Tôi tin rằng, anh ngầm văn hóa cùng phục đất đeo linh nhiên kiện,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0011",
+      "start_seconds": 58.94,
+      "end_seconds": 61.96,
+      "text": "sẽ không bao giờ kẹt, chúc buổi chiều về dòng sông lửa,"
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0012",
+      "start_seconds": 62.06,
+      "end_seconds": 64.24,
+      "text": "và ngoan nhẹ, như nhắc nhở chúng ta về."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 8.771
+  }
+}

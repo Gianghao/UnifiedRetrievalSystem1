@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0030",
+  "source_file": "VV34-0030_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "07245d80090d608df614a4e8d71fdc52b4e0144a9ae242fbede0c7658945916e",
+  "original_source_sha256": "0d51e479b48ba6a158b5d061953f4fced35e14a739cd7f2c351fdc25642ca5dc",
+  "condition": "C1",
+  "duration_seconds": 72.48,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "phổ hiến xưa kia là thơ ngại sập mốt lớn nhất kinh kỳ thứ nhì phổ hiến. ở nhiều thời gian có ý tư sơ sinh bấy nhiêu hiện nay hàng trăm hộ nông dân đã áp dụng công nghệ việt khác và gắn mác với việc duy sớn hoàn tất cho từng gốc cây lại không chỉ tiêu thụ trong nước mà còn thế giới sang cả châu âu mỹ nhật bản bên cạnh cây nhà như làm điệu chào tàu các chống quân cũng đang được hồi sinh mạnh mẽ tại các câu lạc bộ thanh niên nhưng eo độ tuổi theo học xùm xĩm trong cao xài ngân gà đi câu hát cổ tôi tin rằng gấm văn hoá hồng phục rất đẹp nên những chuyện này sẽ không bao giờ càng. thay thế buổi chiều bên dòng sông luật vừa anh thay ét hay nhắc nhà chúng ta về luật miền quê yên bình thơ mà giá trị truyền thống tăng lên đằng đầu do trời buồn.",
+  "segments": [
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "phổ hiến xưa kia là thơ ngại sập mốt lớn nhất kinh kỳ thứ nhì phổ hiến."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "ở nhiều thời gian có ý tư sơ sinh bấy nhiêu hiện nay hàng trăm hộ nông dân đã áp dụng công nghệ việt khác và gắn mác với việc duy sớn hoàn tất cho từng gốc cây lại không chỉ tiêu thụ trong nước mà còn thế giới sang cả châu âu mỹ nhật bản bên cạnh cây nhà như làm điệu chào tàu các chống quân cũng đang được hồi sinh mạnh mẽ tại các câu lạc bộ thanh niên nhưng eo độ tuổi theo học xùm xĩm trong cao xài ngân gà đi câu hát cổ tôi tin rằng gấm văn hoá hồng phục rất đẹp nên những chuyện này sẽ không bao giờ càng."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 60.12,
+      "text": "thay thế buổi chiều bên dòng sông luật vừa anh thay ét hay nhắc nhà chúng ta về luật miền quê yên bình thơ mà giá trị truyền thống tăng lên đằng đầu do trời buồn."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 5.196
+  }
+}

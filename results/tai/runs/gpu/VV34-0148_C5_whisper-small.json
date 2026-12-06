@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0148",
+  "source_file": "VV34-0148_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "5900971d57d8803eb46346006803659a84188d5a2c9d9734fab1080baa48b629",
+  "original_source_sha256": "c6606e144dd34569959b65376faef68b89b6b1ced2b07216ff00648dbb392fc9",
+  "condition": "C5",
+  "duration_seconds": 47.3,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Lạng lọc cái lạng quê lực lói bàn quân viên tâm mà là trước đội mới viễn ra càng dứa hội hơn được têm là việc lắm với những biến đọc thông đồ truyền tâm, để thách thức cam go của cạnh cách cực đất cùng với những biến chứng, căn bệnh quan liêu, cửa quyết cấp, gây bề kết cánh của một số người nhân danh danh đạc, dự dụng vi tín của đạc của tập thể để mưu cầu danh viên cho chính mình kết vấn mưu tính, thanh chừng lẫn nhau giữa các chi phái, thường họ, để thanh giánh quyền lợi, mâm trên mâm vừa cho tỏa, người thân và gia đình hoặc đã chính trình tống của người dân nơi đây càng khốn khổ hơn, rơi vào bi kinh.",
+  "segments": [
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 25.0,
+      "text": "Lạng lọc cái lạng quê lực lói bàn quân viên tâm mà là trước đội mới viễn ra càng dứa hội hơn được têm là việc lắm với những biến đọc thông đồ truyền tâm, để thách thức cam go của cạnh cách cực đất cùng với những biến chứng, căn bệnh quan liêu, cửa quyết cấp, gây bề kết cánh của một số người nhân danh danh đạc,"
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0002",
+      "start_seconds": 25.0,
+      "end_seconds": 47.0,
+      "text": "dự dụng vi tín của đạc của tập thể để mưu cầu danh viên cho chính mình kết vấn mưu tính, thanh chừng lẫn nhau giữa các chi phái, thường họ, để thanh giánh quyền lợi, mâm trên mâm vừa cho tỏa, người thân và gia đình hoặc đã chính trình tống của người dân nơi đây càng khốn khổ hơn, rơi vào bi kinh."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 2.778
+  }
+}

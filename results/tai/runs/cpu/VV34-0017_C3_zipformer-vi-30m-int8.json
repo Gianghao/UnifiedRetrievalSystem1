@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0017",
+  "source_file": "VV34-0017_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "6a8a522b33ea4152263c51310ea38a77432f4dbb98241af81d17c26a33f5fdd2",
+  "original_source_sha256": "c0cc6b53d1f566499f6129edd1863e9909202936c8bfc27c032125fe5cc0e485",
+  "condition": "C3",
+  "duration_seconds": 70.0625,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "MÙA XUÂN NĂM MỘT NGHÌN BẢY TRĂM TÁM CHÍN VUA QUANG TRUNG ĐẠI PHÁ QUÂN THANH LÊ CHIÊU THỐNG LẠI CHẠY THEO QUÂN THANH ĐỊNH TINH KẾ PHỤC QUỐC TIẾP TRẦN DANH ÁN Ở LẠI LẦN TRỐN TRONG DÂN GIAN VUA QUANG TRUNG CỬ NGÔ THỜI NHẬM NHIỀU LẦN ĐẾN MỜI ÔNG RA LÀM VIỆC NHƯNG ÔNG KIÊN QUYẾT CỰ TUYỆT TỎ RÕ MỘT LÒNG CHUNG VỚI NHÀ LÊ QUA CÂU THƠ NGƯỜI SAU BÊN MỘ DƠ TAY TRỎ TIẾN SĨ ĐỜI LÊ CŨ HỌ TRẦN TRONG THỜI GIAN LÁNH MẠN NÀY TRẦN DANH ÁN ĐÃ GẶP NGUYỄN GIA THIỀU MỘT CỰU THẦN NHÀ LÊ CŨNG KIÊN QUYẾT CỰ TUYỆT LÀM QUAN VỚI TÂY SƠN HAI VỊ CỰU CÔNG THẦN NÀY CÙNG CHÍ KHÍ LẠI LÀ HAI NHÀ THƠ LỚN RẤT Ý HỢP TÂM ĐẦU ĐÃ GẶP NHAU LÀ BÀN CHUYỆN THƠ PHÚ MỘT LẦN NGUYỄN GIA THIỀU ĐỌC CHO BẠN NGHE BÀI THƠ KHÓC THỊ BẰNG MỚI LÀM CÓ CÂU ĐẬP MẢNH GƯƠNG RA TÌM LẤY BÓNG KHÉP MANH ÁO LẠI ĐỂ RIÊNG HƠI TRẦN DANH ÁN THÁN PHỤC THƠ QUỐC ÂM CŨNG BÓNG BẨY SÂU SẮC BÈN DIỄN GIẢI RA HÁN VĂN ĐỂ SO SÁNH PHÁ TOÁI LĂNG HOA TẦM CỰU ẢNH TRƯỜNG PHONG KHÂM TỬ HỘ DƯ HƯƠNG",
+  "segments": [
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.72,
+      "text": "MÙA XUÂN"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0002",
+      "start_seconds": 1.8,
+      "end_seconds": 16.92,
+      "text": "NĂM MỘT NGHÌN BẢY TRĂM TÁM CHÍN VUA QUANG TRUNG ĐẠI PHÁ QUÂN THANH LÊ CHIÊU THỐNG LẠI CHẠY THEO QUÂN THANH ĐỊNH TINH KẾ PHỤC QUỐC TIẾP TRẦN DANH ÁN Ở LẠI LẦN TRỐN TRONG DÂN GIAN VUA QUANG TRUNG CỬ NGÔ THỜI NHẬM NHIỀU LẦN ĐẾN MỜI ÔNG RA"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0003",
+      "start_seconds": 16.92,
+      "end_seconds": 32.04,
+      "text": "LÀM VIỆC NHƯNG ÔNG KIÊN QUYẾT CỰ TUYỆT TỎ RÕ MỘT LÒNG CHUNG VỚI NHÀ LÊ QUA CÂU THƠ NGƯỜI SAU BÊN MỘ DƠ TAY TRỎ TIẾN SĨ ĐỜI LÊ CŨ HỌ TRẦN TRONG THỜI GIAN LÁNH MẠN NÀY TRẦN DANH ÁN ĐÃ GẶP NGUYỄN GIA THIỀU MỘT"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0004",
+      "start_seconds": 32.04,
+      "end_seconds": 47.08,
+      "text": "CỰU THẦN NHÀ LÊ CŨNG KIÊN QUYẾT CỰ TUYỆT LÀM QUAN VỚI TÂY SƠN HAI VỊ CỰU CÔNG THẦN NÀY CÙNG CHÍ KHÍ LẠI LÀ HAI NHÀ THƠ LỚN RẤT Ý HỢP TÂM ĐẦU ĐÃ GẶP NHAU LÀ BÀN CHUYỆN THƠ PHÚ MỘT LẦN NGUYỄN GIA THIỀU ĐỌC"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0005",
+      "start_seconds": 47.08,
+      "end_seconds": 62.2,
+      "text": "CHO BẠN NGHE BÀI THƠ KHÓC THỊ BẰNG MỚI LÀM CÓ CÂU ĐẬP MẢNH GƯƠNG RA TÌM LẤY BÓNG KHÉP MANH ÁO LẠI ĐỂ RIÊNG HƠI TRẦN DANH ÁN THÁN PHỤC THƠ QUỐC ÂM CŨNG BÓNG BẨY SÂU SẮC BÈN DIỄN GIẢI RA HÁN"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0006",
+      "start_seconds": 62.2,
+      "end_seconds": 69.8,
+      "text": "VĂN ĐỂ SO SÁNH PHÁ TOÁI LĂNG HOA TẦM CỰU ẢNH TRƯỜNG PHONG KHÂM TỬ HỘ DƯ HƯƠNG"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.525
+  }
+}

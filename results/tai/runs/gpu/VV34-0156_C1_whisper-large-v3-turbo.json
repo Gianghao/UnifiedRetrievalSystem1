@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0156",
+  "source_file": "VV34-0156_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "94c683326ab4215ae179b526041e3a82129ef12a1027270ce3f2063f37411156",
+  "original_source_sha256": "a920021f3e6e432db65bb83eb469a42913e009aae0319c18d7bb407c35235d48",
+  "condition": "C1",
+  "duration_seconds": 61.38,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Đây là bảng tàu cho thế hệ bác đọc dùng những điểm kiểu được truyền thống với những người ngọt, những người thợ mộng rất cường, không biết được thế. Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn Cái cuốc, một rổ bát, một ít cuối, cái hòm đã mọt, trong hòm, một bên được gạo, cả trích, cả mặt đông, một bên được quần áo, bên dưới, lò, ít than, cái móc lò, cặp, nhận, đồ cuối, đẹp, đẹp, đẹp, đẹp.",
+  "segments": [
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 12.1,
+      "text": "Đây là bảng tàu cho thế hệ bác đọc dùng những điểm kiểu được truyền thống với những người ngọt, những người thợ mộng rất cường, không biết được thế."
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0002",
+      "start_seconds": 12.1,
+      "end_seconds": 42.08,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0003",
+      "start_seconds": 42.1,
+      "end_seconds": 60.86,
+      "text": "Cái cuốc, một rổ bát, một ít cuối, cái hòm đã mọt, trong hòm, một bên được gạo, cả trích, cả mặt đông, một bên được quần áo, bên dưới, lò, ít than, cái móc lò, cặp, nhận, đồ cuối, đẹp, đẹp, đẹp, đẹp."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 2.055
+  }
+}

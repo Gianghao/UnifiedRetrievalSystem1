@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0008",
+  "source_file": "VV34-0008_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "9b8ee227f98f8b75271f21014632b12951aa7a0a555b5030b6e7a58b8dbc41e8",
+  "original_source_sha256": "ad5488d657b29424c777825342f7421ad9d4bbf8a680d8c3e7bca41f967176dd",
+  "condition": "C2",
+  "duration_seconds": 62.005,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Vùa đốc yên trở lại nhỏ mặt nay bởi lúc một mọc giới đăng bổng khổ lên, chạy vào mắt, thì không hay bỏ hay. Nhưng giống như cả thành phố để kết niệm các bác phố bị tạo trưởng, không có lửu sức trong ngón nghệ. Nên bác phố cho đêm hay miếng lợi, khi bác xuống thì ngoài sân án đúng, Có một trong những người vụ trật linh hãi nghe, có một lần đẹp, tiêu cọng thẳng hãng, và có một lần đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, Đã có sân tọc nhiều mọi người ra sự phản xuất, phải thiết kiện nâng cao cảnh giác cho những âm ước nhạc thủ quay.",
+  "segments": [
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 12.0,
+      "text": "Vùa đốc yên trở lại nhỏ mặt nay bởi lúc một mọc giới đăng bổng khổ lên, chạy vào mắt, thì không hay bỏ hay."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0002",
+      "start_seconds": 12.0,
+      "end_seconds": 18.0,
+      "text": "Nhưng giống như cả thành phố để kết niệm các bác phố bị tạo trưởng, không có lửu sức trong ngón nghệ."
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0003",
+      "start_seconds": 18.0,
+      "end_seconds": 24.0,
+      "text": "Nên bác phố cho đêm hay miếng lợi, khi bác xuống thì ngoài sân án đúng,"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0004",
+      "start_seconds": 24.0,
+      "end_seconds": 54.0,
+      "text": "Có một trong những người vụ trật linh hãi nghe, có một lần đẹp, tiêu cọng thẳng hãng, và có một lần đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp, đẹp,"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0005",
+      "start_seconds": 54.0,
+      "end_seconds": 56.92,
+      "text": "Đã có sân tọc nhiều mọi người ra sự phản xuất,"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0006",
+      "start_seconds": 56.92,
+      "end_seconds": 60.52,
+      "text": "phải thiết kiện nâng cao cảnh giác cho những âm ước nhạc thủ quay."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.742
+  }
+}

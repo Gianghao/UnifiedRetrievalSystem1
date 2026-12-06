@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0008",
+  "source_file": "VV34-0008_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "a0570e61421da2d7433d9d5ddd59da9d8324bbcb6c76c12472567608079d70e7",
+  "original_source_sha256": "ad5488d657b29424c777825342f7421ad9d4bbf8a680d8c3e7bca41f967176dd",
+  "condition": "C3",
+  "duration_seconds": 62.005,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Mùa đông nhưng nền trời nhẹ nhõm Màn mây mỗi lúc một bóng dần Nắng cũng không nên trải vào ấm mát Không ai bỏ ai Nhưng dường như cả thành phố đều biết Đêm qua bác hồ nghỉ tại trường Học của lữ sinh trong ngõ nghẹ Nên bà con kêu đến ngày một đông Khi bác hồ bác xuống Thì ngoài sân đã đông nghìn Còn trong nhà Ngày hồi trật mấy tháng ấy Bác lần lần tiếp cận đoàn hoàng gai Quảng Yên rồi Kiên An Đến đoàn chủ nhà ảnh phòng Người ân gần họ thăm các đoàn Về tình hình sản xuất, lễ giấu nhân dân Nhất là công nhân, nông dân Từ sau ngày cách bản thành công đã có thay đổi gì nhiều chưa Công tác diễn dọc đó Diễn dọc rốt luận địa phương cơ sở thế nào Rồi bảo nói xưa qua Về chuyện bác và đoàn chính phủ ta đi thăm Và đàm phán với chính phủ Pháp Trong khi nói chuyện Bác luôn khẳng định về sức mạnh đoàn kết dân tộc Đắc nhận mỗi người do sức sản xuất thời tiết kiệm nâng cao cảnh giác trong mọi âm mưu của kẻ thù.",
+  "segments": [
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 5.68,
+      "text": "Mùa đông nhưng nền trời nhẹ nhõm"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0002",
+      "start_seconds": 5.68,
+      "end_seconds": 7.68,
+      "text": "Màn mây mỗi lúc một bóng dần"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0003",
+      "start_seconds": 7.68,
+      "end_seconds": 10.2,
+      "text": "Nắng cũng không nên trải vào ấm mát"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0004",
+      "start_seconds": 10.2,
+      "end_seconds": 11.52,
+      "text": "Không ai bỏ ai"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0005",
+      "start_seconds": 11.52,
+      "end_seconds": 14.14,
+      "text": "Nhưng dường như cả thành phố đều biết"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0006",
+      "start_seconds": 14.14,
+      "end_seconds": 15.62,
+      "text": "Đêm qua bác hồ nghỉ tại trường"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0007",
+      "start_seconds": 15.62,
+      "end_seconds": 17.6,
+      "text": "Học của lữ sinh trong ngõ nghẹ"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0008",
+      "start_seconds": 17.6,
+      "end_seconds": 20.68,
+      "text": "Nên bà con kêu đến ngày một đông"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0009",
+      "start_seconds": 20.68,
+      "end_seconds": 22.72,
+      "text": "Khi bác hồ bác xuống"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0010",
+      "start_seconds": 22.72,
+      "end_seconds": 24.06,
+      "text": "Thì ngoài sân đã đông nghìn"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0011",
+      "start_seconds": 24.06,
+      "end_seconds": 25.14,
+      "text": "Còn trong nhà"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0012",
+      "start_seconds": 25.14,
+      "end_seconds": 26.88,
+      "text": "Ngày hồi trật mấy tháng ấy"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0013",
+      "start_seconds": 26.88,
+      "end_seconds": 29.6,
+      "text": "Bác lần lần tiếp cận đoàn hoàng gai"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0014",
+      "start_seconds": 29.6,
+      "end_seconds": 30.88,
+      "text": "Quảng Yên rồi Kiên An"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0015",
+      "start_seconds": 30.88,
+      "end_seconds": 33.0,
+      "text": "Đến đoàn chủ nhà ảnh phòng"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0016",
+      "start_seconds": 33.0,
+      "end_seconds": 34.98,
+      "text": "Người ân gần họ thăm các đoàn"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0017",
+      "start_seconds": 34.98,
+      "end_seconds": 37.28,
+      "text": "Về tình hình sản xuất, lễ giấu nhân dân"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0018",
+      "start_seconds": 37.28,
+      "end_seconds": 38.96,
+      "text": "Nhất là công nhân, nông dân"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0019",
+      "start_seconds": 38.96,
+      "end_seconds": 42.06,
+      "text": "Từ sau ngày cách bản thành công đã có thay đổi gì nhiều chưa"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0020",
+      "start_seconds": 42.06,
+      "end_seconds": 43.84,
+      "text": "Công tác diễn dọc đó"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0021",
+      "start_seconds": 43.84,
+      "end_seconds": 45.78,
+      "text": "Diễn dọc rốt luận địa phương cơ sở thế nào"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0022",
+      "start_seconds": 45.78,
+      "end_seconds": 47.36,
+      "text": "Rồi bảo nói xưa qua"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0023",
+      "start_seconds": 47.36,
+      "end_seconds": 49.28,
+      "text": "Về chuyện bác và đoàn chính phủ ta đi thăm"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0024",
+      "start_seconds": 49.28,
+      "end_seconds": 50.94,
+      "text": "Và đàm phán với chính phủ Pháp"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0025",
+      "start_seconds": 50.94,
+      "end_seconds": 52.2,
+      "text": "Trong khi nói chuyện"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0026",
+      "start_seconds": 52.2,
+      "end_seconds": 54.76,
+      "text": "Bác luôn khẳng định về sức mạnh đoàn kết dân tộc"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0027",
+      "start_seconds": 54.76,
+      "end_seconds": 56.66,
+      "text": "Đắc nhận mỗi người do sức sản xuất"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0028",
+      "start_seconds": 56.66,
+      "end_seconds": 58.56,
+      "text": "thời tiết kiệm nâng cao cảnh giác"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0029",
+      "start_seconds": 58.56,
+      "end_seconds": 59.82,
+      "text": "trong mọi âm mưu của kẻ thù."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 9.98
+  }
+}

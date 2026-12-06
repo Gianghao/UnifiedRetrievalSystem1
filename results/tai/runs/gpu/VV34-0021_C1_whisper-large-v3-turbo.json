@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0021",
+  "source_file": "VV34-0021_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "3883d99f2474531527596d88c6a1b43a071e3b5c0d80b062e1d9731fe6380e93",
+  "original_source_sha256": "321c9844bf8459eb2ed4c69e0f487bd9c6d91db65f0e0c18c657cd4de6da455f",
+  "condition": "C1",
+  "duration_seconds": 57.6575,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Xin chào quý vị khán giả của bản tin Đô Thị 24 giờ, tôi đang đúng tại nút rau vành đa 4, nơi vừa chính thức thành thành hệ thống làn đường ưu tiên cho xe điện tự hành và xe đạp chở lực. Đây là một bước tiến quan trọng trong lộ trình đưa Hà Nội trở thành tháng của sách bền vụn vào năm 2030. Sáng nay, thời tiết Hà Nội có chiếc xe lạnh đặc trưng của những ngày cuối xuân, một bác cao tuổi đang đi dạo trên bữa hè với lát giá tự nhiên đã thức lên. Cái rời này mà đạp xe đi bắt phố thì đúng là nhất Thật vậy, sự thay đổi không chỉ nằm ở hạ tầng mà còn ở gió quen của người dân Theo ghi nhật của chúng tôi, lưu lượng xe cá nhân chạy xăng tại khu vực Ludo đã giảm 15% so với cùng tháng năm ngoái Theo vào đó, hệ thống Skyland, tàu điện trên cao tuyến số 3 đã đạt tống xuất phục tối đa vào cao điểm Để hiểu rõ hơn về cảm nhận của người dân Chúng tôi đã có cuộc trò chuyện nhẫn với ông Nguyễn Văn Tú Một người dân gắn bò với phục vụ hơn 60 năm",
+  "segments": [
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 11.5,
+      "text": "Xin chào quý vị khán giả của bản tin Đô Thị 24 giờ, tôi đang đúng tại nút rau vành đa 4, nơi vừa chính thức thành thành hệ thống làn đường ưu tiên cho xe điện tự hành và xe đạp chở lực."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0002",
+      "start_seconds": 12.0,
+      "end_seconds": 17.08,
+      "text": "Đây là một bước tiến quan trọng trong lộ trình đưa Hà Nội trở thành tháng của sách bền vụn vào năm 2030."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0003",
+      "start_seconds": 18.08,
+      "end_seconds": 25.9,
+      "text": "Sáng nay, thời tiết Hà Nội có chiếc xe lạnh đặc trưng của những ngày cuối xuân, một bác cao tuổi đang đi dạo trên bữa hè với lát giá tự nhiên đã thức lên."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0004",
+      "start_seconds": 25.9,
+      "end_seconds": 30.2,
+      "text": "Cái rời này mà đạp xe đi bắt phố thì đúng là nhất"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0005",
+      "start_seconds": 30.2,
+      "end_seconds": 34.54,
+      "text": "Thật vậy, sự thay đổi không chỉ nằm ở hạ tầng mà còn ở gió quen của người dân"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0006",
+      "start_seconds": 34.54,
+      "end_seconds": 41.68,
+      "text": "Theo ghi nhật của chúng tôi, lưu lượng xe cá nhân chạy xăng tại khu vực Ludo đã giảm 15% so với cùng tháng năm ngoái"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0007",
+      "start_seconds": 41.68,
+      "end_seconds": 48.8,
+      "text": "Theo vào đó, hệ thống Skyland, tàu điện trên cao tuyến số 3 đã đạt tống xuất phục tối đa vào cao điểm"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0008",
+      "start_seconds": 48.8,
+      "end_seconds": 51.22,
+      "text": "Để hiểu rõ hơn về cảm nhận của người dân"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0009",
+      "start_seconds": 51.22,
+      "end_seconds": 54.22,
+      "text": "Chúng tôi đã có cuộc trò chuyện nhẫn với ông Nguyễn Văn Tú"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0010",
+      "start_seconds": 54.22,
+      "end_seconds": 56.72,
+      "text": "Một người dân gắn bò với phục vụ hơn 60 năm"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 2.841
+  }
+}

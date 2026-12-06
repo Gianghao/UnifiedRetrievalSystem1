@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0024",
+  "source_file": "VV34-0024_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "860ede2148916cd3d9ad95c394eabd154cc473cce1e66666f45c9d9b4bba42cc",
+  "original_source_sha256": "db8cd1548de326ed90b7253cb93b85c4d8064385aaae5bf1a01603398e14e440",
+  "condition": "C0",
+  "duration_seconds": 50.4,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Viên trí, anh còn có khoảng tới gian ghỉ ngơi sau trận đánh, và này cũng lo chuyện vận con đi em ạ, đừng kén chọn làm gì cho drum ra. Mẹ lo cho em lắm, cứ mỗi lần nổ xuống ở Hàm Thông là mẹ lại thơ dài. Chết chửa, anh từng đau khổ với tình, vậy mà anh đã muốn tôi yên ổn sao? Anh muốn có đối nhóc thắc lương cho mẹ, cục thân chưa, anh chứa cho mình sự chối bỏ và sự chất nhận đến đau lòng? Anh vết thư cho tôi thật dài, tôi nào tin lại nhận được là thư giấy cụm như vậy? Thời đó, người ta có nghĩa có tình hay nợ quảng đi nội khác cao chờ thư của người lính? Anh bảo rối chơi nó mắc, được nghĩa ở quảng bình một vài ngày để cùng cố cho anh em vào pezo? Anh liền đi tìm chị Tâm, trời cũng có mắt nên máy anh thìm ra lối của chị Tâm.",
+  "segments": [
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 15.0,
+      "text": "Viên trí, anh còn có khoảng tới gian ghỉ ngơi sau trận đánh, và này cũng lo chuyện vận con đi em ạ, đừng kén chọn làm gì cho drum ra. Mẹ lo cho em lắm, cứ mỗi lần nổ xuống ở Hàm Thông là mẹ lại thơ dài."
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0002",
+      "start_seconds": 15.0,
+      "end_seconds": 20.46,
+      "text": "Chết chửa, anh từng đau khổ với tình, vậy mà anh đã muốn tôi yên ổn sao?"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0003",
+      "start_seconds": 20.46,
+      "end_seconds": 27.36,
+      "text": "Anh muốn có đối nhóc thắc lương cho mẹ, cục thân chưa, anh chứa cho mình sự chối bỏ và sự chất nhận đến đau lòng?"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0004",
+      "start_seconds": 27.36,
+      "end_seconds": 33.52,
+      "text": "Anh vết thư cho tôi thật dài, tôi nào tin lại nhận được là thư giấy cụm như vậy?"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0005",
+      "start_seconds": 33.52,
+      "end_seconds": 38.64,
+      "text": "Thời đó, người ta có nghĩa có tình hay nợ quảng đi nội khác cao chờ thư của người lính?"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0006",
+      "start_seconds": 38.64,
+      "end_seconds": 44.08,
+      "text": "Anh bảo rối chơi nó mắc, được nghĩa ở quảng bình một vài ngày để cùng cố cho anh em vào pezo?"
+    },
+    {
+      "source_id": "VV34-0024",
+      "segment_id": "VV34-0024:segment:0007",
+      "start_seconds": 44.08,
+      "end_seconds": 50.08,
+      "text": "Anh liền đi tìm chị Tâm, trời cũng có mắt nên máy anh thìm ra lối của chị Tâm."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.531
+  }
+}

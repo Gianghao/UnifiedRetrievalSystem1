@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0021",
+  "source_file": "VV34-0021_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "3883d99f2474531527596d88c6a1b43a071e3b5c0d80b062e1d9731fe6380e93",
+  "original_source_sha256": "321c9844bf8459eb2ed4c69e0f487bd9c6d91db65f0e0c18c657cd4de6da455f",
+  "condition": "C1",
+  "duration_seconds": 57.6575,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Xin chào quý vị khán giả của bản tin đô thị 24h. Tôi đang đứng tại nút rau vành đai 4, nơi vừa chính thức thành thành hệ thống làn đường ưu tiên cho xe điện tự hành xe đạp chậm lửa. Đây là một bước tiến quan trọng trong lộ trình đưa Hà Nội trở thành thành phố xanh bền vững vào năm 2030. Sáng nay, thời tiết Hà Nội có chút xe nạnh đặc trưng của những ngày cuối xuân. Một bác cao tuổi đang với lát giá tự nhiên đã thức lên. Cái dài này mà đạp xe đi bắt phố thì đúng là nhất. Thật vậy, sự thay đổi không chỉ nằm ở hạng tầng mà còn ở sở quen của người dân. Theo ghi nhật của chúng tôi, lưu lượng xe cá nhân chạy xăng tại khu vực Ludo đã đạt 15% so với cùng thứ năm ngoái. Thế vào đó, hệ thống Skyline, tàu điện trên cao tuyến số 3 đã đạt tốn xuất phục tối đa vào góc cao điểm. Để hiểu rõ hơn về cảm nhận của người dân, Chúng tôi đã có cuộc trò chuyện với ông Nguyễn Văn Tú Một cư dân gắn bò Một cục bộ 60 năm",
+  "segments": [
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.16,
+      "text": "Xin chào quý vị khán giả của bản tin đô thị 24h. Tôi đang đứng tại nút rau vành đai 4, nơi vừa chính"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0002",
+      "start_seconds": 8.16,
+      "end_seconds": 13.26,
+      "text": "thức thành thành hệ thống làn đường ưu tiên cho xe điện tự hành xe đạp chậm lửa. Đây là một bước tiến"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0003",
+      "start_seconds": 13.26,
+      "end_seconds": 18.96,
+      "text": "quan trọng trong lộ trình đưa Hà Nội trở thành thành phố xanh bền vững vào năm 2030. Sáng nay,"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0004",
+      "start_seconds": 18.96,
+      "end_seconds": 23.64,
+      "text": "thời tiết Hà Nội có chút xe nạnh đặc trưng của những ngày cuối xuân. Một bác cao tuổi đang"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0005",
+      "start_seconds": 23.64,
+      "end_seconds": 25.92,
+      "text": "với lát giá tự nhiên đã thức lên."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0006",
+      "start_seconds": 26.88,
+      "end_seconds": 30.18,
+      "text": "Cái dài này mà đạp xe đi bắt phố thì đúng là nhất."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0007",
+      "start_seconds": 30.64,
+      "end_seconds": 32.9,
+      "text": "Thật vậy, sự thay đổi không chỉ nằm ở hạng tầng"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0008",
+      "start_seconds": 32.9,
+      "end_seconds": 34.52,
+      "text": "mà còn ở sở quen của người dân."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0009",
+      "start_seconds": 35.12,
+      "end_seconds": 36.28,
+      "text": "Theo ghi nhật của chúng tôi,"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0010",
+      "start_seconds": 36.78,
+      "end_seconds": 39.18,
+      "text": "lưu lượng xe cá nhân chạy xăng tại khu vực Ludo"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0011",
+      "start_seconds": 39.18,
+      "end_seconds": 41.64,
+      "text": "đã đạt 15% so với cùng thứ năm ngoái."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0012",
+      "start_seconds": 42.18,
+      "end_seconds": 44.16,
+      "text": "Thế vào đó, hệ thống Skyline,"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0013",
+      "start_seconds": 44.66,
+      "end_seconds": 46.1,
+      "text": "tàu điện trên cao tuyến số 3"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0014",
+      "start_seconds": 46.1,
+      "end_seconds": 48.8,
+      "text": "đã đạt tốn xuất phục tối đa vào góc cao điểm."
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0015",
+      "start_seconds": 49.42,
+      "end_seconds": 51.22,
+      "text": "Để hiểu rõ hơn về cảm nhận của người dân,"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0016",
+      "start_seconds": 51.22,
+      "end_seconds": 54.22,
+      "text": "Chúng tôi đã có cuộc trò chuyện với ông Nguyễn Văn Tú"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0017",
+      "start_seconds": 54.22,
+      "end_seconds": 55.36,
+      "text": "Một cư dân gắn bò"
+    },
+    {
+      "source_id": "VV34-0021",
+      "segment_id": "VV34-0021:segment:0018",
+      "start_seconds": 55.36,
+      "end_seconds": 56.72,
+      "text": "Một cục bộ 60 năm"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 9.487
+  }
+}

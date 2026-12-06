@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0053",
+  "source_file": "VV34-0053_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "1513c137056450b09a78e1559a51593e28d922234c6b8eaf080d0bc69bfaaf49",
+  "original_source_sha256": "42df897a84bebad906eb57274e2435e69d6ecd079d8f17bb1f05f579815bc1d8",
+  "condition": "C0",
+  "duration_seconds": 80.2735,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Gọc theo lối đền thượng, hàng ngàn người dân từ khắp mọi miền tổ quốc đã bắt đầu được về. Hát với mọi năm, các công tác tổ chức năm nay có nhiều điện mới trong việc phân luồng và dụng thực tế ảo để nền dân tình nhậu lịch sư 18 Đài Vũ Hùng. Chúng tôi gặp bác đến tuệ, tên là Hùng, một người dân, gốc về chỉ, đang của quân cháu chuẩn bị mâm lễ, Hoa chia sẻ. Đồ lễ dâng lên, tổ tiên phải tự tay mình chuẩn bị thì mới hành tâm, nhà tôi vào bánh trưng, ra bánh dài từ tờ mờ sáng. Phải làm cẩn thận vậy thì các cụm mới trứng cho làm thành 1 văn 6. Bác phùng quần nói và chỉ tay về đến những gian hàng trưng bài sản phẩm địa phương. Anh xem. Những cái lán trại kia đều được dựng bằng trạc, bưng già, chắc sắn vào mộc mạc, đúng chất vùng trung dù. Cây bường quê tôi nó giả rai như sức sống của người Việt mình vậy, văn hóa phú thọ không chỉ có lễ hội, còn những đêm ác soan bên máy đình cổ. Ác soan, tý sản văn hóa phía vật thể, vần bả bệnh phần cấp của nhân lỡ. Từ đây đã hồi sinh mạnh nha. Tại các phường soan cấp như an thái, phù đức, những hát không bao giờ giúp, những em nhọc mười tuổi đã có thể uống tay, hiệp trân thuận dục theo những điều cách. Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn",
+  "segments": [
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.0,
+      "text": "Gọc theo lối đền thượng, hàng ngàn người dân từ khắp mọi miền tổ quốc đã bắt đầu được về."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0002",
+      "start_seconds": 8.0,
+      "end_seconds": 16.0,
+      "text": "Hát với mọi năm, các công tác tổ chức năm nay có nhiều điện mới trong việc phân luồng và dụng thực tế ảo để nền dân tình nhậu lịch sư 18 Đài Vũ Hùng."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0003",
+      "start_seconds": 16.0,
+      "end_seconds": 23.0,
+      "text": "Chúng tôi gặp bác đến tuệ, tên là Hùng, một người dân, gốc về chỉ, đang của quân cháu chuẩn bị mâm lễ,"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0004",
+      "start_seconds": 23.0,
+      "end_seconds": 32.0,
+      "text": "Hoa chia sẻ. Đồ lễ dâng lên, tổ tiên phải tự tay mình chuẩn bị thì mới hành tâm, nhà tôi vào bánh trưng, ra bánh dài từ tờ mờ sáng."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0005",
+      "start_seconds": 32.0,
+      "end_seconds": 40.6,
+      "text": "Phải làm cẩn thận vậy thì các cụm mới trứng cho làm thành 1 văn 6. Bác phùng quần nói và chỉ tay về đến những gian hàng trưng bài sản phẩm địa phương."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0006",
+      "start_seconds": 40.6,
+      "end_seconds": 49.2,
+      "text": "Anh xem. Những cái lán trại kia đều được dựng bằng trạc, bưng già, chắc sắn vào mộc mạc, đúng chất vùng trung dù."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0007",
+      "start_seconds": 49.2,
+      "end_seconds": 55.34,
+      "text": "Cây bường quê tôi nó giả rai như sức sống của người Việt mình vậy, văn hóa phú thọ không chỉ có lễ hội,"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0008",
+      "start_seconds": 55.86,
+      "end_seconds": 58.42,
+      "text": "còn những đêm ác soan bên máy đình cổ."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0009",
+      "start_seconds": 59.18,
+      "end_seconds": 63.02,
+      "text": "Ác soan, tý sản văn hóa phía vật thể, vần bả bệnh phần cấp của nhân lỡ."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0010",
+      "start_seconds": 64.3,
+      "end_seconds": 65.84,
+      "text": "Từ đây đã hồi sinh mạnh nha."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0011",
+      "start_seconds": 66.86,
+      "end_seconds": 69.42,
+      "text": "Tại các phường soan cấp như an thái, phù đức,"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0012",
+      "start_seconds": 69.94,
+      "end_seconds": 70.96,
+      "text": "những hát không bao giờ giúp,"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0013",
+      "start_seconds": 71.72,
+      "end_seconds": 74.04,
+      "text": "những em nhọc mười tuổi đã có thể uống tay,"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0014",
+      "start_seconds": 74.3,
+      "end_seconds": 76.34,
+      "text": "hiệp trân thuận dục theo những điều cách."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0015",
+      "start_seconds": 79.2,
+      "end_seconds": 80.273,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.784
+  }
+}

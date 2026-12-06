@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0047",
+  "source_file": "VV34-0047_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "b6cdfdee83dba87d680d72c38957f552f56997749411e31ef4b9474c801d6ea3",
+  "original_source_sha256": "50f1e3d777f8805aff9e27a71e539cc49c2ffa37966963d534ea1e270184ff06",
+  "condition": "C4",
+  "duration_seconds": 54.24,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Đó là điều em trân trọng nhất Nhưng nếu giữ khư khư cách hát cũ Rằng các bạn cùng trang lứa sẽ khó nhận Em phối lại trên nhạc lo phi để tạo cảm giác gần gũi, chiêu một chút Nhưng phần luyến lấy, kỹ thuật vang rèn nền nảy Thì em tuyệt đối giữ đúng chuẩn mực của các cụ truyền lại Vâng, em muốn chứng minh rằng Quân họ có thể sống trong tay nghe của người trẻ hàng ngày Chứ không chỉ ở trên sân khấu hội hè Lúc đầu các cụ cũng hơi ngạc nhiên Có cụ còn bảo Sao lại đưa tiếng đàn lạ lẫm thế này vào Nhưng khi nghe kỹ Thế em vẫn giữ được cái tình của con họ Các cụ lại ủng hộ Tại lòng diềm mọi người bây giờ cũng cười hơn nhiều Con họ là người Tình đất Dù đi đâu thế cảnh người ta tụ hợp Em lại nhớ về tiếng hát Giữa các liền anh liền trị quê mình",
+  "segments": [
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 3.48,
+      "text": "Đó là điều em trân trọng nhất"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0002",
+      "start_seconds": 3.48,
+      "end_seconds": 6.02,
+      "text": "Nhưng nếu giữ khư khư cách hát cũ"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0003",
+      "start_seconds": 6.02,
+      "end_seconds": 9.56,
+      "text": "Rằng các bạn cùng trang lứa sẽ khó nhận"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0004",
+      "start_seconds": 9.56,
+      "end_seconds": 13.84,
+      "text": "Em phối lại trên nhạc lo phi để tạo cảm giác gần gũi, chiêu một chút"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0005",
+      "start_seconds": 13.84,
+      "end_seconds": 18.7,
+      "text": "Nhưng phần luyến lấy, kỹ thuật vang rèn nền nảy"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0006",
+      "start_seconds": 18.7,
+      "end_seconds": 21.66,
+      "text": "Thì em tuyệt đối giữ đúng chuẩn mực của các cụ truyền lại"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0007",
+      "start_seconds": 21.66,
+      "end_seconds": 24.46,
+      "text": "Vâng, em muốn chứng minh rằng"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0008",
+      "start_seconds": 24.46,
+      "end_seconds": 28.32,
+      "text": "Quân họ có thể sống trong tay nghe của người trẻ hàng ngày"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0009",
+      "start_seconds": 28.32,
+      "end_seconds": 31.12,
+      "text": "Chứ không chỉ ở trên sân khấu hội hè"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0010",
+      "start_seconds": 31.12,
+      "end_seconds": 33.48,
+      "text": "Lúc đầu các cụ cũng hơi ngạc nhiên"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0011",
+      "start_seconds": 33.48,
+      "end_seconds": 34.46,
+      "text": "Có cụ còn bảo"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0012",
+      "start_seconds": 34.46,
+      "end_seconds": 37.58,
+      "text": "Sao lại đưa tiếng đàn lạ lẫm thế này vào"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0013",
+      "start_seconds": 37.58,
+      "end_seconds": 38.88,
+      "text": "Nhưng khi nghe kỹ"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0014",
+      "start_seconds": 38.88,
+      "end_seconds": 41.28,
+      "text": "Thế em vẫn giữ được cái tình của con họ"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0015",
+      "start_seconds": 41.28,
+      "end_seconds": 42.56,
+      "text": "Các cụ lại ủng hộ"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0016",
+      "start_seconds": 42.56,
+      "end_seconds": 45.7,
+      "text": "Tại lòng diềm mọi người bây giờ cũng cười hơn nhiều"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0017",
+      "start_seconds": 45.7,
+      "end_seconds": 47.04,
+      "text": "Con họ là người"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0018",
+      "start_seconds": 47.04,
+      "end_seconds": 47.82,
+      "text": "Tình đất"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0019",
+      "start_seconds": 47.82,
+      "end_seconds": 49.98,
+      "text": "Dù đi đâu thế cảnh người ta tụ hợp"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0020",
+      "start_seconds": 49.98,
+      "end_seconds": 51.8,
+      "text": "Em lại nhớ về tiếng hát"
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0021",
+      "start_seconds": 51.8,
+      "end_seconds": 53.58,
+      "text": "Giữa các liền anh liền trị quê mình"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 7.04
+  }
+}

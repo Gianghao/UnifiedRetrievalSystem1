@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0379",
+  "source_file": "VV34-0379_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "47591b6a4f1966de034c90453be3927a5e6e4f0b503b6f0fd5729b96e59a6574",
+  "original_source_sha256": "c46d15343af6f849e5045b4e3354b1e90750a13bc97996bad9aaaab4967db40d",
+  "condition": "C5",
+  "duration_seconds": 76.115,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "TUẦN CÓ THẤY MỆNH MANG THƠ NÊN KHI CHUYỂN SANG BỊ HẠT KHOAI CÂU CHỮ CỦA ANH CŨNG BAY BỔNG CHO BỌC NHƯ NHỮNG TỨ THƠ MƯA BỤI PHƠI PHỚI BAY TRÊN MÁI ĐẦU TRÊN TÁO MẸ KHÔNG HỀ GẤT ĐẦU ƯỚT ÁO ÔI THỪA MƯA XƯƠNG HAI LÀ XƯƠNG HAY KHÓI BÚT BƯỚC MẸ ĐI KHỎI NHỮNG CON BẬT MẦM NHO NHÓI DƯỚI CHÂN MÌNH DÁN THÂN LƯNG BẠC CHO GIÓ THỔI CỨ TƯỞNG MẸ THẮP ĐÔI DÒNG RIÊNG HỘ BÊN LỞ BÊN BỒI BÊN NHỚ BÊN THƯƠNG TIẾNG TRÈO ĐÊM XUÂN VỚI NHỮNG CÂU TẢ ĐẦY HÌNH TƯỢNG NHƯ ĐÊM MÙA ĐÔNG Ở BẢN PHIÊN BAN DÀI NHƯ SỢI CHỈ KHÂU TẤM ĐỆM NÚI HỒI XƯA XẸP XUỐNG GÒ NGỰC THIẾU NỮ DƯỚI SÁU GẦY GÒ Ô ĐỆM BÔNG HOA ĐẸP ĐỎ DÁNG MIẾNG THỊT THÔI TRANG VỚI NHỮNG CHUYỆN NGẮN RẤT TRỮ TÌNH TRẺ TRUNG HÒA NHÌN SÍNH ĐANG KỂ VỀ ƯỚC MƠ VÀ DỰ ĐỊNH CỦA HAI ĐỨA NÀY TRÁI TIM HÒA NHƯ ĐƯỢC SƯỞI ẤM BỞI NỤ CƯỜI NGẬP TRÀN VẮNG SỮA CỦA XÍNH ANH KHẼ VUỐT MẤY SỢI TÓC MAI ĐANG BAY CỦA CÔ NHẶT CÁNH HOA ĐÀO DÂY TRÊN VAI CÔ",
+  "segments": [
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0001",
+      "start_seconds": 0.04,
+      "end_seconds": 0.64,
+      "text": "TUẦN"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0002",
+      "start_seconds": 4.2,
+      "end_seconds": 19.52,
+      "text": "CÓ THẤY MỆNH MANG THƠ NÊN KHI CHUYỂN SANG BỊ HẠT KHOAI CÂU CHỮ CỦA ANH CŨNG BAY BỔNG CHO BỌC NHƯ NHỮNG TỨ THƠ MƯA BỤI PHƠI PHỚI BAY TRÊN MÁI ĐẦU TRÊN TÁO MẸ KHÔNG HỀ GẤT ĐẦU ƯỚT ÁO ÔI THỪA MƯA XƯƠNG HAI LÀ"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0003",
+      "start_seconds": 19.52,
+      "end_seconds": 27.28,
+      "text": "XƯƠNG HAY KHÓI BÚT BƯỚC MẸ ĐI KHỎI NHỮNG CON BẬT MẦM NHO NHÓI DƯỚI CHÂN MÌNH DÁN THÂN LƯNG BẠC CHO GIÓ THỔI"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0004",
+      "start_seconds": 28.04,
+      "end_seconds": 40.92,
+      "text": "CỨ TƯỞNG MẸ THẮP ĐÔI DÒNG RIÊNG HỘ BÊN LỞ BÊN BỒI BÊN NHỚ BÊN THƯƠNG TIẾNG TRÈO ĐÊM XUÂN VỚI NHỮNG CÂU TẢ ĐẦY HÌNH TƯỢNG NHƯ ĐÊM MÙA ĐÔNG Ở BẢN PHIÊN"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0005",
+      "start_seconds": 41.48,
+      "end_seconds": 44.84,
+      "text": "BAN DÀI NHƯ SỢI CHỈ KHÂU TẤM ĐỆM"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0006",
+      "start_seconds": 46.36,
+      "end_seconds": 46.96,
+      "text": "NÚI"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0007",
+      "start_seconds": 49.12,
+      "end_seconds": 54.28,
+      "text": "HỒI XƯA XẸP XUỐNG GÒ NGỰC THIẾU NỮ DƯỚI SÁU GẦY GÒ Ô"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0008",
+      "start_seconds": 54.88,
+      "end_seconds": 70.0,
+      "text": "ĐỆM BÔNG HOA ĐẸP ĐỎ DÁNG MIẾNG THỊT THÔI TRANG VỚI NHỮNG CHUYỆN NGẮN RẤT TRỮ TÌNH TRẺ TRUNG HÒA NHÌN SÍNH ĐANG KỂ VỀ ƯỚC MƠ VÀ DỰ ĐỊNH CỦA HAI ĐỨA NÀY TRÁI TIM HÒA NHƯ ĐƯỢC SƯỞI ẤM BỞI NỤ CƯỜI NGẬP TRÀN VẮNG SỮA CỦA XÍNH ANH KHẼ"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0009",
+      "start_seconds": 70.0,
+      "end_seconds": 75.52,
+      "text": "VUỐT MẤY SỢI TÓC MAI ĐANG BAY CỦA CÔ NHẶT CÁNH HOA ĐÀO DÂY TRÊN VAI CÔ"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.721
+  }
+}

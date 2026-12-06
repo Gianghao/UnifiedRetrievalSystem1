@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0000",
+  "source_file": "VV34-0000_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "59ccfd5902027b4ab1ec5405ac8503556025e97a0d647c4b9c640d7bc77d179d",
+  "original_source_sha256": "4e8ef8b2b379e36bef2b662b677102489f0c10365bb5c43e6dbaae33c9d4b73a",
+  "condition": "C0",
+  "duration_seconds": 45.3,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Ý TƯỞNG CUỘC HẸN XUẤT HIỆN XUYÊN SUỐT CHƯƠNG TRÌNH TRONG ĐÓ NỔI BẬT LÀ CUỘC HẸN VỚI TÁO QUÂN CHƯƠNG TRÌNH CÓ SỰ XUẤT HIỆN CỦA GIẢNG TÁO TRONG CHƯƠNG TRÌNH GẶP NHAU CUỐI NĂM TÁO QUÂN THÂN QUEN NHƯ NGHỆ SĨ NHÂN DÂN QUỐC KHÁNH NGHỆ SĨ DÂN DÂN TỰ LONG NGHỆ SĨ ƯU TÚ CHÍ TRUNG NGHỆ SĨ ƯU TÚ QUANG THẮNG NGHỆ SĨ VÂN DUNG VÀ NGHỆ SĨ TRUNG RUỒI ĐÂY ĐỀU LÀ NHỮNG NGHỆ SĨ THƯỜNG XUYÊN GÓP MẶT TRONG RẤT NHIỀU CHƯƠNG TRÌNH BỘ PHIM CỦA ĐÀI TRUYỀN HÌNH VIỆT NAM ĐẶC BIỆT LÀ TRÊN KÊNH VTV BA",
+  "segments": [
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.8,
+      "text": "Ý TƯỞNG"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0002",
+      "start_seconds": 2.96,
+      "end_seconds": 15.08,
+      "text": "CUỘC HẸN XUẤT HIỆN XUYÊN SUỐT CHƯƠNG TRÌNH TRONG ĐÓ NỔI BẬT LÀ CUỘC HẸN VỚI TÁO QUÂN CHƯƠNG TRÌNH CÓ SỰ XUẤT HIỆN CỦA GIẢNG TÁO TRONG CHƯƠNG TRÌNH GẶP NHAU CUỐI NĂM TÁO QUÂN"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0003",
+      "start_seconds": 15.52,
+      "end_seconds": 31.04,
+      "text": "THÂN QUEN NHƯ NGHỆ SĨ NHÂN DÂN QUỐC KHÁNH NGHỆ SĨ DÂN DÂN TỰ LONG NGHỆ SĨ ƯU TÚ CHÍ TRUNG NGHỆ SĨ ƯU TÚ QUANG THẮNG NGHỆ SĨ VÂN DUNG VÀ NGHỆ SĨ TRUNG RUỒI ĐÂY ĐỀU LÀ NHỮNG"
+    },
+    {
+      "source_id": "VV34-0000",
+      "segment_id": "VV34-0000:segment:0004",
+      "start_seconds": 31.08,
+      "end_seconds": 44.6,
+      "text": "NGHỆ SĨ THƯỜNG XUYÊN GÓP MẶT TRONG RẤT NHIỀU CHƯƠNG TRÌNH BỘ PHIM CỦA ĐÀI TRUYỀN HÌNH VIỆT NAM ĐẶC BIỆT LÀ TRÊN KÊNH VTV BA"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 1.848
+  }
+}

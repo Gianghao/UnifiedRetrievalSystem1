@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0017",
+  "source_file": "VV34-0017_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "6ea52ddcc75a74e6b42acde9798db29efa30f8953fa8aa443b20b8478e7f5a36",
+  "original_source_sha256": "c0cc6b53d1f566499f6129edd1863e9909202936c8bfc27c032125fe5cc0e485",
+  "condition": "C4",
+  "duration_seconds": 70.0625,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Mùa xuân năm 1709, vua Quang Trung đại phá quân thanh, Lê Triều Thống lại trệ theo quân thanh định tình kế phục quốc tiếp. Trần danh án ở lại trốn trong dân gian. Vua Quang Trung cử ngô thờ nhậm, nhiều lần đến mời ông ra làm việc, nhưng ông kiên quyết cự tuyệt tỏ rõ một lòng chung với nhà Lê qua câu thơ. Người sau bên mộ dơ tay trỏ, tiến sĩ đời Lê cố hội Trần. Trong thời gian lãnh mạng này, Trần Danh Án đã gặp Nguyễn Gia Thiều Một cựu thần nhà Lê cũng kiên quyết cự Việt làm quan với Tây Sơn Hai vị cựu công thần này cùng trí khí là hai nhà thơ lớn Rất ý hợp tâm đầu, đã gặp nhau là bản chuyện thơ phú Một lần, Nguyễn Gia Thiều đọc cho bạn nghe bài thơ Khóc Thị Bằng mới làm có câu Đập ảnh gương ra tìm lấy bóng, khép manh áo lại để riêng hơi Trần danh án thán phục thơ Quốc âm cũng bóng bẩy sâu sắc Trần diễn giải ra hán văn Để so sánh Phá tói lăng hoa tầm cựu ảnh Trùng phong khát tử Hộ dư hương",
+  "segments": [
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0001",
+      "start_seconds": 1.0,
+      "end_seconds": 9.68,
+      "text": "Mùa xuân năm 1709, vua Quang Trung đại phá quân thanh, Lê Triều Thống lại trệ theo quân thanh định tình kế phục quốc tiếp."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0002",
+      "start_seconds": 10.28,
+      "end_seconds": 12.76,
+      "text": "Trần danh án ở lại trốn trong dân gian."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0003",
+      "start_seconds": 13.34,
+      "end_seconds": 22.04,
+      "text": "Vua Quang Trung cử ngô thờ nhậm, nhiều lần đến mời ông ra làm việc, nhưng ông kiên quyết cự tuyệt tỏ rõ một lòng chung với nhà Lê qua câu thơ."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0004",
+      "start_seconds": 22.32,
+      "end_seconds": 27.14,
+      "text": "Người sau bên mộ dơ tay trỏ, tiến sĩ đời Lê cố hội Trần."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0005",
+      "start_seconds": 27.14,
+      "end_seconds": 31.46,
+      "text": "Trong thời gian lãnh mạng này, Trần Danh Án đã gặp Nguyễn Gia Thiều"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0006",
+      "start_seconds": 31.46,
+      "end_seconds": 35.88,
+      "text": "Một cựu thần nhà Lê cũng kiên quyết cự Việt làm quan với Tây Sơn"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0007",
+      "start_seconds": 35.88,
+      "end_seconds": 40.76,
+      "text": "Hai vị cựu công thần này cùng trí khí là hai nhà thơ lớn"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0008",
+      "start_seconds": 40.76,
+      "end_seconds": 44.68,
+      "text": "Rất ý hợp tâm đầu, đã gặp nhau là bản chuyện thơ phú"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0009",
+      "start_seconds": 44.68,
+      "end_seconds": 50.9,
+      "text": "Một lần, Nguyễn Gia Thiều đọc cho bạn nghe bài thơ Khóc Thị Bằng mới làm có câu"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0010",
+      "start_seconds": 50.9,
+      "end_seconds": 56.12,
+      "text": "Đập ảnh gương ra tìm lấy bóng, khép manh áo lại để riêng hơi"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0011",
+      "start_seconds": 56.12,
+      "end_seconds": 58.22,
+      "text": "Trần danh án thán phục thơ"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0012",
+      "start_seconds": 58.22,
+      "end_seconds": 60.54,
+      "text": "Quốc âm cũng bóng bẩy sâu sắc"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0013",
+      "start_seconds": 60.54,
+      "end_seconds": 62.48,
+      "text": "Trần diễn giải ra hán văn"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0014",
+      "start_seconds": 62.48,
+      "end_seconds": 63.4,
+      "text": "Để so sánh"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0015",
+      "start_seconds": 63.4,
+      "end_seconds": 66.62,
+      "text": "Phá tói lăng hoa tầm cựu ảnh"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0016",
+      "start_seconds": 66.62,
+      "end_seconds": 68.3,
+      "text": "Trùng phong khát tử"
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0017",
+      "start_seconds": 68.3,
+      "end_seconds": 69.36,
+      "text": "Hộ dư hương"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 2.878
+  }
+}

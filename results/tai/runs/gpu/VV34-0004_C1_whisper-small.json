@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0004",
+  "source_file": "VV34-0004_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "6b36b762c633a5ea4deb0eed12a60550845583a0a34206185f1e1a2066d8d2b2",
+  "original_source_sha256": "1fcbceec8bb64af7a8e8ab9854c979deb1ae59f6f3801dbbccca3bc4e4fdde19",
+  "condition": "C1",
+  "duration_seconds": 46.5,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Đồng Bào, chiến sĩ Hải Phòng cũng như cả Nguyên Dân Hải đã đoàn kết kỷ luật xích chặt thang ngu, chấp hành nhân chỉnh lệnh của chính phủ, ủng hộ Hội Điên Hiệp Quốc Dân Việt Nam, thang hái thực hành đời sống mới, hành nhân năm nữ hăng hái công tác diệt giặc rốt, diệt giặc đói, sẵn sàng đối phó và giặc hoại sâm, đã có phong trao tập tành và diền biệm thân thể, phải vì nước, kiến thiết quốc gia như thế là tốt. Bác nhật điện biểu riêng các tấn đốc nhân dân thành phố đã hăng hãi thực hiện được sáu việc có kết tả tương đối rõ, là gia sức ủng hộ chính phủ. Đoàn kết theo chỉ đạo của Liên hiệu quốc dân, kỷ luật, mùa mang khá, tránh khỏi đói, đề điều giúp được vững, khỏi luôn, hăng hãi theo đời sống mới.",
+  "segments": [
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 25.5,
+      "text": "Đồng Bào, chiến sĩ Hải Phòng cũng như cả Nguyên Dân Hải đã đoàn kết kỷ luật xích chặt thang ngu, chấp hành nhân chỉnh lệnh của chính phủ, ủng hộ Hội Điên Hiệp Quốc Dân Việt Nam, thang hái thực hành đời sống mới, hành nhân năm nữ hăng hái công tác diệt giặc rốt, diệt giặc đói, sẵn sàng đối phó và giặc hoại sâm, đã có phong trao tập tành và diền biệm thân thể, phải vì nước, kiến thiết quốc gia như thế là tốt."
+    },
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0002",
+      "start_seconds": 25.5,
+      "end_seconds": 33.98,
+      "text": "Bác nhật điện biểu riêng các tấn đốc nhân dân thành phố đã hăng hãi thực hiện được sáu việc có kết tả tương đối rõ, là gia sức ủng hộ chính phủ."
+    },
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0003",
+      "start_seconds": 36.48,
+      "end_seconds": 45.98,
+      "text": "Đoàn kết theo chỉ đạo của Liên hiệu quốc dân, kỷ luật, mùa mang khá, tránh khỏi đói, đề điều giúp được vững, khỏi luôn, hăng hãi theo đời sống mới."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.14
+  }
+}

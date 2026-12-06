@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0004",
+  "source_file": "VV34-0004_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "612bb408038c051027f87c208a9e9d7255c91a8b5210332710f786d112053e60",
+  "original_source_sha256": "1fcbceec8bb64af7a8e8ab9854c979deb1ae59f6f3801dbbccca3bc4e4fdde19",
+  "condition": "C3",
+  "duration_seconds": 46.5,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Đồng Bào, chiến sĩ Hải Phòng cũng như cả miền riêng Hải đã đoàn kết kỳ luật chết chặt thắng ngũ, chấp thành nhiên chỉnh lệnh của chính phủ, cùng hộ hội liên hiệp quốc dân Việt Nam, thăng hái thực hành đời sống mới, thăng nhiên năm nữ hăng hái công tác diệt giọc rốt, diệt giọc đói, sẵn sàng đối phó với giọc hoại sâm, đã có phong trào tập tành và riêng biện thân thể, khỏe vì nước, kiến thiết quốc gia như thế là tốt. băng nhật địa biểu rương các tầng lớp nhân dân thành phố đã hăng hãi trực hiện được 6 việc có khách giả tương đối rõ là giá sức ủng hộ chính phủ. Đoàn kết theo chỉ đạo của Liên hiệp quốc dân kỷ luật mùa mang khá chánh thỏi đói để điều giúp được vững khỏi luật hăng hãi cho đời sống mới.",
+  "segments": [
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 10.2,
+      "text": "Đồng Bào, chiến sĩ Hải Phòng cũng như cả miền riêng Hải đã đoàn kết kỳ luật chết chặt thắng ngũ, chấp thành nhiên chỉnh lệnh của chính phủ,"
+    },
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0002",
+      "start_seconds": 10.2,
+      "end_seconds": 17.68,
+      "text": "cùng hộ hội liên hiệp quốc dân Việt Nam, thăng hái thực hành đời sống mới, thăng nhiên năm nữ hăng hái công tác diệt giọc rốt, diệt giọc đói,"
+    },
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0003",
+      "start_seconds": 17.68,
+      "end_seconds": 25.36,
+      "text": "sẵn sàng đối phó với giọc hoại sâm, đã có phong trào tập tành và riêng biện thân thể, khỏe vì nước, kiến thiết quốc gia như thế là tốt."
+    },
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0004",
+      "start_seconds": 25.36,
+      "end_seconds": 34.0,
+      "text": "băng nhật địa biểu rương các tầng lớp nhân dân thành phố đã hăng hãi trực hiện được 6 việc có khách giả tương đối rõ là giá sức ủng hộ chính phủ."
+    },
+    {
+      "source_id": "VV34-0004",
+      "segment_id": "VV34-0004:segment:0005",
+      "start_seconds": 36.4,
+      "end_seconds": 45.92,
+      "text": "Đoàn kết theo chỉ đạo của Liên hiệp quốc dân kỷ luật mùa mang khá chánh thỏi đói để điều giúp được vững khỏi luật hăng hãi cho đời sống mới."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.893
+  }
+}

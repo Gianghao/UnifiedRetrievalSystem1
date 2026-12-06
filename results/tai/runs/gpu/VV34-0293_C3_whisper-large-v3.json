@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0293",
+  "source_file": "VV34-0293_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "6cbbce2be734f11de836afa4505705779adcd1d43b95d966cccb5c5e896ae66f",
+  "original_source_sha256": "be169b5d2b6477c246c9646e0f065aeea2c68a06fc49bebb0cee90dc52646310",
+  "condition": "C3",
+  "duration_seconds": 45.0725,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Hắn vừa láo khẩu bắt hoặc vừa nghiêng nghiêng tay, lặng nghe tiếng nhai đường lọc cốc của bộ diễn sĩ, cướng mặt thở thuần phạt của ông phản phức một nụ cười triều mệnh của người cha. Ông chợt chừng tay láo sụn hỏi, trong bộ em, và em mốt biệt, ngôi lâu thăng lớp lệch không? Dạ em, bưng suy vội, nước bọt, và ngầm nhái, viếng đường phèn vào một bến mạ, trả lời, em có thuộc đường trong khu vực ngọt ngoẻ ní không? Giả thuật lao lao Bịt mắt thả em vô trong Rõ em cũng xin đường ra Bởi trong khu vực ní nhiều cây bụt bụt lắm Trong vườn nhà thằng Lê Vĩ Cũng có hai cây bụt bụt rất cao Mấy lần em đã trèo qua Nào tắt lẹ chuối vô vườn Trèo lên ngọn cây",
+  "segments": [
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0001",
+      "start_seconds": 0.5,
+      "end_seconds": 10.82,
+      "text": "Hắn vừa láo khẩu bắt hoặc vừa nghiêng nghiêng tay, lặng nghe tiếng nhai đường lọc cốc của bộ diễn sĩ, cướng mặt thở thuần phạt của ông phản phức một nụ cười triều mệnh của người cha."
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0002",
+      "start_seconds": 11.24,
+      "end_seconds": 16.3,
+      "text": "Ông chợt chừng tay láo sụn hỏi, trong bộ em, và em mốt biệt, ngôi lâu thăng lớp lệch không?"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0003",
+      "start_seconds": 16.84,
+      "end_seconds": 27.84,
+      "text": "Dạ em, bưng suy vội, nước bọt, và ngầm nhái, viếng đường phèn vào một bến mạ, trả lời, em có thuộc đường trong khu vực ngọt ngoẻ ní không?"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0004",
+      "start_seconds": 27.84,
+      "end_seconds": 29.64,
+      "text": "Giả thuật lao lao"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0005",
+      "start_seconds": 29.64,
+      "end_seconds": 31.66,
+      "text": "Bịt mắt thả em vô trong"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0006",
+      "start_seconds": 31.66,
+      "end_seconds": 33.36,
+      "text": "Rõ em cũng xin đường ra"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0007",
+      "start_seconds": 33.36,
+      "end_seconds": 35.66,
+      "text": "Bởi trong khu vực ní nhiều cây bụt bụt lắm"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0008",
+      "start_seconds": 35.66,
+      "end_seconds": 37.92,
+      "text": "Trong vườn nhà thằng Lê Vĩ"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0009",
+      "start_seconds": 37.92,
+      "end_seconds": 39.7,
+      "text": "Cũng có hai cây bụt bụt rất cao"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0010",
+      "start_seconds": 39.7,
+      "end_seconds": 41.04,
+      "text": "Mấy lần em đã trèo qua"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0011",
+      "start_seconds": 41.04,
+      "end_seconds": 43.72,
+      "text": "Nào tắt lẹ chuối vô vườn"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0012",
+      "start_seconds": 43.72,
+      "end_seconds": 44.7,
+      "text": "Trèo lên ngọn cây"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 7.623
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0006",
+  "source_file": "VV34-0006_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "06219895721b5cdc51e2b166f72d0b8c28abb924119c987cde814f67d7988987",
+  "original_source_sha256": "7192889703bf501d5fc7706589db0d9b69b71bc9a334afb79d769f87f5f448f6",
+  "condition": "C2",
+  "duration_seconds": 48.8775,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "VỚI SỰ ĐẦU TƯ BÀI BẢN TRONG CÔNG TÁC BẢO TỒN VÀ PHÁT HUY DI SẢN LÀ HOÀNG DU ĐÃ TRỞ THÀNH ĐIỂM DU LỊCH CỘNG ĐỒNG NỔI TIẾNG THU HÚT NHỮNG DU KHÁCH TRONG VÀ NGOÀI NƯỚC MỖI NĂM THƯỞNG THỨC HÁT XOAN THAM QUAN VÀ TRẢI NGHIỆM NHIỀU HOẠT ĐỘNG ĐÓ LÀ MỘT LỊCH TRÌNH KHÔNG THỂ THIẾU CỦA MỖI ĐOÀN KHÁCH NHƯ CHỢ VÙNG ĐẤT TỔ ĐẶC BIỆT KHI DỊCH VỤ MANG ĐẾN GẦN KHÔNG KHÍ LÀ NÔ CÀNG TRỞ NÊN NHỘN NHỊP HƠN BAO GIỜ HẾT VẺ ĐẸP CỦA KIẾN TRÚC CỔ TRUYỀN THÂN CỦA NGƯỜI DÂN CÙNG NHỮNG GIÁ TRỊ VĂN HÓA PHI VẬT ĐANG CHỜ ĐÔNG DU KHÁCH THẬP PHƯƠNG ĐẾN VỀ THAM QUAN TRẢI NGHIỆM",
+  "segments": [
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.6,
+      "text": "VỚI"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0002",
+      "start_seconds": 1.84,
+      "end_seconds": 6.92,
+      "text": "SỰ ĐẦU TƯ BÀI BẢN TRONG CÔNG TÁC BẢO TỒN VÀ PHÁT HUY DI SẢN"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0003",
+      "start_seconds": 7.36,
+      "end_seconds": 7.96,
+      "text": "LÀ"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0004",
+      "start_seconds": 8.36,
+      "end_seconds": 16.32,
+      "text": "HOÀNG DU ĐÃ TRỞ THÀNH ĐIỂM DU LỊCH CỘNG ĐỒNG NỔI TIẾNG THU HÚT NHỮNG DU KHÁCH TRONG VÀ NGOÀI NƯỚC MỖI NĂM"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0005",
+      "start_seconds": 18.12,
+      "end_seconds": 20.0,
+      "text": "THƯỞNG THỨC HÁT XOAN"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0006",
+      "start_seconds": 20.4,
+      "end_seconds": 23.24,
+      "text": "THAM QUAN VÀ TRẢI NGHIỆM NHIỀU HOẠT ĐỘNG ĐÓ LÀ MỘT"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0007",
+      "start_seconds": 23.92,
+      "end_seconds": 32.96,
+      "text": "LỊCH TRÌNH KHÔNG THỂ THIẾU CỦA MỖI ĐOÀN KHÁCH NHƯ CHỢ VÙNG ĐẤT TỔ ĐẶC BIỆT KHI DỊCH VỤ MANG ĐẾN GẦN KHÔNG KHÍ LÀ"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0008",
+      "start_seconds": 33.88,
+      "end_seconds": 36.96,
+      "text": "NÔ CÀNG TRỞ NÊN NHỘN NHỊP HƠN BAO GIỜ HẾT"
+    },
+    {
+      "source_id": "VV34-0006",
+      "segment_id": "VV34-0006:segment:0009",
+      "start_seconds": 37.4,
+      "end_seconds": 47.6,
+      "text": "VẺ ĐẸP CỦA KIẾN TRÚC CỔ TRUYỀN THÂN CỦA NGƯỜI DÂN CÙNG NHỮNG GIÁ TRỊ VĂN HÓA PHI VẬT ĐANG CHỜ ĐÔNG DU KHÁCH THẬP PHƯƠNG ĐẾN VỀ THAM QUAN TRẢI NGHIỆM"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.223
+  }
+}

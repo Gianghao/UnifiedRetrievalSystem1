@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0016",
+  "source_file": "VV34-0016_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "29a97014c7e70ec1a73e2c3eb7a47dc896cbaee145c89501271a61cbc999c817",
+  "original_source_sha256": "4b20164bc170634645f9b813a1d55ed1c31c9e9eef19cdb06e443df20a0b0280",
+  "condition": "C3",
+  "duration_seconds": 56.58,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn Tay mò lên giấy đàn Mời người ngồi quanh góc đá Sụn xịt bên ông sầm Mấy con bò vẫn rìm rìm mắt ngủ Bọn mẹ sụn sát, tan tù Tiếng đàn bầu rèo bắt tay Đến theo lời cao của ông sầm Bẻ thanh chưa hiểu số Những lời ca Nhưng hai mắt của bẻ rìm rìm Bẻ lặng nghe tiếng đàn ông sầm Những người ngồi quanh bẻ thanh Mặt luôn bề trời theo từng lời cao của ông sầm",
+  "segments": [
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 29.98,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 31.78,
+      "text": "Tay mò lên giấy đàn"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0003",
+      "start_seconds": 31.78,
+      "end_seconds": 34.0,
+      "text": "Mời người ngồi quanh góc đá"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0004",
+      "start_seconds": 34.0,
+      "end_seconds": 35.18,
+      "text": "Sụn xịt bên ông sầm"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0005",
+      "start_seconds": 35.18,
+      "end_seconds": 37.36,
+      "text": "Mấy con bò vẫn rìm rìm mắt ngủ"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0006",
+      "start_seconds": 37.36,
+      "end_seconds": 39.14,
+      "text": "Bọn mẹ sụn sát, tan tù"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0007",
+      "start_seconds": 39.14,
+      "end_seconds": 41.98,
+      "text": "Tiếng đàn bầu rèo bắt tay"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0008",
+      "start_seconds": 41.98,
+      "end_seconds": 43.42,
+      "text": "Đến theo lời cao của ông sầm"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0009",
+      "start_seconds": 43.42,
+      "end_seconds": 45.18,
+      "text": "Bẻ thanh chưa hiểu số"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0010",
+      "start_seconds": 45.18,
+      "end_seconds": 46.26,
+      "text": "Những lời ca"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0011",
+      "start_seconds": 46.26,
+      "end_seconds": 48.46,
+      "text": "Nhưng hai mắt của bẻ rìm rìm"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0012",
+      "start_seconds": 48.46,
+      "end_seconds": 51.28,
+      "text": "Bẻ lặng nghe tiếng đàn ông sầm"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0013",
+      "start_seconds": 51.28,
+      "end_seconds": 53.08,
+      "text": "Những người ngồi quanh bẻ thanh"
+    },
+    {
+      "source_id": "VV34-0016",
+      "segment_id": "VV34-0016:segment:0014",
+      "start_seconds": 53.08,
+      "end_seconds": 55.08,
+      "text": "Mặt luôn bề trời theo từng lời cao của ông sầm"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3",
+    "model_id": "Systran/faster-whisper-large-v3",
+    "model_revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 14.32,
+    "transcription_seconds": 6.858
+  }
+}

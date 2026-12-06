@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0010",
+  "source_file": "VV34-0010_C4.wav",
+  "source_type": "audio",
+  "source_sha256": "f6a0881cada28f47afb016b96d155b6527f9032d2da964a30b8a78086fd6f0bc",
+  "original_source_sha256": "88afb13a08137771347cde5c747b3947b934875b6babccddd8f42973594f102e",
+  "condition": "C4",
+  "duration_seconds": 47.1725,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Vịt mỹ để em không phải hớn, ngoài hai ông bộ ra chỉ có anh và em thối, em ít tuổi hơn anh, em nhìn về grupo, anh làm việc khác, con hãy sếm, em hoang nó sắp, bạn tự dự kia. Cách sắp sẽ vệ thi dô có trong lần cáo, mệnh có đầu lên trường con đánh vỡ con trong bạn cũng chỉ vi xếp đến, to dự nhỏ, những thử gào này vừa thiểu, vừa thớm và ngọt. Mà là hợp tử tiên của ảnh em mình ở hồi có rất nhiều thức ăn tươi ngón, chiều mất khoảng 1 tỷ và chiều đề học, cách làm mọn ảnh của ba Cả khi sẽ được ăn ngón miếng mà lại không tổn tên đặc biệt, có món cả bộng khô, hố, rắc tiêu, ăn vợi cánh, rau tập táng ngón tuyệt nha",
+  "segments": [
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 16.0,
+      "text": "Vịt mỹ để em không phải hớn, ngoài hai ông bộ ra chỉ có anh và em thối, em ít tuổi hơn anh, em nhìn về grupo, anh làm việc khác, con hãy sếm, em hoang nó sắp, bạn tự dự kia."
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0002",
+      "start_seconds": 16.0,
+      "end_seconds": 29.0,
+      "text": "Cách sắp sẽ vệ thi dô có trong lần cáo, mệnh có đầu lên trường con đánh vỡ con trong bạn cũng chỉ vi xếp đến, to dự nhỏ, những thử gào này vừa thiểu, vừa thớm và ngọt."
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0003",
+      "start_seconds": 29.0,
+      "end_seconds": 38.0,
+      "text": "Mà là hợp tử tiên của ảnh em mình ở hồi có rất nhiều thức ăn tươi ngón, chiều mất khoảng 1 tỷ và chiều đề học, cách làm mọn ảnh của ba"
+    },
+    {
+      "source_id": "VV34-0010",
+      "segment_id": "VV34-0010:segment:0004",
+      "start_seconds": 38.0,
+      "end_seconds": 47.0,
+      "text": "Cả khi sẽ được ăn ngón miếng mà lại không tổn tên đặc biệt, có món cả bộng khô, hố, rắc tiêu, ăn vợi cánh, rau tập táng ngón tuyệt nha"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.605
+  }
+}

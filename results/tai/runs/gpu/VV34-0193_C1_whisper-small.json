@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0193",
+  "source_file": "VV34-0193_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "c42e2e673bae326bb1c307801d19fb17c173ee0ae1b1253ab36bb0d962eb2552",
+  "original_source_sha256": "362602036e4852b8c1082e469ad0544dfa21b10c78be5d1d877b881315f9ea56",
+  "condition": "C1",
+  "duration_seconds": 73.94,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Lại nỏi những con quốc chế phi tinh, người ta bạc sướng của nó là mô yếu rất nghiệm. Đốt lên thanh thanh, nhụn một tỷ vang được cho đuổi tương uống. Thể là cường theo không, ông bộ quyệt cựu vỡt cái cung thê cho câu cà, bằng con đơn buồn nế thuộc lũ này. Tội nào, ông cũng lân mò đi nghe của Kéo, mặt mùi nhớn nhạc như người đà hoa dở. Thế rôi, chưa tim thấy con quỗng tử, phi tim, thi chỉnh ông đã tử, ông chạy nhè như đua, đêm nắp ngủ, thế rôi, ông không về nữa. Tư đẩy, ra kèn xa sụ, cầu cả dung cải sức cơ bắp của minh đi làm thế làm kiệm ăn. Làm như đâu, nhưng chẳng biết ma, cả voi vĩnh, vì thể ai có việc riêng của nguồn cầu Và ai cũng có quyền đua bỡn cầu, ngay cả cải tên quyền đẹp đẹp của cố người ta cũng biển, bảo thanh quên, cầu quên, ăn quên Và bây giờ sẽ bọng la lao quên",
+  "segments": [
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 25.0,
+      "text": "Lại nỏi những con quốc chế phi tinh, người ta bạc sướng của nó là mô yếu rất nghiệm. Đốt lên thanh thanh, nhụn một tỷ vang được cho đuổi tương uống. Thể là cường theo không, ông bộ quyệt cựu vỡt cái cung thê cho câu cà, bằng con đơn buồn nế thuộc lũ này."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0002",
+      "start_seconds": 25.0,
+      "end_seconds": 32.4,
+      "text": "Tội nào, ông cũng lân mò đi nghe của Kéo, mặt mùi nhớn nhạc như người đà hoa dở."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0003",
+      "start_seconds": 32.4,
+      "end_seconds": 44.0,
+      "text": "Thế rôi, chưa tim thấy con quỗng tử, phi tim, thi chỉnh ông đã tử, ông chạy nhè như đua, đêm nắp ngủ, thế rôi, ông không về nữa."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0004",
+      "start_seconds": 44.0,
+      "end_seconds": 51.6,
+      "text": "Tư đẩy, ra kèn xa sụ, cầu cả dung cải sức cơ bắp của minh đi làm thế làm kiệm ăn."
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0005",
+      "start_seconds": 51.6,
+      "end_seconds": 59.36,
+      "text": "Làm như đâu, nhưng chẳng biết ma, cả voi vĩnh, vì thể ai có việc riêng của nguồn cầu"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0006",
+      "start_seconds": 59.36,
+      "end_seconds": 69.36,
+      "text": "Và ai cũng có quyền đua bỡn cầu, ngay cả cải tên quyền đẹp đẹp của cố người ta cũng biển, bảo thanh quên, cầu quên, ăn quên"
+    },
+    {
+      "source_id": "VV34-0193",
+      "segment_id": "VV34-0193:segment:0007",
+      "start_seconds": 69.36,
+      "end_seconds": 73.84,
+      "text": "Và bây giờ sẽ bọng la lao quên"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.583
+  }
+}

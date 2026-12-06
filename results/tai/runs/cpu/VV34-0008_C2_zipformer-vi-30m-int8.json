@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0008",
+  "source_file": "VV34-0008_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "9b8ee227f98f8b75271f21014632b12951aa7a0a555b5030b6e7a58b8dbc41e8",
+  "original_source_sha256": "ad5488d657b29424c777825342f7421ad9d4bbf8a680d8c3e7bca41f967176dd",
+  "condition": "C2",
+  "duration_seconds": 62.005,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "MÙA ĐÔNG NHƯ NỀN TRỜI NHẸ NHÕM MÀN BAY MỖI LÚC MỘT MỎNG DÃY ĐANG CÙNG KHỔNG LINH CHẠY VÀO ẤM ÁP VÌ KHÔNG HAY BỎ AI NHƯNG DƯỜNG NHƯ CẢ THÀNH PHỐ ĐỀU BIẾT ĐIÊM CÁC BÁC HỒ NGHĨ TẠI TRƯỜNG HỌC CẬU NỮ SINH TRONG NGÕ NGHỀ NÊN BÀ CON KÉO DÀI ĐẾN NGÀY MỘT NĂM KHI BÁC TRỜI BÁC XUỐNG THÌ NGOÀI XỨNG ĐÁNG ĐÚNG CÒN KINH NGHIỆM NGÀY HỘI CHẶT LẤY HẢI LÝ LẦN ĐẦU TIẾP KHÁCH LÀ BẰNG GAN LÊN Ở YÊN AN ĐẾN ĐOÀN CHỦ NHÀ ÂN CẬN HAY THĂM CÁC ĐOÀN VỀ TÌNH HÌNH SẢN XUẤT GIỐNG NHƯ CHÍNH LÀ CÔNG NHÂN CỦA NÔNG DÂN TỰ DO NGÀY CÁCH MẠNG TRUNG QUỐC ĐÃ CÓ THỂ ĐUỔI GIỮ NHIỀU CHUÔNG CÔNG TÁC LUYỆN TẬP ĐÓ THÌ RÚT Ở NHỮNG KHU CƠ SỞ THẾ NÀO BÁC NÓI XUNG QUANH ĐỂ CHUYỂN BÁC BỎ DO CHÍNH PHỦ TA ĐI THĂM VÀ ĐÀM PHÁN VỚI CHÍNH PHỦ PHÁP KHI NÓI CHUYỆN BÁC LUÔN PHẢI BỊ KẸT SỨC MẠNH CHO DÂN TỘC NHẮC NHỞ MỌI NGƯỜI DO SỰ SẢN XUẤT DẠY TIẾT KIỆM NÂNG CAO CẢNH GIÁC TRƯỚC MỘT ÂM LƯỢNG NGHỆ THUẬT",
+  "segments": [
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0001",
+      "start_seconds": 3.44,
+      "end_seconds": 17.96,
+      "text": "MÙA ĐÔNG NHƯ NỀN TRỜI NHẸ NHÕM MÀN BAY MỖI LÚC MỘT MỎNG DÃY ĐANG CÙNG KHỔNG LINH CHẠY VÀO ẤM ÁP VÌ KHÔNG HAY BỎ AI NHƯNG DƯỜNG NHƯ CẢ THÀNH PHỐ ĐỀU BIẾT ĐIÊM CÁC BÁC HỒ NGHĨ TẠI TRƯỜNG HỌC CẬU NỮ SINH TRONG NGÕ NGHỀ"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0002",
+      "start_seconds": 18.44,
+      "end_seconds": 33.0,
+      "text": "NÊN BÀ CON KÉO DÀI ĐẾN NGÀY MỘT NĂM KHI BÁC TRỜI BÁC XUỐNG THÌ NGOÀI XỨNG ĐÁNG ĐÚNG CÒN KINH NGHIỆM NGÀY HỘI CHẶT LẤY HẢI LÝ LẦN ĐẦU TIẾP KHÁCH LÀ BẰNG GAN LÊN Ở YÊN AN ĐẾN ĐOÀN CHỦ NHÀ"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0003",
+      "start_seconds": 33.64,
+      "end_seconds": 46.2,
+      "text": "ÂN CẬN HAY THĂM CÁC ĐOÀN VỀ TÌNH HÌNH SẢN XUẤT GIỐNG NHƯ CHÍNH LÀ CÔNG NHÂN CỦA NÔNG DÂN TỰ DO NGÀY CÁCH MẠNG TRUNG QUỐC ĐÃ CÓ THỂ ĐUỔI GIỮ NHIỀU CHUÔNG CÔNG TÁC LUYỆN TẬP ĐÓ THÌ RÚT Ở NHỮNG KHU CƠ SỞ THẾ NÀO"
+    },
+    {
+      "source_id": "VV34-0008",
+      "segment_id": "VV34-0008:segment:0004",
+      "start_seconds": 46.64,
+      "end_seconds": 60.2,
+      "text": "BÁC NÓI XUNG QUANH ĐỂ CHUYỂN BÁC BỎ DO CHÍNH PHỦ TA ĐI THĂM VÀ ĐÀM PHÁN VỚI CHÍNH PHỦ PHÁP KHI NÓI CHUYỆN BÁC LUÔN PHẢI BỊ KẸT SỨC MẠNH CHO DÂN TỘC NHẮC NHỞ MỌI NGƯỜI DO SỰ SẢN XUẤT DẠY TIẾT KIỆM NÂNG CAO CẢNH GIÁC TRƯỚC MỘT ÂM LƯỢNG NGHỆ THUẬT"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.424
+  }
+}

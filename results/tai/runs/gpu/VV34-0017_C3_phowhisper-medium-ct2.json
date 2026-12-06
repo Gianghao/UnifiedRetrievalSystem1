@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0017",
+  "source_file": "VV34-0017_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "6a8a522b33ea4152263c51310ea38a77432f4dbb98241af81d17c26a33f5fdd2",
+  "original_source_sha256": "c0cc6b53d1f566499f6129edd1863e9909202936c8bfc27c032125fe5cc0e485",
+  "condition": "C3",
+  "duration_seconds": 70.0625,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "mùa xuân năm một nghìn bảy trăm tám chín vua quang trung đại phá quân thanh lê chiêu thống lại chạy theo quân thanh định tinh kế phục quốc tiếp trần danh án ở lại lẩn trốn trong dân gian vua quang trung cử ngô thời nhậm nhiều lần đến mời ông ra làm việc nhưng ông kiên quyết cự tuyệt tỏ rõ một lòng chung với nhà lê qua câu thơ người sau bên mộ giơ tay trở tiến sĩ đời lê cũ họ trần trong thời gian lánh mạn này trần danh ánh. unk án đã gặp nguyễn gia thiều một cựu thần nhà lê cũng kiên quyết cự tuyệt làm quan với tây sơn hai vị cựu công thần này cùng chí khí lại là hai nhà thơ lớn rất ý hợp tâm đầu đã gặp nhau là bản truyện thơ phú một lần nguyễn gia thiều đọc cho bạn nghe bài thơ khóc thì bằng mới làm có câu đập mảnh gương ra tìm lấy bóng khép manh áo lại để xiêng hơi chẩn danh án thán phục thơ quốc âm cũng bóng bẩy. đèn diễn giải gia hán văn để so sánh phá toái lăng hoa tầm cựu ảnh trường phong khâm tử hộ dư hương.",
+  "segments": [
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "mùa xuân năm một nghìn bảy trăm tám chín vua quang trung đại phá quân thanh lê chiêu thống lại chạy theo quân thanh định tinh kế phục quốc tiếp trần danh án ở lại lẩn trốn trong dân gian vua quang trung cử ngô thời nhậm nhiều lần đến mời ông ra làm việc nhưng ông kiên quyết cự tuyệt tỏ rõ một lòng chung với nhà lê qua câu thơ người sau bên mộ giơ tay trở tiến sĩ đời lê cũ họ trần trong thời gian lánh mạn này trần danh ánh."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "unk án đã gặp nguyễn gia thiều một cựu thần nhà lê cũng kiên quyết cự tuyệt làm quan với tây sơn hai vị cựu công thần này cùng chí khí lại là hai nhà thơ lớn rất ý hợp tâm đầu đã gặp nhau là bản truyện thơ phú một lần nguyễn gia thiều đọc cho bạn nghe bài thơ khóc thì bằng mới làm có câu đập mảnh gương ra tìm lấy bóng khép manh áo lại để xiêng hơi chẩn danh án thán phục thơ quốc âm cũng bóng bẩy."
+    },
+    {
+      "source_id": "VV34-0017",
+      "segment_id": "VV34-0017:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 60.06,
+      "text": "đèn diễn giải gia hán văn để so sánh phá toái lăng hoa tầm cựu ảnh trường phong khâm tử hộ dư hương."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 7.722
+  }
+}

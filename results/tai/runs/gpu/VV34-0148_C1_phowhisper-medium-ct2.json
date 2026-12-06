@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0148",
+  "source_file": "VV34-0148_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "78ccf83f0fe4e74829e27eb39c4898e5613e93f4dc16afc56e5817868b067f32",
+  "original_source_sha256": "c6606e144dd34569959b65376faef68b89b6b1ced2b07216ff00648dbb392fc9",
+  "condition": "C1",
+  "duration_seconds": 47.3,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "làng lộc cái làng quê lộc nói bàn quanh viền núi châm ma làng trước đổi mới diễn ra càng dữ dội hơn được xem là điểm nóng với những biến động xung đột sai lầm đầy thách thức cam go của công cuộc cải cách ruộng đất cùng với những biến chứng của căn bệnh quan liêu cửa quyền gây bể kết cánh của một số người dân danh đảng lợi dụng uy tín của tập thể để nhu cầu danh lợi riêng. cho chính mình với những toan tính thanh trừng lẫn nhau giữa các chi phái dòng họ để tranh giành quyền lợi mâm trên mâm dưới cho dòng họ người thân và gia đình đã khiến cho cuộc sống của người dân nơi đây càng khốn khổ hơn rơi vào bi kịch.",
+  "segments": [
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 30.0,
+      "text": "làng lộc cái làng quê lộc nói bàn quanh viền núi châm ma làng trước đổi mới diễn ra càng dữ dội hơn được xem là điểm nóng với những biến động xung đột sai lầm đầy thách thức cam go của công cuộc cải cách ruộng đất cùng với những biến chứng của căn bệnh quan liêu cửa quyền gây bể kết cánh của một số người dân danh đảng lợi dụng uy tín của tập thể để nhu cầu danh lợi riêng."
+    },
+    {
+      "source_id": "VV34-0148",
+      "segment_id": "VV34-0148:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 47.3,
+      "text": "cho chính mình với những toan tính thanh trừng lẫn nhau giữa các chi phái dòng họ để tranh giành quyền lợi mâm trên mâm dưới cho dòng họ người thân và gia đình đã khiến cho cuộc sống của người dân nơi đây càng khốn khổ hơn rơi vào bi kịch."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 3.811
+  }
+}

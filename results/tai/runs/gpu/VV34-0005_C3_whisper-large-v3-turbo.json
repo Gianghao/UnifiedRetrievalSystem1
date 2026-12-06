@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0005",
+  "source_file": "VV34-0005_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "5a9ca816e3a98c30e25ed5e5c801799b12c7c7dea444e850b062951865b78a08",
+  "original_source_sha256": "48afb42e4c8003721e48572a05da8f6d90acca61ad299787a3da9e4c79c26109",
+  "condition": "C3",
+  "duration_seconds": 61.2,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Các tập phẩm trong cuộc thi vẽ tranh ngôi nhà môi ước năm 2026, chủ đề nô dị xanh hạnh phúc của học sinh trường tiểu học Vũ Quốc 2 thật sự đa dạng về màu sắc và hình thức thể hiện. Cậu em chọn các vẽ giản dịnh, chỉ một nối cơm mẹ nâu, gợi lên sứa mát hạnh phúc của gia đình. Cậu em lại khắc họa dòng sông tốt lệnh cạnh trường, nước trong xanh, hai bên bờ dầu bông cây, nhưng một môi ước với một trường sạch đẹp. Nên vẽ hồn nhiên là phản ảnh thất vọng, chân thành của trẻ thơ về một đô tỷ xanh, an toàn và hạnh phúc, hiệu trưởng ở trường tiểu học. Vui quốc khái, nữ ảnh sĩ Nguyễn Thị Thúy Hương cho biết, với giao lưu nghệ thuật quốc tế là cơ hội quý bảo để học sinh hoang liệt được tiếp xúc trực tiếp với những tiền tuổi lớn của Hội họa và Hợp nhập Việt Nam. Cũng như thế giới, đây không chỉ là dịu các em mở rộng tầm nhìn, lưu dựng tình yêu nghệ thuật. Mà còn góp phần giá dụng, thay đăng tình yêu thương cho lớp và quê hương.",
+  "segments": [
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0001",
+      "start_seconds": 0.72,
+      "end_seconds": 12.04,
+      "text": "Các tập phẩm trong cuộc thi vẽ tranh ngôi nhà môi ước năm 2026, chủ đề nô dị xanh hạnh phúc của học sinh trường tiểu học Vũ Quốc 2 thật sự đa dạng về màu sắc và hình thức thể hiện."
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0002",
+      "start_seconds": 13.48,
+      "end_seconds": 18.7,
+      "text": "Cậu em chọn các vẽ giản dịnh, chỉ một nối cơm mẹ nâu, gợi lên sứa mát hạnh phúc của gia đình."
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0003",
+      "start_seconds": 19.3,
+      "end_seconds": 27.0,
+      "text": "Cậu em lại khắc họa dòng sông tốt lệnh cạnh trường, nước trong xanh, hai bên bờ dầu bông cây, nhưng một môi ước với một trường sạch đẹp."
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0004",
+      "start_seconds": 27.0,
+      "end_seconds": 37.16,
+      "text": "Nên vẽ hồn nhiên là phản ảnh thất vọng, chân thành của trẻ thơ về một đô tỷ xanh, an toàn và hạnh phúc, hiệu trưởng ở trường tiểu học."
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0005",
+      "start_seconds": 37.84,
+      "end_seconds": 40.42,
+      "text": "Vui quốc khái, nữ ảnh sĩ Nguyễn Thị Thúy Hương cho biết,"
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0006",
+      "start_seconds": 41.46,
+      "end_seconds": 49.64,
+      "text": "với giao lưu nghệ thuật quốc tế là cơ hội quý bảo để học sinh hoang liệt được tiếp xúc trực tiếp với những tiền tuổi lớn của Hội họa và Hợp nhập Việt Nam."
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0007",
+      "start_seconds": 50.54,
+      "end_seconds": 56.12,
+      "text": "Cũng như thế giới, đây không chỉ là dịu các em mở rộng tầm nhìn, lưu dựng tình yêu nghệ thuật."
+    },
+    {
+      "source_id": "VV34-0005",
+      "segment_id": "VV34-0005:segment:0008",
+      "start_seconds": 57.0,
+      "end_seconds": 60.5,
+      "text": "Mà còn góp phần giá dụng, thay đăng tình yêu thương cho lớp và quê hương."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 2.867
+  }
+}

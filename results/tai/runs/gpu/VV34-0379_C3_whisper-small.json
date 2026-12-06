@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0379",
+  "source_file": "VV34-0379_C3.wav",
+  "source_type": "audio",
+  "source_sha256": "8f2ec14deb4680e1079417728eca6fdab9b95ac21cbfbc9db0b337718ee43546",
+  "original_source_sha256": "c46d15343af6f849e5045b4e3354b1e90750a13bc97996bad9aaaab4967db40d",
+  "condition": "C3",
+  "duration_seconds": 76.115,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Tuấn có thể mạnh mạng thơ nên khi chuyển sang bị hạt văn xuy, tổ chứ của anh cũng bay bồng. Bay bồng như những kế thơ mưa buổi phơi phơi bay trên máy đầu, chiên táo mẹ nhưng không hề, ớt đầu ớt áo, ôi thửa tiếng mưa, riêng hai là riêng hay khói, mưa bước mẹ đi còn non, bật mầm nhó nhói dấy chân, nhìn ra chân lưng bay theo gió thổi. Tùng cứ tưởng mẹ thật cả đôi dòng, riêm hộ viên lở, bên bồi, bên nhớ, bên thương, thiêng thủ trèo đêm xuân, với những câu tạ để hình thượng như đêm mùa đông ở bạc riêng, ban dài thật dài như xây trì, sâu tấm đệm bông lâu, núi, hỏi xưa, xẹp xuống như gò ngực thiếu nưu, 16 gầy gò và lâu âu, Đệm bông lâu, nẹp đỏ, làm những thị thù trang với những chuyện ngắn rất trữ tình, trẻ chung, hòa nhìn xính đăng kể về ước mơ và duy định của hai đứa ngày nào, trẻ tim hòa như được xỉ ấm bởi nhụ cười ngốc chẳng, nắng xuân của xính, anh khẽ vụt mới sẽ tóc, mai tăng bay của cô, đặt cánh góa đào rơi trên vai cô.",
+  "segments": [
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 9.0,
+      "text": "Tuấn có thể mạnh mạng thơ nên khi chuyển sang bị hạt văn xuy, tổ chứ của anh cũng bay bồng."
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0002",
+      "start_seconds": 9.0,
+      "end_seconds": 18.0,
+      "text": "Bay bồng như những kế thơ mưa buổi phơi phơi bay trên máy đầu, chiên táo mẹ nhưng không hề, ớt đầu ớt áo, ôi thửa tiếng mưa,"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0003",
+      "start_seconds": 18.0,
+      "end_seconds": 27.0,
+      "text": "riêng hai là riêng hay khói, mưa bước mẹ đi còn non, bật mầm nhó nhói dấy chân, nhìn ra chân lưng bay theo gió thổi."
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0004",
+      "start_seconds": 27.0,
+      "end_seconds": 32.0,
+      "text": "Tùng cứ tưởng mẹ thật cả đôi dòng, riêm hộ viên lở,"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0005",
+      "start_seconds": 32.0,
+      "end_seconds": 36.8,
+      "text": "bên bồi, bên nhớ, bên thương, thiêng thủ trèo đêm xuân,"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0006",
+      "start_seconds": 36.8,
+      "end_seconds": 41.24,
+      "text": "với những câu tạ để hình thượng như đêm mùa đông ở bạc riêng,"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0007",
+      "start_seconds": 41.24,
+      "end_seconds": 48.28,
+      "text": "ban dài thật dài như xây trì, sâu tấm đệm bông lâu, núi,"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0008",
+      "start_seconds": 48.28,
+      "end_seconds": 54.64,
+      "text": "hỏi xưa, xẹp xuống như gò ngực thiếu nưu, 16 gầy gò và lâu âu,"
+    },
+    {
+      "source_id": "VV34-0379",
+      "segment_id": "VV34-0379:segment:0009",
+      "start_seconds": 54.64,
+      "end_seconds": 75.64,
+      "text": "Đệm bông lâu, nẹp đỏ, làm những thị thù trang với những chuyện ngắn rất trữ tình, trẻ chung, hòa nhìn xính đăng kể về ước mơ và duy định của hai đứa ngày nào, trẻ tim hòa như được xỉ ấm bởi nhụ cười ngốc chẳng, nắng xuân của xính, anh khẽ vụt mới sẽ tóc, mai tăng bay của cô, đặt cánh góa đào rơi trên vai cô."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 4.097
+  }
+}

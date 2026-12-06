@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0156",
+  "source_file": "VV34-0156_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "c9dc4c7e66199bbea8e038b15a267c8db89a51814b1d6d41037bf374ca451686",
+  "original_source_sha256": "a920021f3e6e432db65bb83eb469a42913e009aae0319c18d7bb407c35235d48",
+  "condition": "C2",
+  "duration_seconds": 61.38,
+  "language": "vi",
+  "language_source": "model",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "ĐÂY LÀ BẢO TÀNG CHO THẾ HỆ VÀNG LỌC ĐÃ ĐƯỢC TRUYỀN THỐNG ĐẾN NƠI THỜ CHỈ CÓ BIẾT ĐƯỢC THẾ LÀ TỘI TẠT BÍCH CHÂN KHÔNG KIẾN NGƯỜI ĐỌC XEM CHỈ DẬU TRONG VIẾT TÁC PHẨM ƯỚT TỐ ĐỂ MUỐN GIỮ ĐƯỢC THỞ KHI HỌ CHẠY ĐUA CHO TRỤ BÁT NHÌN TRONG ĐÂY LÀ CÁC NHÀ VỢ CHỒNG ỐM NÊ MỘT GIA ĐÌNH HỌ VỢ CHỒNG CHỈ CÓ MỘT NỬA BẠN HOẶC TRONG BẤM TAI CANH THUỐC MỘT SỐ BÁT MUỐI CÁI MÒ ĐÃ MỌT TRONG BÒ MỖI BÊN TÌNH CẢM TRÊN GẠO THÔNG MINH QUẦN ÁO BÊN DƯỚI LÒ CÁI VÓC LÒ",
+  "segments": [
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 0.6,
+      "text": "ĐÂY"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0002",
+      "start_seconds": 2.88,
+      "end_seconds": 6.24,
+      "text": "LÀ BẢO TÀNG CHO THẾ HỆ VÀNG LỌC ĐÃ ĐƯỢC"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0003",
+      "start_seconds": 7.56,
+      "end_seconds": 9.4,
+      "text": "TRUYỀN THỐNG ĐẾN NƠI THỜ"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0004",
+      "start_seconds": 11.16,
+      "end_seconds": 12.56,
+      "text": "CHỈ CÓ BIẾT ĐƯỢC THẾ"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0005",
+      "start_seconds": 13.24,
+      "end_seconds": 25.28,
+      "text": "LÀ TỘI TẠT BÍCH CHÂN KHÔNG KIẾN NGƯỜI ĐỌC XEM CHỈ DẬU TRONG VIẾT TÁC PHẨM ƯỚT TỐ ĐỂ MUỐN GIỮ ĐƯỢC THỞ KHI HỌ CHẠY ĐUA CHO TRỤ BÁT"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0006",
+      "start_seconds": 25.72,
+      "end_seconds": 26.6,
+      "text": "NHÌN TRONG"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0007",
+      "start_seconds": 27.36,
+      "end_seconds": 32.76,
+      "text": "ĐÂY LÀ CÁC NHÀ VỢ CHỒNG ỐM NÊ MỘT GIA ĐÌNH"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0008",
+      "start_seconds": 33.6,
+      "end_seconds": 37.88,
+      "text": "HỌ VỢ CHỒNG CHỈ CÓ MỘT NỬA BẠN HOẶC TRONG"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0009",
+      "start_seconds": 41.04,
+      "end_seconds": 41.76,
+      "text": "BẤM"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0010",
+      "start_seconds": 42.2,
+      "end_seconds": 51.64,
+      "text": "TAI CANH THUỐC MỘT SỐ BÁT MUỐI CÁI MÒ ĐÃ MỌT TRONG BÒ MỖI BÊN TÌNH CẢM TRÊN GẠO THÔNG MINH"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0011",
+      "start_seconds": 52.16,
+      "end_seconds": 53.92,
+      "text": "QUẦN ÁO BÊN DƯỚI"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0012",
+      "start_seconds": 54.6,
+      "end_seconds": 55.24,
+      "text": "LÒ"
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0013",
+      "start_seconds": 56.44,
+      "end_seconds": 57.64,
+      "text": "CÁI VÓC LÒ"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "sherpa-onnx",
+    "model": "zipformer-vi-30m-int8",
+    "model_id": "csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09",
+    "model_revision": "83e140db6d23fbb8480fd5fb868f74ab80e7092c",
+    "device": "cpu",
+    "compute_type": "int8_encoder_joiner",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "decoding_method": "greedy_search",
+      "sampling_rate": 16000,
+      "timestamp_method": "grouped_token_starts",
+      "pause_seconds": 1.0,
+      "target_segment_seconds": 15.0,
+      "end_padding_seconds": 0.6
+    },
+    "software_versions": {
+      "sherpa-onnx": "2.0.3",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 2.344,
+    "transcription_seconds": 2.34
+  }
+}

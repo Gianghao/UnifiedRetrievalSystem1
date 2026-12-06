@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0053",
+  "source_file": "VV34-0053_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "5a7e5f49fa8337d08403cd434e98ebfef3cad12af83d094d9670893e9f72fdea",
+  "original_source_sha256": "42df897a84bebad906eb57274e2435e69d6ecd079d8f17bb1f05f579815bc1d8",
+  "condition": "C1",
+  "duration_seconds": 80.2735,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Đọc theo lối đền thượng hàng ngàn người dân tới khắp mọi miền tổ cũng đã bắt đầu được về. Sau với mọi năm, các công tác tổng chức năm nay là nghiệp mới, công việc phân luồng và ứng dụng thực tế nào để mà dân kỳ hiệu lịch sử 18 là ngôi Hùng. Chúng ta gặp bác lớn tuổi, tên là Hùng. Người dân ở góc Việt Trì, một con cháu chuẩn bị mâm lễ. Bác chia sẻ, đổi lễ dân nên đầu tiên phải tự tay mình chuẩn bị thì nó hành tâm. Nhà tôi có đánh trưng. ra bánh giày từ tờ mời sáng. Làm cẩn thận như vậy thì các cụ mới chứng cho làm khoảng 156. Bác Hùng vừa nói vừa chỉ tay về về những gian hàng chung và sản phẩm địa phương. Anh xem, những cái lón chạy kia đều được dựng bằng cha, bương già, phát sắn và mộc mạc, chất vùng trung du. Cây bương quê tôi nó dạng dai như sức sống của người Việt mình vậy. Hòa phú thọ không chỉ có lễ hội, và có những đêm hát xoan bên máy đình cổ, hát xoan đi sản văn hóa phi vật thể cần bảo vệ khẩn cấp của nhân loại rồi đây đã hồi sinh mạnh mẽ, các hình xoan gốc như An Thái, Hồ Dứt, Hồ Dứt không bao giờ dứt những em nhọc 10 tuổi đã có thể uốn tay, nhịp chân thường thục theo những điểm khác",
+  "segments": [
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.4,
+      "text": "Đọc theo lối đền thượng hàng ngàn người dân tới khắp mọi miền tổ cũng đã bắt đầu được về."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0002",
+      "start_seconds": 8.4,
+      "end_seconds": 16.4,
+      "text": "Sau với mọi năm, các công tác tổng chức năm nay là nghiệp mới, công việc phân luồng và ứng dụng thực tế nào để mà dân kỳ hiệu lịch sử 18 là ngôi Hùng."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0003",
+      "start_seconds": 16.4,
+      "end_seconds": 22.8,
+      "text": "Chúng ta gặp bác lớn tuổi, tên là Hùng. Người dân ở góc Việt Trì, một con cháu chuẩn bị mâm lễ."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0004",
+      "start_seconds": 22.8,
+      "end_seconds": 29.8,
+      "text": "Bác chia sẻ, đổi lễ dân nên đầu tiên phải tự tay mình chuẩn bị thì nó hành tâm. Nhà tôi có đánh trưng."
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0005",
+      "start_seconds": 29.8,
+      "end_seconds": 36.4,
+      "text": "ra bánh giày từ tờ mời sáng. Làm cẩn thận như vậy thì các cụ mới chứng cho làm khoảng 156. Bác"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0006",
+      "start_seconds": 36.4,
+      "end_seconds": 43.0,
+      "text": "Hùng vừa nói vừa chỉ tay về về những gian hàng chung và sản phẩm địa phương. Anh xem, những cái"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0007",
+      "start_seconds": 43.0,
+      "end_seconds": 50.2,
+      "text": "lón chạy kia đều được dựng bằng cha, bương già, phát sắn và mộc mạc, chất vùng trung du. Cây bương"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0008",
+      "start_seconds": 50.2,
+      "end_seconds": 55.66,
+      "text": "quê tôi nó dạng dai như sức sống của người Việt mình vậy. Hòa phú thọ không chỉ có lễ hội,"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0009",
+      "start_seconds": 55.66,
+      "end_seconds": 63.66,
+      "text": "và có những đêm hát xoan bên máy đình cổ, hát xoan đi sản văn hóa phi vật thể cần bảo vệ khẩn cấp của nhân loại"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0010",
+      "start_seconds": 63.66,
+      "end_seconds": 71.66,
+      "text": "rồi đây đã hồi sinh mạnh mẽ, các hình xoan gốc như An Thái, Hồ Dứt, Hồ Dứt không bao giờ dứt"
+    },
+    {
+      "source_id": "VV34-0053",
+      "segment_id": "VV34-0053:segment:0011",
+      "start_seconds": 71.66,
+      "end_seconds": 77.66,
+      "text": "những em nhọc 10 tuổi đã có thể uốn tay, nhịp chân thường thục theo những điểm khác"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 3.079
+  }
+}

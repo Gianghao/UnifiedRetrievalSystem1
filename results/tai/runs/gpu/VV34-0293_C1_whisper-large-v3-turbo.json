@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0293",
+  "source_file": "VV34-0293_C1.wav",
+  "source_type": "audio",
+  "source_sha256": "4591c023359cf8803987aa1aad1dc4eb55602f65149f48ad58e1087482e6cd03",
+  "original_source_sha256": "be169b5d2b6477c246c9646e0f065aeea2c68a06fc49bebb0cee90dc52646310",
+  "condition": "C1",
+  "duration_seconds": 45.0725,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Hẳn vừa láo khẩu mặt, vừa nghiêng miếng tay lặng nghe tiếng nhái đường lộng cốc của bộ chiến sĩ. Thương mặt thờ hùng phạt của ông phản phức một nguồn cười triều mẹ cho người cha. Ông chợt dừng tay láo sụn hỏi. Trong bộ em, có em có biết ngôi lầu thang lớp rỉ không? Dạ em. Vương suy vội được bọt, và ngầm nhái viếng đường ven vào một bên bã trả lời. Em có thuộc đường trong khu vực ngọt quẹn như không? Dạ thuộc lao lao, bịt mắt thả em vô trong mặt đỏ, em cũng thêm đường ra, bởi trong khu vực ní nhiều cây bụt bụt lẫn. Trong vườn nhà hàng đất cũng có hai cây bụt bụt rất cao, bởi lần em đã treo qua, rào tắt, lẹp chuối vô vườn, treo lên một cây.",
+  "segments": [
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 6.0,
+      "text": "Hẳn vừa láo khẩu mặt, vừa nghiêng miếng tay lặng nghe tiếng nhái đường lộng cốc của bộ chiến sĩ."
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0002",
+      "start_seconds": 6.0,
+      "end_seconds": 11.0,
+      "text": "Thương mặt thờ hùng phạt của ông phản phức một nguồn cười triều mẹ cho người cha."
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0003",
+      "start_seconds": 11.0,
+      "end_seconds": 13.0,
+      "text": "Ông chợt dừng tay láo sụn hỏi."
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0004",
+      "start_seconds": 13.0,
+      "end_seconds": 16.0,
+      "text": "Trong bộ em, có em có biết ngôi lầu thang lớp rỉ không?"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0005",
+      "start_seconds": 16.0,
+      "end_seconds": 17.0,
+      "text": "Dạ em."
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0006",
+      "start_seconds": 17.0,
+      "end_seconds": 25.0,
+      "text": "Vương suy vội được bọt, và ngầm nhái viếng đường ven vào một bên bã trả lời."
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0007",
+      "start_seconds": 25.0,
+      "end_seconds": 28.0,
+      "text": "Em có thuộc đường trong khu vực ngọt quẹn như không?"
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0008",
+      "start_seconds": 28.0,
+      "end_seconds": 36.0,
+      "text": "Dạ thuộc lao lao, bịt mắt thả em vô trong mặt đỏ, em cũng thêm đường ra, bởi trong khu vực ní nhiều cây bụt bụt lẫn."
+    },
+    {
+      "source_id": "VV34-0293",
+      "segment_id": "VV34-0293:segment:0009",
+      "start_seconds": 36.0,
+      "end_seconds": 45.0,
+      "text": "Trong vườn nhà hàng đất cũng có hai cây bụt bụt rất cao, bởi lần em đã treo qua, rào tắt, lẹp chuối vô vườn, treo lên một cây."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-large-v3-turbo",
+    "model_id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 9.584,
+    "transcription_seconds": 2.039
+  }
+}

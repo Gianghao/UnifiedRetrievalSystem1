@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0030",
+  "source_file": "VV34-0030_C2.wav",
+  "source_type": "audio",
+  "source_sha256": "2ed5bed83e6cad41e86e851b0eb6b987bb3eb142358992005aecc086b3889bb0",
+  "original_source_sha256": "0d51e479b48ba6a158b5d061953f4fced35e14a739cd7f2c351fdc25642ca5dc",
+  "condition": "C2",
+  "duration_seconds": 72.48,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "phùng khiến xưa kia là thơm của nhà xẩm uất lớn nhất kinh kỳ thời kỳ phồng nến. nhiều thị trấn thiếu thì không nhiều hiện nay hàng trăm nông dân đã áp dụng công nghệ điện khác làm web bì nhở đi sất hoặc chủ tịch gốc cây không chỉ tiêu thụ nước mà còn giới sang cả châu âu mỹ nhật bản bên cạnh cây nhà để làm chèo tàu các chống quân cũng đang được hồi sinh mạnh với các công bộ thanh niên nhưng em độ tuổi theo thói xung sức thiêng táng sa thành điện cậu hát bổ tôi tin rằng dòng văn hóa là một gian rộng nhất định thiền này rộng và giảm càng. chồng bây giờ sống ngoài trời ngoài trái đất khi nhắc nhà chúng ta về việc chồng một mình quê yên bình mà giá trị trưởng thành tăng điểm thông minh và trẻ con.",
+  "segments": [
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 12.0,
+      "text": "phùng khiến xưa kia là thơm của nhà xẩm uất lớn nhất kinh kỳ thời kỳ phồng nến."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "nhiều thị trấn thiếu thì không nhiều hiện nay hàng trăm nông dân đã áp dụng công nghệ điện khác làm web bì nhở đi sất hoặc chủ tịch gốc cây không chỉ tiêu thụ nước mà còn giới sang cả châu âu mỹ nhật bản bên cạnh cây nhà để làm chèo tàu các chống quân cũng đang được hồi sinh mạnh với các công bộ thanh niên nhưng em độ tuổi theo thói xung sức thiêng táng sa thành điện cậu hát bổ tôi tin rằng dòng văn hóa là một gian rộng nhất định thiền này rộng và giảm càng."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 60.02,
+      "text": "chồng bây giờ sống ngoài trời ngoài trái đất khi nhắc nhà chúng ta về việc chồng một mình quê yên bình mà giá trị trưởng thành tăng điểm thông minh và trẻ con."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 5.881
+  }
+}

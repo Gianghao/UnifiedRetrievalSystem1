@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0030",
+  "source_file": "VV34-0030_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "adc965b4457be810abc04f9de9e51ccba4548b5e4bc8f330429b1515eadf9372",
+  "original_source_sha256": "0d51e479b48ba6a158b5d061953f4fced35e14a739cd7f2c351fdc25642ca5dc",
+  "condition": "C0",
+  "duration_seconds": 72.48,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "phố hiến xưa kia là thơ ngại sầm uất thứ nhất kinh kỳ thứ nhì phố hiến. sự giao thoa văn hóa giữa người việt người hoa và người nhật đã tạo nên một bốt cách riêng biệt cho người dân hưng yên. cần cù khéo léo nhưng cũng rất sọc nghĩa nghĩa tình văn hóa chà nhãn chè sen nhãn lồng không chỉ là món ăn mà làm ý thức tiếp đãi khách quý ngân hưng hiêng tự hào về đặc sản quê hương mình bao nhiêu thời gian có ý thức giới thiết bị nhiều hiện nay hàng trăm hộ nông dân đã áp dụng công nghệ việc khác và gắn máy quỳ rời truy xuất hồn gốc cho từng gốc cây lại không chỉ tiêu thụ trong nước mà còn thế giới sang cả châu âu mỹ nhật bản bên cạnh gáy nhãn như làm điệu chào tàu các chống quân cũng là. unk hồi sinh mạnh mẽ tại các câu lạc bộ thanh niên thì những em độ tuổi theo học sùng sinh ấm áo dài ngân gãi những câu hát cổ tôi tin rằng ngầm văn hóa ủng phục đất đẽo đương nhiên kiện này sẽ không bao giờ kết thúc buổi chiều bên dòng sông luật bởi ngoại nhanh như nhắc nhở chúng ta về.",
+  "segments": [
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 8.0,
+      "text": "phố hiến xưa kia là thơ ngại sầm uất thứ nhất kinh kỳ thứ nhì phố hiến."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0002",
+      "start_seconds": 8.0,
+      "end_seconds": 18.0,
+      "text": "sự giao thoa văn hóa giữa người việt người hoa và người nhật đã tạo nên một bốt cách riêng biệt cho người dân hưng yên."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0003",
+      "start_seconds": 18.0,
+      "end_seconds": 48.0,
+      "text": "cần cù khéo léo nhưng cũng rất sọc nghĩa nghĩa tình văn hóa chà nhãn chè sen nhãn lồng không chỉ là món ăn mà làm ý thức tiếp đãi khách quý ngân hưng hiêng tự hào về đặc sản quê hương mình bao nhiêu thời gian có ý thức giới thiết bị nhiều hiện nay hàng trăm hộ nông dân đã áp dụng công nghệ việc khác và gắn máy quỳ rời truy xuất hồn gốc cho từng gốc cây lại không chỉ tiêu thụ trong nước mà còn thế giới sang cả châu âu mỹ nhật bản bên cạnh gáy nhãn như làm điệu chào tàu các chống quân cũng là."
+    },
+    {
+      "source_id": "VV34-0030",
+      "segment_id": "VV34-0030:segment:0004",
+      "start_seconds": 48.0,
+      "end_seconds": 72.48,
+      "text": "unk hồi sinh mạnh mẽ tại các câu lạc bộ thanh niên thì những em độ tuổi theo học sùng sinh ấm áo dài ngân gãi những câu hát cổ tôi tin rằng ngầm văn hóa ủng phục đất đẽo đương nhiên kiện này sẽ không bao giờ kết thúc buổi chiều bên dòng sông luật bởi ngoại nhanh như nhắc nhở chúng ta về."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 9.368
+  }
+}

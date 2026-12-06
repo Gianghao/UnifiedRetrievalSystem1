@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0047",
+  "source_file": "VV34-0047_C5.mp3",
+  "source_type": "audio",
+  "source_sha256": "7037d9cc8cabb37f710b3e90be91cfb4aa97685edd7795763f9056c2ff4e0412",
+  "original_source_sha256": "50f1e3d777f8805aff9e27a71e539cc49c2ffa37966963d534ea1e270184ff06",
+  "condition": "C5",
+  "duration_seconds": 54.24,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "Đó là điều em chân trọng nhất. Nên nhớ sự khứ khứ các thác của mình, rằng các bạn cùng chăng bởi sự khó thật nhận. Chịp em tối lại trên nhạc vô phí để tạo cảm giác và nổi chi một chút. Nhưng phần ngàn này, khi thuật vang, vẹn, nền, nảy, thì em tuyệt đối xuống chuẩn mực của các sự truyền lạy. Vâng, em muốn chứng nhìn, quán họ có thể sống trong tay nghe, của người sẽ hẳn này, chứ không chỉ ở trên sân khấu hội hẹn, nước đảo các cục hơi ngạc nguyên có cục con bảo, sao lại đưa chống, tiến đàn lã lận thế này vào, nhưng khi nghe kìa, thế em vẫn trực kết tình của quán họ, các cục ủng hộ, tại lần giềm, mọi người bây giờ cũng khởi thân nhiều, quán họ là người tỉnh đất, dù đi đâu thì cạnh người ta tụ học đảo, em lại mới về tiến thát. Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn",
+  "segments": [
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 10.0,
+      "text": "Đó là điều em chân trọng nhất. Nên nhớ sự khứ khứ các thác của mình, rằng các bạn cùng chăng bởi sự khó thật nhận."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0002",
+      "start_seconds": 10.0,
+      "end_seconds": 14.0,
+      "text": "Chịp em tối lại trên nhạc vô phí để tạo cảm giác và nổi chi một chút."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0003",
+      "start_seconds": 14.0,
+      "end_seconds": 22.0,
+      "text": "Nhưng phần ngàn này, khi thuật vang, vẹn, nền, nảy, thì em tuyệt đối xuống chuẩn mực của các sự truyền lạy."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0004",
+      "start_seconds": 22.0,
+      "end_seconds": 51.0,
+      "text": "Vâng, em muốn chứng nhìn, quán họ có thể sống trong tay nghe, của người sẽ hẳn này, chứ không chỉ ở trên sân khấu hội hẹn, nước đảo các cục hơi ngạc nguyên có cục con bảo, sao lại đưa chống, tiến đàn lã lận thế này vào, nhưng khi nghe kìa, thế em vẫn trực kết tình của quán họ, các cục ủng hộ, tại lần giềm, mọi người bây giờ cũng khởi thân nhiều, quán họ là người tỉnh đất, dù đi đâu thì cạnh người ta tụ học đảo, em lại mới về tiến thát."
+    },
+    {
+      "source_id": "VV34-0047",
+      "segment_id": "VV34-0047:segment:0005",
+      "start_seconds": 51.0,
+      "end_seconds": 54.24,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "whisper-small",
+    "model_id": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 4.254,
+    "transcription_seconds": 3.063
+  }
+}

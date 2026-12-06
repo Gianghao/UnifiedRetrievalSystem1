@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_id": "VV34-0156",
+  "source_file": "VV34-0156_C0.wav",
+  "source_type": "audio",
+  "source_sha256": "329384437fff8e6302d17f83791881b98ffdbad4fba323f61b6850bdb2b01e14",
+  "original_source_sha256": "a920021f3e6e432db65bb83eb469a42913e009aae0319c18d7bb407c35235d48",
+  "condition": "C0",
+  "duration_seconds": 61.38,
+  "language": "vi",
+  "language_source": "explicit",
+  "language_mode": "fixed",
+  "language_requested": "vi",
+  "variant": "asr",
+  "status": "ok",
+  "review_status": "unreviewed",
+  "transcript_text": "đây là bảo tàng giúp cho thế hệ bạn đọc được hiểu được truyền thống của những người thợ mỏ dân cường. ngư lê một gia đình khu mỏ vợ chồng chỉ có một vạn ò vẹm gầm phản có một vàng cánh bấu một cái mai một cái cua một rổ bát một ít muối một cái hòm đã mọt trong hòm một bên đựng gạo cả trích và mặc thô một bên đựng quần áo bên dưới một mấu cúp lò một ít than một cái móc lò một cái cặp nhà rất nhiều muỗi dày unk. đã thực sự.",
+  "segments": [
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0001",
+      "start_seconds": 0.0,
+      "end_seconds": 11.0,
+      "text": "đây là bảo tàng giúp cho thế hệ bạn đọc được hiểu được truyền thống của những người thợ mỏ dân cường."
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0002",
+      "start_seconds": 30.0,
+      "end_seconds": 60.0,
+      "text": "ngư lê một gia đình khu mỏ vợ chồng chỉ có một vạn ò vẹm gầm phản có một vàng cánh bấu một cái mai một cái cua một rổ bát một ít muối một cái hòm đã mọt trong hòm một bên đựng gạo cả trích và mặc thô một bên đựng quần áo bên dưới một mấu cúp lò một ít than một cái móc lò một cái cặp nhà rất nhiều muỗi dày unk."
+    },
+    {
+      "source_id": "VV34-0156",
+      "segment_id": "VV34-0156:segment:0003",
+      "start_seconds": 60.0,
+      "end_seconds": 61.38,
+      "text": "đã thực sự."
+    }
+  ],
+  "timestamp_issues": [],
+  "processor": {
+    "name": "faster-whisper",
+    "model": "phowhisper-medium-ct2",
+    "model_id": "nunu-willump/PhoWhisper-medium-ct2",
+    "model_revision": "84fd238d9263ad77752ebb2fafb3402049199ef0",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "cpu_threads": 4,
+    "settings": {
+      "language": "vi",
+      "task": "transcribe",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "condition_on_previous_text": false,
+      "vad_filter": false,
+      "word_timestamps": false
+    },
+    "software_versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1",
+      "numpy": "2.5.4"
+    }
+  },
+  "runtime": {
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "date": "2026-12-05",
+    "batch_model_load_seconds": 5.37,
+    "transcription_seconds": 4.676
+  }
+}
