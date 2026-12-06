@@ -67,3 +67,24 @@ One entry per step: date, what I ran, what I predicted, what I saw.
 - Bug caught: vectors came out of the fp16 model as fp16, and numpy fp16 matmul is very slow (p50 124 ms). Fix: cast vectors to float32.
 - Bug caught: chunk_vecs[keep] copied the 10k matrix on every query (~19 ms). Fix: skip the copy when the filter keeps every chunk.
 - Latency on the laptop: query p50 48 ms for the 1024-dim models and 31 ms for e5-small, mostly query encoding (~42 ms). The numbers are noisy (GPU clocks), so the proper latency runs are Saturday's job.
+
+## 2026-12-05 · First real audio data: ViVoice34 C0 whisper-small (from Tai, zip)
+- Data: 18 transcripts (manifest lists 20; VV34-0293 and VV34-0379 have no transcript), 45–80 s each, 20 speakers. Schema is OK: valid, ordered timestamps and no empty segments. **No conversation_id in any file.**
+- WER (syllables, lowercase, no punctuation) vs manifest reference_text: 0.329 overall, 0.138–0.713 per clip. Worst are Central-dialect literature (0016: 0.71, 0193: 0.65). The reference text has some glued words ("nólàm"), which inflate WER slightly.
+- Added fixtures/transcripts_to_fixtures.py: segment-edge time windows (W s, 10 s overlap), merged into chat 10k. 4 tests.
+- Smoke test (not Ngan's questions): 36 known-item queries = 2 reference sentences per clip, with gold = that clip's chunks overlapping the sentence's estimated time (±3 s). The upper bound uses reference text as "perfect ASR", with times estimated from character position.
+- hit@10 at 30 s windows, reference → whisper C0: bge-m3 0.917→0.750, e5-large 0.972→0.778, e5-small 0.917→0.639, vi-embedding 1.000→0.833 (1 query = 2.8 points).
+- Window size (bge-m3, C0): 15 s 0.833 > 30 s 0.750 > 60 s 0.611. Reference: 0.972 / 0.917 / 0.861.
+- Most misses are chat chunks taking rank 1 (12/36 for bge-m3 at 30 s on C0, 3/36 on the reference).
+- Surprise: under ASR noise e5-small falls hardest (−10 queries), and vi-embedding holds up best. That's the reverse of the clean chat ranking.
+
+## 2026-12-06 · Full audio grid on Ngan's protocol (Day 4)
+- Ran: run_audio.py for bge-m3, e5-large, e5-small, vi-embedding over 31 knowledge bases (6 conditions × 5 ASR models + C0_perfect), each = Ngan's chunk() (30 s, step 20 s, midpoint assignment) of the transcripts + chat 10k. 124 run files in results/quan/ (top 50, rank 1-10 + candidate_rank), scored with eval/score.py on questions_v1_draft (36 answerable). Tables: audio_tables.py → results/quan/tables.md.
+- The 5 Dec smoke test is superseded (my questions, my chunker, my scorer).
+- Saw: perfect text 34–36/36 for every model; BM25 36/36 there too. On whisper-small C0, BM25 folded 34/36 beats every dense model (best 28/36).
+- Saw (hits@10 averaged over 5 ASR models, C0 → C5): e5-large 31.8 → 19.0, e5-small 30.4 → 16.8, vi-embedding 28.4 → 13.2, bge-m3 27.2 → 13.8. C2 (babble 0 dB) is the floor: 9–13/36.
+- Surprise: the clean-chat ranking (e5 > bge-m3) holds on audio, and the 5 Dec "vi-embedding most robust" result does NOT hold on the real questions. e5-small (0.29 GB VRAM, 25 ms/query) is within ~2 questions of e5-large.
+- Surprise: Zipformer has the lowest WER (0.12 C0, 0.37 C5) but bad dense retrieval (bge-m3 21/36 at C0) because it outputs ALL CAPS and the XLM-R tokenizers are cased. WER lowercases, so it hides this. Lowercasing the text alone: bge-m3 21 → 33 (C0), 16 → 26 (C5); e5-large 33 → 35, 26 → 31. Lowercased Zipformer C5 beats every other ASR at C5. Runs in results/quan/extra/ (not in the protocol grid).
+- Failure modes at C5 (whisper-small, bge-m3 misses that perfect text hits): Whisper hallucination loops ("Cảm ơn các bạn." × n, the "Hãy subscribe cho kênh Ghiền Mì Gõ" outro) replace whole windows; garbled names ("Làng Lộc" → "Lạng lọc") let a chat message take rank 1. In every listed miss, rank 1 is a chat message.
+- Resources (laptop RTX 5060, fp16): query p50 25 ms e5-small, 48–53 ms the 1024-dim models; ~60 audio chunks embed in 0.06–0.27 s; peak VRAM 0.29 GB vs 1.25 GB.
+- Caveat: questions are a draft (gold from C0 ASR alignment, not listened to); 36 questions, 1 question = 2.8 points, so gaps under ~3 questions are noise.
