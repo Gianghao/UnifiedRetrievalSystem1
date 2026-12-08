@@ -39,4 +39,4 @@ The intended retrieval pipeline is: secure upload and validation; asynchronous e
 
 ## Out of scope for the current increment
 
-Production deployment, real SMS delivery, end-to-end encrypted messaging, regulated data handling, large-scale multi-tenant operation, and AI retrieval or inference are not implemented. They need separate designs and verification before use with sensitive data.
+Production deployment, real SMS delivery, end-to-end encrypted messaging, regulated data handling, large-scale multi-tenant operation, and OCR are not implemented. The current retrieval and answer flow is a development demo and needs separate evaluation and production review before use with sensitive data.

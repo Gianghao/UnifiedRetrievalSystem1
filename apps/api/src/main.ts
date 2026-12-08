@@ -14,6 +14,7 @@ import { z, ZodError } from 'zod';
 import { codeHash, hashToken, newCode, newToken, normalizePhone, safeEqual } from './core';
 import { issueVerification, lockVerification } from './verification';
 import { attachmentHash, identifyAttachment, MAX_ATTACHMENT_BYTES } from './attachments';
+import { answerFromCandidates, embedTexts, RetrievedCandidate, summarizeConversationHistory, vectorLiteral } from './retrieval';
 
 const origin = process.env.WEB_ORIGIN || 'http://localhost:3000';
 const secret = process.env.OTP_SECRET;
@@ -141,6 +142,86 @@ class Api {
     const r=await pool.query(`SELECT m.id,m.client_id,m.sender_id,m.body,m.sent_at,m.edited_at,m.deleted_at, r.delivered_at,r.read_at, CASE WHEN a.message_id IS NOT NULL THEN json_build_object('filename',a.filename,'mime_type',a.mime_type,'size_bytes',a.size_bytes,'available',a.content IS NOT NULL AND a.expires_at>now()) END AS attachment FROM messages m LEFT JOIN message_receipts r ON r.message_id=m.id AND r.user_id<>m.sender_id LEFT JOIN attachments a ON a.message_id=m.id WHERE m.conversation_id=$1 AND ($2::uuid IS NULL OR (m.sent_at,m.id)<(SELECT sent_at,id FROM messages WHERE id=$2 AND conversation_id=$1)) ORDER BY m.sent_at DESC,m.id DESC LIMIT 50`,[id,before||null]);
     return r.rows.reverse();
   }
+  @Get('conversations/:id/messages/:messageId') async message(@Req() req:Request,@Param('id') id:string,@Param('messageId') messageId:string) {
+    const user=await this.store.user(req.cookies?.session); parse(uuid,id); parse(uuid,messageId); await this.store.member(user.id,id);
+    const result=await pool.query(`SELECT m.id,m.client_id,m.sender_id,m.body,m.sent_at,m.edited_at,m.deleted_at,
+      CASE WHEN a.message_id IS NOT NULL THEN json_build_object('filename',a.filename,'mime_type',a.mime_type,'size_bytes',a.size_bytes,'available',a.content IS NOT NULL AND a.expires_at>now()) END AS attachment
+      FROM messages m LEFT JOIN attachments a ON a.message_id=m.id
+      WHERE m.id=$1 AND m.conversation_id=$2 AND m.deleted_at IS NULL`,[messageId,id]);
+    if(!result.rows[0])throw new HttpException('Message unavailable.',404);
+    return result.rows[0];
+  }
+  @Post('conversations/:id/ask') async ask(@Req() req:Request,@Param('id') id:string,@Body() input:unknown) {
+    const user=await this.store.user(req.cookies?.session); parse(uuid,id); await this.store.member(user.id,id);
+    const data=parse(z.object({question:z.string().trim().min(1).max(1000)}),input);
+    await limit(`ask:${user.id}`,30,3600);
+    if(!process.env.OPEN_ROUTER_KEY)throw new HttpException('OpenRouter is not configured. Add OPEN_ROUTER_KEY to the root .env and recreate the api and processor services.',503);
+    try{
+      if(/\bsummar\w*\b|\brecap\b|\bwhat happened\b.*\b(last|past|15 days|two weeks)\b/i.test(data.question)){
+        const history=await pool.query(`SELECT * FROM (
+          SELECT 'message:'||m.id::text AS source_id,m.id AS message_id,m.body AS content,'message'::text AS source_type,
+            NULL::text AS filename,NULL::integer AS page,NULL::float8 AS start_seconds,NULL::float8 AS end_seconds,m.sent_at
+          FROM messages m LEFT JOIN attachments a ON a.message_id=m.id
+          WHERE m.conversation_id=$1 AND m.deleted_at IS NULL AND a.message_id IS NULL
+          UNION ALL
+          SELECT 'chunk:'||c.id::text,c.source_message_id,c.content,c.source_type,a.filename,c.page,c.start_seconds,c.end_seconds,m.sent_at
+          FROM retrieval_chunks c JOIN messages m ON m.id=c.source_message_id JOIN attachments a ON a.message_id=m.id
+          WHERE c.conversation_id=$1 AND m.deleted_at IS NULL AND a.content IS NOT NULL AND a.expires_at>now()
+        ) history WHERE sent_at>=now()-interval '15 days' ORDER BY sent_at DESC,source_id DESC LIMIT 151`,[id]);
+        let truncated=history.rows.length>150;
+        const messages=(truncated?history.rows.slice(0,150):history.rows).reverse().map((row:{source_id:string;message_id:string;content:string;source_type:'message'|'pdf'|'audio'|'video';filename:string|null;page:number|null;start_seconds:number|null;end_seconds:number|null;sent_at:Date|string}):RetrievedCandidate=>{
+          if(row.content.length>1000)truncated=true;
+          return {id:row.source_id,text:row.content.slice(0,1000),source:{message_id:row.message_id,source_type:row.source_type,filename:row.filename,page:row.page,start_seconds:row.start_seconds,end_seconds:row.end_seconds,sent_at:new Date(row.sent_at).toISOString()}};
+        });
+        const result=await summarizeConversationHistory(data.question,messages,truncated);
+        return {answer:result.answer,citation:result.source,method:'conversation-summary-15d'};
+      }
+      const missing=await pool.query(`SELECT m.id,m.body FROM messages m LEFT JOIN attachments a ON a.message_id=m.id
+        WHERE m.conversation_id=$1 AND m.deleted_at IS NULL AND a.message_id IS NULL AND m.embedding IS NULL
+        ORDER BY m.sent_at DESC LIMIT 300`,[id]);
+      if(missing.rows.length){
+        const vectors=await embedTexts(missing.rows.map((row:{body:string})=>row.body));
+        const client=await pool.connect();
+        try{await client.query('BEGIN');for(let i=0;i<missing.rows.length;i++)await client.query('UPDATE messages SET embedding=$2::vector WHERE id=$1 AND embedding IS NULL',[missing.rows[i].id,vectorLiteral(vectors[i])]);await client.query('COMMIT');}
+        catch{await client.query('ROLLBACK');throw new Error('Could not save message embeddings.');}finally{client.release();}
+      }
+      const [questionVector]=await embedTexts([data.question]);
+      const vector=vectorLiteral(questionVector);
+      const lexical=await pool.query(`SELECT * FROM (
+        SELECT 'message:'||m.id::text AS id,m.id AS message_id,m.body AS content,'message'::text AS source_type,NULL::text AS source_file,NULL::integer AS page,NULL::float8 AS start_seconds,NULL::float8 AS end_seconds,m.sent_at,ts_rank_cd(to_tsvector('simple',m.body),plainto_tsquery('simple',$2)) AS score
+        FROM messages m LEFT JOIN attachments a ON a.message_id=m.id WHERE m.conversation_id=$1 AND m.deleted_at IS NULL AND a.message_id IS NULL AND to_tsvector('simple',m.body) @@ plainto_tsquery('simple',$2)
+        UNION ALL
+        SELECT 'chunk:'||c.id::text,c.source_message_id,c.content,c.source_type,a.filename,c.page,c.start_seconds,c.end_seconds,m.sent_at,ts_rank_cd(to_tsvector('simple',c.content),plainto_tsquery('simple',$2))
+        FROM retrieval_chunks c JOIN messages m ON m.id=c.source_message_id JOIN attachments a ON a.message_id=m.id
+        WHERE c.conversation_id=$1 AND m.deleted_at IS NULL AND a.content IS NOT NULL AND a.expires_at>now() AND to_tsvector('simple',c.content) @@ plainto_tsquery('simple',$2)
+      ) matches ORDER BY score DESC LIMIT 50`,[id,data.question]);
+      const dense=await pool.query(`SELECT * FROM (
+        SELECT 'message:'||m.id::text AS id,m.id AS message_id,m.body AS content,'message'::text AS source_type,NULL::text AS source_file,NULL::integer AS page,NULL::float8 AS start_seconds,NULL::float8 AS end_seconds,m.sent_at,m.embedding <=> $2::vector AS distance
+        FROM messages m LEFT JOIN attachments a ON a.message_id=m.id WHERE m.conversation_id=$1 AND m.deleted_at IS NULL AND a.message_id IS NULL AND m.embedding IS NOT NULL
+        UNION ALL
+        SELECT 'chunk:'||c.id::text,c.source_message_id,c.content,c.source_type,a.filename,c.page,c.start_seconds,c.end_seconds,m.sent_at,c.embedding <=> $2::vector
+        FROM retrieval_chunks c JOIN messages m ON m.id=c.source_message_id JOIN attachments a ON a.message_id=m.id
+        WHERE c.conversation_id=$1 AND m.deleted_at IS NULL AND a.content IS NOT NULL AND a.expires_at>now()
+      ) matches ORDER BY distance LIMIT 50`,[id,vector]);
+      const byId=new Map<string,{candidate:RetrievedCandidate;score:number}>();
+      for(const rows of [lexical.rows,dense.rows]){for(let index=0;index<rows.length;index++){
+        const row=rows[index] as {id:string;message_id:string;content:string;source_type:'message'|'pdf'|'audio'|'video';source_file:string|null;page:number|null;start_seconds:number|null;end_seconds:number|null;sent_at:Date|string};
+        const score=1/(60+index+1);const existing=byId.get(row.id);
+        const candidate:RetrievedCandidate={id:row.id,text:row.content,source:{message_id:row.message_id,source_type:row.source_type,filename:row.source_file,page:row.page,start_seconds:row.start_seconds,end_seconds:row.end_seconds,sent_at:new Date(row.sent_at).toISOString()}};
+        byId.set(row.id,{candidate,score:(existing?.score||0)+score});
+      }}
+      const ranked=[...byId.values()].sort((a,b)=>b.score-a.score).slice(0,10).map(item=>item.candidate);
+      if(!ranked.length){const pending=await pool.query("SELECT count(*)::int AS count FROM attachment_processing_jobs WHERE conversation_id=$1 AND status IN ('pending','processing')",[id]);return {answer:pending.rows[0]?.count?'Attachments are still being processed. Try your question again shortly.':'This conversation does not contain enough searchable text to answer.',citation:null,method:'hybrid-rrf'};}
+      const result=await answerFromCandidates(data.question,ranked);
+      return {answer:result.answer||'This conversation does not contain enough text to answer.',citation:result.source,method:'hybrid-rrf'};
+    }catch(error){
+      if(error instanceof HttpException)throw error;
+      const message=error instanceof Error?error.message:'';
+      if(message==='OPEN_ROUTER_KEY is not configured.')throw new HttpException('OpenRouter is not configured. Add OPEN_ROUTER_KEY to the root .env and recreate the api and processor services.',503);
+      if(message.startsWith('OpenRouter returned HTTP ') || message==='OpenRouter is unavailable. Try again shortly.')throw new HttpException(message,502);
+      throw new HttpException('Could not complete the retrieval request. Try again shortly.',502);
+    }
+  }
   @Get('conversations/:id/shared') async shared(@Req() req:Request,@Param('id') id:string,@Query('type') type:string,@Query('before') before?:string) {
     const user=await this.store.user(req.cookies?.session); parse(uuid,id); if(before) parse(uuid,before); await this.store.member(user.id,id);
     const category=parse(z.enum(['media','files','links']),type);
@@ -167,9 +248,9 @@ class Api {
     await limit(`upload:${user.id}`, 60, 3600);
     const bytes=req.body;
     if (!Buffer.isBuffer(bytes) || !bytes.length || bytes.length>MAX_ATTACHMENT_BYTES) throw new BadRequestException('Choose a file up to 20 MB.');
-    const mime=identifyAttachment(bytes,type);
-    if (!mime) throw new BadRequestException('Unsupported file or file contents do not match its type.');
     const name=parse(z.string().min(1).max(255),filename).replace(/[\x00-\x1f\x7f/\\]/g,'_');
+    const mime=identifyAttachment(bytes,type,name);
+    if (!mime) throw new BadRequestException('Unsupported file. Choose a PDF, image, or supported audio/video file up to 20 MB.');
     const hash=attachmentHash(bytes);
     const client=await pool.connect();
     try {
@@ -177,6 +258,7 @@ class Api {
       const inserted=await client.query('INSERT INTO messages(conversation_id,sender_id,client_id,body) VALUES($1,$2,$3,$4) ON CONFLICT(sender_id,client_id) DO NOTHING RETURNING id,sent_at',[id,user.id,clientId,'Attachment: '+name]);
       if (inserted.rows[0]) {
         await client.query("INSERT INTO attachments(message_id,filename,mime_type,size_bytes,sha256,content,expires_at) VALUES($1,$2,$3,$4,$5,$6,$7::timestamptz + interval '30 days')",[inserted.rows[0].id,name,mime,bytes.length,hash,bytes,inserted.rows[0].sent_at]);
+        if(mime==='application/pdf'||mime.startsWith('audio/')||mime.startsWith('video/'))await client.query('INSERT INTO attachment_processing_jobs(conversation_id,source_message_id) VALUES($1,$2) ON CONFLICT(source_message_id) DO NOTHING',[id,inserted.rows[0].id]);
       } else {
         const existing=await client.query('SELECT m.conversation_id,a.filename,a.mime_type,a.sha256 FROM messages m LEFT JOIN attachments a ON a.message_id=m.id WHERE m.sender_id=$1 AND m.client_id=$2',[user.id,clientId]);
         const row=existing.rows[0];
@@ -192,7 +274,7 @@ class Api {
     if (!result.rows[0]) throw new HttpException('Attachment unavailable.',404);
     const {content,mime_type,size_bytes,filename}=result.rows[0] as {content:Buffer;mime_type:string;size_bytes:number;filename:string};
     res.setHeader('Content-Type',mime_type); res.setHeader('X-Content-Type-Options','nosniff'); res.setHeader('Cache-Control','private, no-store');
-    const disposition=mime_type==='application/pdf'?'attachment':'inline';
+    const disposition='inline';
     res.setHeader('Content-Disposition',`${disposition}; filename*=UTF-8''${encodeURIComponent(filename).replace(/['()*]/g,c=>`%${c.charCodeAt(0).toString(16).toUpperCase()}`)}`); res.setHeader('Accept-Ranges','bytes');
     const range=req.headers.range;
     if (range) {
