@@ -1,0 +1,17 @@
+{
+ "run_id": "C0_whisper-small_bm25_accented",
+ "condition": "C0",
+ "asr": "whisper-small",
+ "method": "bm25_accented",
+ "bm25": "rank_bm25 BM25Okapi k1=1.2 b=0.75",
+ "kb_chunks": 10056,
+ "audio_chunks": 56,
+ "audio_sources": 18,
+ "chat_chunks": 10000,
+ "chunking": "30 s windows, 10 s overlap",
+ "index_build_s": 0.16,
+ "query_p50_ms": 22.8,
+ "query_p95_ms": 36.0,
+ "hardware": "Claude cloud workspace, 2 vCPU, 7 GB RAM, no GPU (not one of T1-T3)",
+ "date": "2026-12-05"
+}
