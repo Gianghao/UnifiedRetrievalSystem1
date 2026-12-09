@@ -1,6 +1,6 @@
 # Commonplace
 
-Commonplace is a local-first messaging prototype with a planned unified retrieval assistant. The assistant is intended to answer questions using evidence shared in a conversation, such as messages and attached documents or media. The app currently supports messaging and shared items. Standalone research tools export PDF text and audio/video transcripts as JSON.
+Commonplace is a local-first messaging prototype with a conversation assistant that answers questions using messages and attached documents or media. PDFs and audio/video attachments are extracted and indexed in the background; standalone research tools can also export source-linked JSON for analysis.
 
 This is a development prototype. Do not use it for sensitive conversations. The local OTP code appears in API logs, there is no end-to-end encryption, and attachment expiration is not a verified secure-erasure or backup-retention policy.
 
@@ -9,11 +9,11 @@ This is a development prototype. Do not use it for sensitive conversations. The 
 - Phone-based registration and sign-in with a development-only OTP flow.
 - Mutual contacts and one-to-one conversations.
 - Persisted text messages, read receipts, pagination, and WebSocket refresh notifications.
-- JPEG, PNG, GIF, WebP, MP3, WAV, Ogg, WebM, MP4, and PDF attachments up to 20 MiB each. The API checks file signatures and requires conversation membership to upload or retrieve files.
+- JPEG, PNG, GIF, WebP, PDF, MP3, WAV, AAC, FLAC, Ogg, WebM, M4A, MP4, MOV, MKV, AVI, MPEG, and 3GP attachments up to 20 MiB each. The API checks file signatures and requires conversation membership to upload or retrieve files.
 - A conversation details panel opened from the other person's name. Its **Media**, **Files**, and **Links** tabs browse shared items with pagination.
 - Attachment bytes expire 30 days after sending. While the API is running, hourly cleanup clears expired bytes; the filename and message remain. Database storage space is not reclaimed automatically.
 
-Known gaps include production SMS, full session management and account recovery, blocking/reporting, message edits/deletion/replies, malware scanning, external object storage, data backup policy, complete browser end-to-end tests, and in-app processing, retrieval, and answer generation. Read [the project vision](docs/project-vision.md) and [the implementation plan](docs/plan.md) before adding features that depend on retrieval or media processing.
+Known gaps include production SMS, full session management and account recovery, blocking/reporting, message edits/deletion/replies, malware scanning, external object storage, data backup policy, OCR for scanned pages, and complete browser end-to-end tests. Background extraction and cited answers are a development demo; they need evaluation and production review before use with sensitive data. Read [the project vision](docs/project-vision.md) and [the implementation plan](docs/plan.md) before extending retrieval or media processing.
 
 ## Run locally on Windows
 
@@ -47,11 +47,11 @@ This preserves the data directories configured in `docker-compose.yml`. Do not r
 
 ### Upgrade an existing database
 
-Compose runs SQL files in `db/migrations` automatically only when PostgreSQL initializes an empty data directory. If your database predates attachment support, apply the additive migration once, then rebuild:
+Compose runs SQL files in `db/migrations` automatically only when PostgreSQL initializes an empty data directory. Apply each migration that your existing database has not received. For a database already on attachments, apply retrieval support with:
 
 ```powershell
 docker compose up -d db
-Get-Content -Raw db/migrations/002_attachments.sql | docker compose exec -T db psql -v ON_ERROR_STOP=1 -U app -d messaging
+Get-Content -Raw db/migrations/003_retrieval.sql | docker compose exec -T db psql -v ON_ERROR_STOP=1 -U app -d messaging
 docker compose up -d --build
 ```
 
@@ -97,6 +97,37 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for branch, change, security, and review 
 
 The five member-specific research briefs and their shared experimental rules are in [docs/team-research](docs/team-research/README.md). They are based on the current research proposal and are intended to guide the first presentation and prototype evaluation.
 
-The [PDF page extraction experiment](tools/pdf-extraction/README.md) is a standalone local processing tool for Tài's workstream. It exports page-numbered text records with source metadata and reports empty or failed pages. Automatic attachment processing remains planned work.
+The [PDF page extraction experiment](tools/pdf-extraction/README.md) is a standalone local processing tool for Tài's workstream. The application uses it in its background processor to index page-numbered text and source metadata; it reports pages with no extractable text, which may need OCR.
 
 The [audio and video transcription experiment](tools/audio-transcription/README.md) produces timestamped ASR segments using a pinned multilingual Whisper small model on CPU. Pass `--video` to transcribe a video's first audio track and get JSON with timestamps relative to the original video. Both input types support fixed language codes, automatic language detection, and mixed-language decoding. The JSON records source IDs, language mode, processing settings, and review status.
+
+### Ask questions about a conversation
+
+The conversation view has a right-side assistant. It embeds text with OpenRouter, combines PostgreSQL full-text and vector rankings with reciprocal-rank fusion, then sends the top 10 text candidates as JSON to the configured chat model. This JSON is an internal API payload generated from retrieved text; the user does not select or upload a JSON file. The earlier file control was for manually importing standalone extraction output and has been removed now that attachment extraction runs in the background. The model returns one answer and one candidate ID; the API validates that citation and maps it back to the message, PDF page, or audio/video timecode. Ask “Summarize the last 15 days” to summarize persisted text messages from that window with a message citation. Attachment bytes are never sent to OpenRouter.
+
+Add this entry to the root `.env` file, without quotes:
+
+```dotenv
+OPEN_ROUTER_KEY=your-openrouter-key
+```
+
+Compose reads that setting and passes it to the API and background processor. Keep the file local and never commit it. Recreate the services so they receive the setting and build the worker:
+
+```powershell
+docker compose up -d --build api processor web
+```
+
+The answer model defaults to `openai/gpt-4.1-mini` and can be changed with `OPENROUTER_MODEL` in `.env`. Embeddings use `openai/text-embedding-3-small`. For an existing database, apply `db/migrations/003_retrieval.sql` once before asking a question. Fresh databases receive it during initialization.
+
+### How answer generation runs
+
+1. Upload a PDF, audio file, or video to a conversation as usual. No JSON import is needed.
+2. The API queues the attachment in PostgreSQL. The background `processor` extracts PDF page text or transcribes audio/video, embeds the extracted text, and stores source locations. Audio transcription uses the local Whisper small model on CPU; its first run downloads the model into `D:\DockerData\models`.
+3. Type a question in the conversation's right-side assistant. It embeds unindexed message text, fuses full-text and vector candidates with RRF, and sends the question and top retrieved text excerpts as JSON to OpenRouter.
+4. The assistant returns an answer with one validated source. Click a message citation to jump to it, a PDF citation to open its page, or an audio/video citation to open at its timecode.
+
+The uploaded attachment bytes stay in PostgreSQL and are processed locally. Only the question and retrieved text excerpts are sent to OpenRouter for embeddings and answer generation. If an attachment is still processing, the assistant says to retry shortly. If you run the API directly instead of Compose, set `OPEN_ROUTER_KEY` in that PowerShell session before `npm run dev:api`; direct API startup does not load the root `.env` automatically.
+
+### Optional OpenRouter answer generation for retrieval runs
+
+`agenda-bench/strategies_bench.py` can optionally pass the top 10 hybrid RRF + BGE-reranked chunks to OpenRouter and include the grounded answer in each per-query result. The existing benchmark metrics and retrieval stages do not require OpenRouter. Set `OPENROUTER_GENERATE=1` and `OPEN_ROUTER_KEY` in the process environment; optionally set `OPENROUTER_MODEL` (default `openai/gpt-4o-mini`). The key is never read from a file or emitted in results. Answers are benchmark output over the selected synthetic or chat dataset, separate from the in-app assistant.

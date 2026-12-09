@@ -6,7 +6,7 @@ This guide records the collaboration practices, service boundaries, and design w
 
 Unified Retrieval System is intended to be a private, conversation-centered messaging and knowledge retrieval application. People exchange messages and media in explicit one-to-one conversations, then ask questions grounded in content they are allowed to access. Answers should link back to the originating message, attachment, PDF page, or audio/video timestamp, and say when available evidence is insufficient.
 
-The current application is the messaging and shared-media foundation. Standalone tools export [PDF pages](../tools/pdf-extraction/README.md) and [audio/video transcripts](../tools/audio-transcription/README.md) as source-linked JSON for research. Application ingestion workers, OCR, embeddings, retrieval, reranking, and AI answer generation remain planned work. The long-term research goal is to compare keyword, dense, hybrid, and reranked retrieval on a versioned evaluation corpus, with reproducible quality and latency measurements.
+The current application provides messaging, shared-media browsing, automatic background PDF/audio/video extraction, and a conversation-scoped retrieval demo. The processor produces source-linked page text or transcript segments, embeds them, and indexes them for retrieval. The API embeds message text, fuses full-text and vector candidates with RRF, and returns a source-checked OpenRouter answer. OCR for scanned pages and a versioned retrieval evaluation remain planned work. The research goal is to compare retrieval quality and latency with reproducible evidence.
 
 ## Collaboration and working rules
 
@@ -50,7 +50,7 @@ Authorized conversation messages and attachments
   → versioned offline evaluation
 ```
 
-The processing worker and retrieval API are not implemented yet. The roadmap defines their intended sequence. Keep normal messaging available when asynchronous processing or retrieval is unavailable.
+The processor handles uploaded PDFs, audio, and video in the background. Keep normal messaging available when processing, retrieval, or OpenRouter is unavailable.
 
 ## Implementation boundaries
 

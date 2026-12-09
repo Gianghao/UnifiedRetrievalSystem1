@@ -1,5 +1,7 @@
 # Four-week research team work plan
 
+**Updated roles:** For the current assignments, use the [corrected Week 2 team brief](week-2-team-preparation-brief-corrected.md). The individual role mapping below describes the earlier plan and has been superseded by the team's later assignments.
+
 These five member briefs turn the team's research proposal, **Unified Retrieval Across Heterogeneous Information Sources**, into individual research questions, practical tasks, and presentation deliverables. Each member owns a workstream and contributes to one integrated result.
 
 ## Team and workstream mapping
@@ -44,3 +46,7 @@ The prototype searches text messages, PDFs, audio transcripts, and video transcr
 By the presentation, the team can explain the research question, justify the selected methods, run a small reproducible cross-source retrieval demonstration, show preliminary evidence-based metrics, explain limitations, and distinguish observed findings from hypotheses. The target of 20–30 manually annotated questions is an initial proof-of-concept set, not a final benchmark.
 
 See each member brief for specific questions, tasks, handoffs, and presentation responsibilities.
+
+For the proposed Week 1 progress meeting and recurring PM checklist, see the [Week 1 meeting playbook](week-1-meeting-playbook.md). For the operational hypotheses, benchmark protocol, annotation plan, metrics, and analysis rules, use the [Week 1 experiment design pack](week-1-experiment-design-pack.md).
+
+For the second meeting, updated workstream ownership, and the November 25 experiment freeze leading into the December 9 presentation, use the [Week 2 meeting plan](week-2-meeting-plan.md).

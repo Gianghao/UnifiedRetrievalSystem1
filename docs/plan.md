@@ -24,9 +24,10 @@ Keep this checklist current as work lands. The architecture, layer boundaries, a
 - [ ] Add user profile read/update and account deletion flows with session revocation and data-retention behavior.
 - [ ] Decide and implement message edit, delete, and reply behavior, including how changes affect derived retrieval evidence.
 - [ ] Add attachment deletion and metadata management with cleanup of derived artifacts, caches, and retained copies.
-- [ ] Build durable asynchronous ingestion for PDF pages, audio transcription, and video audio tracks with source offsets, retries, and observable failures.
-- [ ] Establish an authorized keyword-search baseline before adding dense, hybrid, or reranked retrieval.
-- [ ] Add grounded answers that cite source messages, PDF pages, and media timestamps and decline when evidence is insufficient.
+- [x] Build durable asynchronous ingestion for PDF pages, audio transcription, and video audio tracks with source offsets, retries, and observable failures.
+- [x] Add conversation-authorized full-text and vector retrieval with RRF fusion and source-filtered candidates.
+- [x] Add text-grounded answers that cite source messages, PDF pages, and media timestamps and decline when evidence is insufficient.
+- [ ] Add OCR for scanned pages and evaluate retrieval/answer quality on a versioned corpus.
 - [ ] Build a versioned evaluation set and report retrieval quality, attribution accuracy, and latency separately from answer quality.
 
 ### Release readiness

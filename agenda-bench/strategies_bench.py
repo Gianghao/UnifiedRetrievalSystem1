@@ -15,6 +15,7 @@ import psycopg
 import torch
 from sentence_transformers import SentenceTransformer
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
+from openrouter_answer import answer_from_evidence
 
 DSN = os.environ.get("BENCH_DSN", "postgresql://postgres:bench@localhost:55434/postgres")
 N_CHUNKS = int(os.environ.get("N_CHUNKS", 10_000))
@@ -172,6 +173,12 @@ def main():
                       "reranker": f"BAAI/bge-reranker-v2-m3 fp16, max_len={RERANK_MAX_LEN}",
                       "candidate_k": CAND_K, "top_k": TOP_K, "rrf_k": RRF_K},
            "queries": {t: sum(1 for x in queries if x[0] == t) for t in dict.fromkeys(x[0] for x in queries) if t != "warmup"}}
+    generate_answers = os.environ.get("OPENROUTER_GENERATE", "").lower() in ("1", "true", "yes")
+    if generate_answers and not os.environ.get("OPEN_ROUTER_KEY"):
+        raise RuntimeError("OPENROUTER_GENERATE is enabled but OPEN_ROUTER_KEY is not set.")
+    if generate_answers:
+        res["answer_generation"] = {"provider": "OpenRouter", "model": os.environ.get("OPENROUTER_MODEL", "openai/gpt-4o-mini"),
+                                    "input": "top 10 results from hybrid RRF top-50 followed by BGE reranking"}
 
     with psycopg.connect(DSN, autocommit=True) as conn, conn.cursor() as cur:
         cur.execute("CREATE EXTENSION IF NOT EXISTS pg_textsearch")
@@ -268,13 +275,16 @@ def main():
             lat["hybrid_rrf50_rerank10"]["rerank"].append(thr)
             lat["hybrid_rrf50_rerank10"]["total"].append(tb50 + td50 + tfuse + thr)
             tops = {"bm25": b10, "dense": d10, "dense50_rerank10": rr, "hybrid_rrf": hy, "hybrid_rrf50_rerank10": hr}
-            per_query.append({"type": qtype, "query": q, "gold_id": gold,
+            row = {"type": qtype, "query": q, "gold_id": gold,
                               "gold_is_long": gold is not None and len(corpus[gold].split()) > 100,
                               "rank": {k: rank_of(gold, v) for k, v in tops.items()},
                               "stale_rank": {k: rank_of(stale, v) for k, v in tops.items()} if stale is not None else None,
                               "rerank_top1_score": {"dense50_rerank10": rr_top, "hybrid_rrf50_rerank10": hr_top},
                               "gold_in_dense_top50": rank_of(gold, d50), "gold_in_bm25_top50": rank_of(gold, b50),
-                              "gold_in_rrf_top50": rank_of(gold, hy50)})
+                              "gold_in_rrf_top50": rank_of(gold, hy50)}
+            if generate_answers:
+                row["answer"] = answer_from_evidence(q, [(i, corpus[i]) for i in hr])
+            per_query.append(row)
 
     res["latency"] = {s: {part: pct(v) for part, v in parts.items()} for s, parts in lat.items()}
     res["quality"] = {}
