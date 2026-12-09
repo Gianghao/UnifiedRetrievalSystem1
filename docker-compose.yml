@@ -34,7 +34,7 @@ services:
       REDIS_URL: redis://redis:6379
       OTP_SECRET: development-only-change-this-secret
       OPEN_ROUTER_KEY: ${OPEN_ROUTER_KEY:-}
-      OPENROUTER_MODEL: ${OPENROUTER_MODEL:-openai/gpt-4.1-mini}
+      OPENROUTER_MODEL: ${OPENROUTER_MODEL:-openrouter/auto}
       WEB_ORIGIN: http://localhost:3000
       NODE_ENV: development
     ports: ["127.0.0.1:3001:3001"]

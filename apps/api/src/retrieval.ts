@@ -14,6 +14,8 @@ export type RetrievedCandidate = {
 
 const API_URL = 'https://openrouter.ai/api/v1';
 const EMBEDDING_MODEL = 'openai/text-embedding-3-small';
+// openrouter/auto lets OpenRouter pick an available model per request. Set OPENROUTER_MODEL to pin one.
+const CHAT_MODEL = process.env.OPENROUTER_MODEL || 'openrouter/auto';
 
 function apiKey() {
   const key = process.env.OPEN_ROUTER_KEY;
@@ -82,7 +84,7 @@ export function vectorLiteral(vector: number[]) {
 
 export async function answerFromCandidates(question: string, candidates: RetrievedCandidate[]) {
   const body = await openRouter('chat/completions', {
-    model: process.env.OPENROUTER_MODEL || 'openai/gpt-4.1-mini',
+    model: CHAT_MODEL,
     temperature: 0,
     response_format: { type: 'json_object' },
     messages: [
@@ -115,7 +117,7 @@ function jsonContent(body: any) {
 
 async function summarizeBatch(messages: RetrievedCandidate[]) {
   const body = await openRouter('chat/completions', {
-    model: process.env.OPENROUTER_MODEL || 'openai/gpt-4.1-mini',
+    model: CHAT_MODEL,
     temperature: 0,
     response_format: { type: 'json_object' },
     messages: [
@@ -155,7 +157,7 @@ export async function summarizeConversationHistory(question: string, messages: R
   const sources = new Map(messages.map(message => [message.id, message]));
   const sourceIds = [...new Set(summaries.flatMap(item => item.source_ids))];
   const body = await openRouter('chat/completions', {
-    model: process.env.OPENROUTER_MODEL || 'openai/gpt-4.1-mini',
+    model: CHAT_MODEL,
     temperature: 0,
     response_format: { type: 'json_object' },
     messages: [
