@@ -13,7 +13,8 @@ export type RetrievedCandidate = {
 };
 
 const API_URL = 'https://openrouter.ai/api/v1';
-const EMBEDDING_MODEL = 'openai/text-embedding-3-small';
+const EMBEDDING_URL = process.env.EMBEDDING_URL || 'http://embedder:8000';
+const EMBEDDING_DIMENSIONS = 1024; // BAAI/bge-m3, served by the local embedder service
 // openrouter/auto lets OpenRouter pick an available model per request. Set OPENROUTER_MODEL to pin one.
 const CHAT_MODEL = process.env.OPENROUTER_MODEL || 'openrouter/auto';
 
@@ -58,19 +59,27 @@ async function openRouter(path: string, payload: unknown) {
 export async function embedTexts(texts: string[]): Promise<number[][]> {
   if (!texts.length) return [];
   const vectors: number[][] = [];
-  for (let offset = 0; offset < texts.length; offset += 64) {
-    const batch = texts.slice(offset, offset + 64);
-    const body = await openRouter('embeddings', {
-      model: EMBEDDING_MODEL,
-      dimensions: 1536,
-      input: batch,
-    });
+  for (let offset = 0; offset < texts.length; offset += 32) {
+    const batch = texts.slice(offset, offset + 32);
+    let response: Response;
+    try {
+      response = await fetch(`${EMBEDDING_URL}/embed`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ input: batch }),
+        signal: AbortSignal.timeout(120_000),
+      });
+    } catch {
+      throw new Error('Embedding service is unavailable. Try again shortly.');
+    }
+    if (!response.ok) throw new Error(`Embedding service returned HTTP ${response.status}.`);
+    const body: any = await response.json();
     const rows = body?.data;
-    if (!Array.isArray(rows) || rows.length !== batch.length) throw new Error('OpenRouter returned incomplete embeddings.');
+    if (!Array.isArray(rows) || rows.length !== batch.length) throw new Error('Embedding service returned incomplete embeddings.');
     const ordered = [...rows].sort((a: any, b: any) => a.index - b.index);
     for (const row of ordered) {
-      if (!Array.isArray(row.embedding) || row.embedding.length !== 1536 || row.embedding.some((n: unknown) => typeof n !== 'number' || !Number.isFinite(n))) {
-        throw new Error('OpenRouter returned an invalid embedding.');
+      if (!Array.isArray(row.embedding) || row.embedding.length !== EMBEDDING_DIMENSIONS || row.embedding.some((n: unknown) => typeof n !== 'number' || !Number.isFinite(n))) {
+        throw new Error('Embedding service returned an invalid embedding.');
       }
       vectors.push(row.embedding as number[]);
     }

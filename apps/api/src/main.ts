@@ -218,7 +218,7 @@ class Api {
       if(error instanceof HttpException)throw error;
       const message=error instanceof Error?error.message:'';
       if(message==='OPEN_ROUTER_KEY is not configured.')throw new HttpException('OpenRouter is not configured. Add OPEN_ROUTER_KEY to the root .env and recreate the api and processor services.',503);
-      if(message.startsWith('OpenRouter returned HTTP ') || message==='OpenRouter is unavailable. Try again shortly.')throw new HttpException(message,502);
+      if(message.startsWith('Embedding service ') || message.startsWith('OpenRouter returned HTTP ') || message==='OpenRouter is unavailable. Try again shortly.')throw new HttpException(message,502);
       throw new HttpException('Could not complete the retrieval request. Try again shortly.',502);
     }
   }

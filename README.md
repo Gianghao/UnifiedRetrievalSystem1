@@ -117,7 +117,7 @@ Compose reads that setting and passes it to the API and background processor. Ke
 docker compose up -d --build api processor web
 ```
 
-The answer model defaults to `openrouter/auto` (OpenRouter picks an available model per request) and can be changed with `OPENROUTER_MODEL` in `.env`. Embeddings use `openai/text-embedding-3-small`. For an existing database, apply `db/migrations/003_retrieval.sql` once before asking a question. Fresh databases receive it during initialization.
+The answer model defaults to `openrouter/auto` (OpenRouter picks an available model per request) and can be changed with `OPENROUTER_MODEL` in `.env`. Embeddings run locally with `BAAI/bge-m3` (1024 dimensions) in the `embedder` service; the first start downloads about 2.3 GB into the `models` data directory, so the first `docker compose up` can take several minutes. For an existing database, apply `db/migrations/003_retrieval.sql` once and then `db/migrations/004_local_bge_m3_embeddings.sql`, which discards old 1536-dimension vectors and re-queues attachment processing before asking a question. Fresh databases receive it during initialization.
 
 ### How answer generation runs
 

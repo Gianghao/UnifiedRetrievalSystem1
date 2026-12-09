@@ -25,6 +25,21 @@ services:
       interval: 5s
       timeout: 3s
       retries: 12
+  embedder:
+    build:
+      context: .
+      dockerfile: infra/embedder.Dockerfile
+    environment:
+      EMBEDDING_MODEL: BAAI/bge-m3
+    volumes:
+      - D:/DockerData/models:/models
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=5)"]
+      interval: 10s
+      timeout: 6s
+      retries: 120
+      start_period: 60s
+    restart: unless-stopped
   api:
     build:
       context: .
@@ -35,6 +50,7 @@ services:
       OTP_SECRET: development-only-change-this-secret
       OPEN_ROUTER_KEY: ${OPEN_ROUTER_KEY:-}
       OPENROUTER_MODEL: ${OPENROUTER_MODEL:-openrouter/auto}
+      EMBEDDING_URL: http://embedder:8000
       WEB_ORIGIN: http://localhost:3000
       NODE_ENV: development
     ports: ["127.0.0.1:3001:3001"]
@@ -49,11 +65,13 @@ services:
       DATABASE_URL: postgres://app:local_password@db:5432/messaging
       OPEN_ROUTER_KEY: ${OPEN_ROUTER_KEY:-}
       PROCESSING_MODEL_CACHE: /models/processing
+      EMBEDDING_URL: http://embedder:8000
     volumes:
       - D:/DockerData/models:/models
     restart: unless-stopped
     depends_on:
       db: {condition: service_healthy}
+      embedder: {condition: service_healthy}
   web:
     build:
       context: .

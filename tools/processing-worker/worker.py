@@ -17,37 +17,35 @@ sys.path.insert(0, str(ROOT / "tools" / "audio-transcription"))
 from extract_pdf import extract_pages
 from transcribe_audio import transcribe_audio
 
-EMBEDDING_MODEL = "openai/text-embedding-3-small"
+EMBEDDING_URL = os.environ.get("EMBEDDING_URL", "http://embedder:8000")
+EMBEDDING_DIMENSIONS = 1024  # BAAI/bge-m3 via the local embedder service
 MAX_CHUNK_CHARS = 5000
 MAX_ATTEMPTS = 5
 
 
-def openrouter_embeddings(texts):
-    key = os.environ.get("OPEN_ROUTER_KEY")
-    if not key:
-        raise RuntimeError("OPEN_ROUTER_KEY is not configured for the processing worker")
+def local_embeddings(texts):
     vectors = []
-    for offset in range(0, len(texts), 64):
-        batch = texts[offset : offset + 64]
+    for offset in range(0, len(texts), 16):
+        batch = texts[offset : offset + 16]
         request = urllib.request.Request(
-            "https://openrouter.ai/api/v1/embeddings",
-            data=json.dumps({"model": EMBEDDING_MODEL, "dimensions": 1536, "input": batch}).encode(),
-            headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+            f"{EMBEDDING_URL}/embed",
+            data=json.dumps({"input": batch}).encode(),
+            headers={"Content-Type": "application/json"},
             method="POST",
         )
         try:
-            with urllib.request.urlopen(request, timeout=60) as response:
+            with urllib.request.urlopen(request, timeout=300) as response:
                 body = json.loads(response.read())
-        except (urllib.error.URLError, urllib.error.HTTPError) as error:
-            raise RuntimeError("OpenRouter embedding request failed") from error
+        except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError) as error:
+            raise RuntimeError("Embedding service request failed") from error
         rows = body.get("data")
         if not isinstance(rows, list) or len(rows) != len(batch):
-            raise RuntimeError("OpenRouter returned incomplete embeddings")
+            raise RuntimeError("Embedding service returned incomplete embeddings")
         rows.sort(key=lambda row: row["index"])
         for row in rows:
             embedding = row.get("embedding")
-            if not isinstance(embedding, list) or len(embedding) != 1536:
-                raise RuntimeError("OpenRouter returned an invalid embedding")
+            if not isinstance(embedding, list) or len(embedding) != EMBEDDING_DIMENSIONS:
+                raise RuntimeError("Embedding service returned an invalid embedding")
             vectors.append("[" + ",".join(map(str, embedding)) + "]")
     return vectors
 
@@ -158,7 +156,7 @@ def process_job(conn, job):
     records = text_records(document, source_type, source_id, job["filename"], conversation_id)
     if not records:
         raise RuntimeError("No searchable text was extracted from this attachment")
-    vectors = openrouter_embeddings([record["text"] for record in records])
+    vectors = local_embeddings([record["text"] for record in records])
     with conn.transaction():
         for record, vector in zip(records, vectors):
             conn.execute(
