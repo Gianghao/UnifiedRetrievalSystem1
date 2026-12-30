@@ -12,12 +12,16 @@ const redis = process.env.TEST_REDIS_URL;
 test('attachments require membership, persist, support ranges and expire', {skip: !database || !redis, timeout: 30000}, async () => {
   const schema='attachment_test_'+randomUUID().replace(/-/g,'');
   const admin=new Pool({connectionString:database});
+  // Another test file may create these at the same moment; losing that race is fine.
+  for(const extension of ['pgcrypto','vector'])await admin.query(`CREATE EXTENSION IF NOT EXISTS ${extension} SCHEMA public`).catch(()=>{});
   await admin.query(`CREATE SCHEMA ${schema}`);
   const pool=new Pool({connectionString:database,options:`-c search_path=${schema},public`});
   let child: ReturnType<typeof spawn> | undefined;
   try {
     await pool.query(await readFile('../../db/migrations/001_foundation.sql','utf8'));
     await pool.query(await readFile('../../db/migrations/002_attachments.sql','utf8'));
+    await pool.query(await readFile('../../db/migrations/003_retrieval.sql','utf8'));
+    await pool.query(await readFile('../../db/migrations/005_keyword_search.sql','utf8'));
     const users=await pool.query("INSERT INTO users(phone,display_name) VALUES ('+12025550121','A'),('+12025550122','B'),('+12025550123','C') RETURNING id");
     const [a,b,c]=users.rows.map(x=>x.id);
     const convo=(await pool.query("INSERT INTO conversations(pair_key) VALUES ('test') RETURNING id")).rows[0].id;
@@ -54,6 +58,9 @@ test('attachments require membership, persist, support ranges and expire', {skip
     assert.equal(media.items.length,1); assert.equal(media.items[0].filename,'photo.png');
     await pool.query("INSERT INTO messages(conversation_id,sender_id,client_id,body) SELECT $1,$2,gen_random_uuid(),'Visit https://example.com/' || n FROM generate_series(1,52) n",[convo,a]);
     await pool.query("INSERT INTO messages(conversation_id,sender_id,client_id,body,deleted_at) VALUES($1,$2,gen_random_uuid(),'https://deleted.example',now())",[convo,a]);
+    const send=()=>fetch(`${base}/api/conversations/${convo}/messages`,{method:'POST',headers:{origin:'http://localhost:3000',cookie:'session=token-a','content-type':'application/json'},body:JSON.stringify({client_id:clientB,body:'hello'})});
+    const clientB=randomUUID();
+    for(const response of [await send(),await send()]){assert.equal(response.status,201);assert.deepEqual(Object.keys(await response.json() as object).sort(),['body','client_id','conversation_id','deleted_at','edited_at','id','sender_id','sent_at']);}
     const first=await (await shared('links')).json() as {items:Array<{id:string}>;has_more:boolean};
     assert.equal(first.items.length,50); assert.equal(first.has_more,true);
     const second=await (await shared('links','token-b',first.items[49].id)).json() as {items:Array<{id:string}>;has_more:boolean};

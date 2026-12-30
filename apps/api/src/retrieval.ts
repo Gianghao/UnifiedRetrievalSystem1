@@ -1,3 +1,5 @@
+import type { Pool } from 'pg';
+
 export type RetrievedCandidate = {
   id: string;
   text: string;
@@ -168,4 +170,51 @@ export async function summarizeConversationHistory(question: string, messages: R
   const source = sources.get(result.source_id) || null;
   if (result.source_id && !source) throw new Error('OpenRouter cited a message outside the conversation history.');
   return { answer: result.answer.trim(), source };
+}
+
+export type RetrievedRow = {
+  id: string;
+  message_id: string;
+  content: string;
+  source_type: RetrievedCandidate['source']['source_type'];
+  source_file: string | null;
+  page: number | null;
+  start_seconds: number | null;
+  end_seconds: number | null;
+  sent_at: Date | string;
+};
+
+// BM25 (k1=1.2, b=0.75) over one conversation, matching any word of the question. The caller must check membership.
+// $3: a question typed without accents is compared with accent-free text. An accented one is not, so "khẩu" never finds "khấu".
+// shortcut: scores every message in the conversation (about 0.1-0.2 s for 10,000, 1-2 s for 100,000); move to a BM25 index such as pg_textsearch if chats get that long.
+const KEYWORD_SQL = `
+WITH docs AS MATERIALIZED (
+  SELECT 'message:'||m.id::text AS id,m.id AS message_id,m.body AS content,'message'::text AS source_type,NULL::text AS source_file,NULL::integer AS page,NULL::float8 AS start_seconds,NULL::float8 AS end_seconds,m.sent_at,m.keywords
+  FROM messages m LEFT JOIN attachments a ON a.message_id=m.id
+  WHERE m.conversation_id=$1 AND m.deleted_at IS NULL AND a.message_id IS NULL
+  UNION ALL
+  SELECT 'chunk:'||c.id::text,c.source_message_id,c.content,c.source_type,a.filename,c.page,c.start_seconds,c.end_seconds,m.sent_at,c.keywords
+  FROM retrieval_chunks c JOIN messages m ON m.id=c.source_message_id JOIN attachments a ON a.message_id=m.id
+  WHERE c.conversation_id=$1 AND m.deleted_at IS NULL AND a.content IS NOT NULL AND a.expires_at>now()
+), terms AS (
+  SELECT DISTINCT CASE WHEN $3 THEN fold_accents(lexeme) ELSE lexeme END AS term FROM unnest(to_tsvector('simple',keyword_text($2)))
+), words AS MATERIALIZED (
+  SELECT d.id,CASE WHEN $3 THEN fold_accents(u.lexeme) ELSE u.lexeme END AS term,cardinality(u.positions) AS tf FROM docs d,unnest(d.keywords) u
+), lengths AS (
+  SELECT id,sum(tf) AS dl FROM words GROUP BY id
+), corpus AS (
+  SELECT count(*) AS n,avg(dl) AS avgdl FROM lengths
+), matches AS (
+  SELECT id,term,sum(tf) AS tf FROM words JOIN terms USING(term) GROUP BY id,term
+), idf AS (
+  SELECT term,ln(1+(n-count(*)+0.5)/(count(*)+0.5)) AS idf FROM matches,corpus GROUP BY term,n
+), scores AS (
+  SELECT id,sum(idf*tf*2.2/(tf+1.2*(0.25+0.75*dl/avgdl))) AS score FROM matches JOIN idf USING(term) JOIN lengths USING(id),corpus GROUP BY id
+)
+SELECT d.id,d.message_id,d.content,d.source_type,d.source_file,d.page,d.start_seconds,d.end_seconds,d.sent_at
+FROM scores JOIN docs d USING(id) ORDER BY score DESC,d.sent_at DESC,d.id LIMIT 50`;
+
+export async function searchKeywords(pool: Pool, conversationId: string, question: string) {
+  const withoutAccents = !/[à-ỹ]/i.test(question.normalize('NFC'));
+  return (await pool.query<RetrievedRow>(KEYWORD_SQL, [conversationId, question, withoutAccents])).rows;
 }

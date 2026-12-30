@@ -6,7 +6,7 @@ This guide records the collaboration practices, service boundaries, and design w
 
 Unified Retrieval System is intended to be a private, conversation-centered messaging and knowledge retrieval application. People exchange messages and media in explicit one-to-one conversations, then ask questions grounded in content they are allowed to access. Answers should link back to the originating message, attachment, PDF page, or audio/video timestamp, and say when available evidence is insufficient.
 
-The current application provides messaging, shared-media browsing, automatic background PDF/audio/video extraction, and a conversation-scoped retrieval demo. The processor produces source-linked page text or transcript segments, embeds them, and indexes them for retrieval. The API embeds message text, fuses full-text and vector candidates with RRF, and returns a source-checked OpenRouter answer. OCR for scanned pages and a versioned retrieval evaluation remain planned work. The research goal is to compare retrieval quality and latency with reproducible evidence.
+The current application provides messaging, shared-media browsing, automatic background PDF/audio/video extraction, and a conversation-scoped retrieval demo. The processor produces source-linked page text or transcript segments, embeds them, and indexes them for retrieval. The API embeds message text, fuses BM25 keyword and vector candidates with RRF, and returns a source-checked OpenRouter answer. OCR for scanned pages and a versioned retrieval evaluation remain planned work. The research goal is to compare retrieval quality and latency with reproducible evidence.
 
 ## Collaboration and working rules
 
