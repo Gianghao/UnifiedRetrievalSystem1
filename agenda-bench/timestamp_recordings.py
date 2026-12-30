@@ -3,8 +3,11 @@
 lead: silence before the first sentence (s). gap: silence after each sentence (s). pause_after: longer silence after
 sentence i (s). noise: white noise level. rate: speaking rate given to the macOS `say` command.
 questions: (question, index of the sentence with the answer).
-TUNED was used to choose the split lengths. HELD_OUT was written after the code was fixed and before any scoring.
+TUNED was used to choose the split lengths. HELD_OUT was written after that code was fixed and before any scoring.
+RANDOM was added after the Zipformer code was fixed and before scoring it: known sentences with random silences, noise and speed.
 """
+import random
+
 TUNED = {
     "hop-nhom": dict(lead=6.0, gap=0.8, noise=0, rate=175, sentences=[
         "Chào mọi người, hôm nay nhóm mình họp nhanh về tiến độ dự án.",
@@ -216,4 +219,14 @@ HELD_OUT = {
         ("Kho thịt bao lâu thì mềm?", 5),
         ("Ăn kèm với gì ngon nhất?", 7),
     ]),
+}
+
+_rng = random.Random(20261230)
+_sentences = [s for r in (*TUNED.values(), *HELD_OUT.values()) for s in r["sentences"]]
+RANDOM = {
+    f"ngau-nhien-{i}": dict(
+        lead=round(_rng.uniform(0, 20), 1), gap=0, noise=_rng.choice([0, 0.002, 0.01, 0.03]), rate=_rng.randint(160, 215),
+        pause_after={j: round(_rng.choice([_rng.uniform(0.05, 1), _rng.uniform(1, 15)]), 2) for j in range(8)},
+        sentences=_rng.sample(_sentences, 8), questions=[])
+    for i in range(6)
 }

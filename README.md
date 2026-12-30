@@ -103,7 +103,7 @@ The five member-specific research briefs and their shared experimental rules are
 
 The [PDF page extraction experiment](tools/pdf-extraction/README.md) is a standalone local processing tool for Tài's workstream. The application uses it in its background processor to index page-numbered text and source metadata; it reports pages with no extractable text, which may need OCR.
 
-The [audio and video transcription experiment](tools/audio-transcription/README.md) produces timestamped ASR segments using a pinned multilingual Whisper small model on CPU. Pass `--video` to transcribe a video's first audio track and get JSON with timestamps relative to the original video. Both input types support fixed language codes, automatic language detection, and mixed-language decoding. The JSON records source IDs, language mode, processing settings, and review status.
+The app transcribes with [`transcribe_vietnamese.py`](tools/audio-transcription/transcribe_vietnamese.py). The separate [audio and video transcription experiment](tools/audio-transcription/README.md) produces timestamped ASR segments using a pinned multilingual Whisper small model on CPU. Pass `--video` to transcribe a video's first audio track and get JSON with timestamps relative to the original video. Both input types support fixed language codes, automatic language detection, and mixed-language decoding. The JSON records source IDs, language mode, processing settings, and review status.
 
 ### Ask questions about a conversation
 
@@ -136,7 +136,9 @@ Measurements are in [the keyword search report](agenda-bench/keyword-search-repo
 
 An audio or video citation opens at the start of the segment that supports the answer. Segment times come from word times, and speech longer than 8 seconds is cut into shorter segments, so playback starts close to the answer. Measurements are in [the timestamp report](agenda-bench/timestamp-report.md).
 
-Recordings processed before this change keep their old times. To process them again, rebuild the processor and run this once. It sends their text to OpenRouter for new embeddings, and they cannot be searched until the processor finishes:
+The processor transcribes with [Zipformer-30M-RNNT-6000h](https://huggingface.co/hynt/Zipformer-30M-RNNT-6000h) by hynt, in the [sherpa-onnx int8 version](https://huggingface.co/csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09). It only knows Vietnamese: speech in other languages becomes nonsense text. Its license is CC BY-NC-ND 4.0, so the app cannot be used commercially with this model.
+
+Recordings processed before this change keep their old text and times. To process them again, rebuild the processor and run this once. It sends their text to OpenRouter for new embeddings, and they cannot be searched until the processor finishes:
 
 ```powershell
 docker compose up -d --build processor
@@ -147,7 +149,7 @@ docker compose exec -T db psql -v ON_ERROR_STOP=1 -U app -d messaging -f /tmp/re
 ### How answer generation runs
 
 1. Upload a PDF, audio file, or video to a conversation as usual. No JSON import is needed.
-2. The API queues the attachment in PostgreSQL. The background `processor` extracts PDF page text or transcribes audio/video, embeds the extracted text, and stores source locations. Audio transcription uses the local Whisper small model on CPU; its first run downloads the model into `D:\DockerData\models`.
+2. The API queues the attachment in PostgreSQL. The background `processor` extracts PDF page text or transcribes audio/video, embeds the extracted text, and stores source locations. Audio transcription uses a local Vietnamese Zipformer model on CPU; its first run downloads the model (about 33 MB) into `D:\DockerData\models`.
 3. Type a question in the conversation's right-side assistant. It embeds unindexed message text, fuses keyword and vector candidates with RRF, and sends the question and top retrieved text excerpts as JSON to OpenRouter.
 4. The assistant returns an answer with one validated source. Click a message citation to jump to it, a PDF citation to open its page, or an audio/video citation to open at its timecode.
 

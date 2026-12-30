@@ -2,7 +2,21 @@
 
 This local experiment converts an audio or video recording into timestamped text
 with source IDs. It is a processing handoff for Tài, Quân, Thiện, and Xuân Ngân.
-Automatic processing after uploads remains planned application integration.
+The app processes uploads automatically with the transcriber below.
+
+## The app's transcriber
+
+The background processor does not use the Whisper command described below. It uses
+`transcribe_vietnamese.py`, which runs the Vietnamese Zipformer model through
+sherpa-onnx on CPU. Compared with Whisper small it makes fewer mistakes in Vietnamese
+and is faster, but it does not understand other languages.
+
+- Recordings longer than 30 seconds are cut at the quietest moment between 20 and 30
+  seconds, because the model reads a whole piece at once.
+- The model puts the first word at the start of a piece even when silence comes first,
+  so words are never placed before the sound starts.
+- Text is lowercased and has no punctuation. A new segment starts after a pause of more
+  than 1 second, and long segments are cut as described under "Read the result".
 
 ## Pilot configuration
 

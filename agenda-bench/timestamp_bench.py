@@ -1,9 +1,10 @@
-"""Does a citation of a recording jump to the right second? Before and after word times + splitting.
+"""Does a citation of a recording jump to the right second? The app before, Whisper with the fix, and Zipformer.
 
 Builds the recordings in timestamp_recordings.py with the macOS Vietnamese voice, so the start of every sentence is
-known. Transcribes them with the app's own code (tools/audio-transcription), old version from git and current one.
+known. Transcribes them with the app's own code (tools/audio-transcription), the first version from git.
 A jump is good when playback starts at most 5 s before the answer sentence and at most 1 s after it.
   1. right segment: jump to the segment that holds the answer sentence. Tests the timestamps alone.
+     every sentence: the same for all sentences, so it also covers the first words of a recording.
   2. searched: ask the question over all recordings plus 10,000 chat messages, with the app's keyword search.
 Needs macOS `say`, tools/audio-transcription/requirements.txt, and for 2. the bm25-bench container and psycopg.
 Run: python timestamp_bench.py WORK_DIR > timestamp_result.json   (tables go to stderr; WORK_DIR keeps audio and model)
@@ -14,13 +15,13 @@ from pathlib import Path
 
 import numpy as np
 
-from timestamp_recordings import HELD_OUT, TUNED
+from timestamp_recordings import HELD_OUT, RANDOM, TUNED
 
 ROOT = Path(__file__).resolve().parent.parent
-TRANSCRIBER = "tools/audio-transcription/transcribe_audio.py"
+TOOLS = ROOT / "tools/audio-transcription"
 OLD_COMMIT = "5a38642"      # main before this change
 RATE = 16000
-RECORDINGS = {**TUNED, **HELD_OUT}
+RECORDINGS = {**TUNED, **HELD_OUT, **RANDOM}
 EARLY, LATE = 5.0, 1.0
 
 
@@ -55,16 +56,22 @@ def build(name, folder):
 
 
 def transcribe(code, name, work):
-    """Segments from one version of the app's transcriber, with the worker's settings. Cached by code and audio."""
+    """Segments from one version of the transcriber, with the worker's settings. Cached by code and audio."""
     audio = work / f"{name}.wav"
-    cached = work / f"{hashlib.sha256(Path(code).read_bytes() + audio.read_bytes()).hexdigest()}.json"
+    zipformer = code.name == "transcribe_vietnamese.py"
+    source = code.read_bytes() + ((TOOLS / "transcribe_audio.py").read_bytes() if zipformer else b"")
+    cached = work / f"{hashlib.sha256(source + audio.read_bytes()).hexdigest()}.json"
     if cached.exists():
         return json.loads(cached.read_text())
+    sys.path.insert(0, str(TOOLS))
     spec = importlib.util.spec_from_file_location("transcriber", code)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     try:
-        document = module.transcribe_audio(audio, source_id=name, language="auto", cache_dir=work / "models")
+        if zipformer:
+            document = module.transcribe_vietnamese(audio, source_id=name, cache_dir=work / "models")
+        else:
+            document = module.transcribe_audio(audio, source_id=name, language="auto", cache_dir=work / "models")
         found = {"segments": [[s["start_seconds"], s["end_seconds"], s["text"]] for s in document["segments"]]}
     except ValueError as error:
         found = {"error": str(error), "segments": []}
@@ -145,19 +152,20 @@ def search(transcripts):
 def main(work):
     work.mkdir(parents=True, exist_ok=True)
     old = work / "old_transcriber.py"
-    old.write_text(subprocess.run(["git", "show", f"{OLD_COMMIT}:{TRANSCRIBER}"], cwd=ROOT, check=True, capture_output=True, text=True).stdout)
-    versions = {"before": old, "after": ROOT / TRANSCRIBER}
+    old.write_text(subprocess.run(["git", "show", f"{OLD_COMMIT}:tools/audio-transcription/transcribe_audio.py"], cwd=ROOT, check=True, capture_output=True, text=True).stdout)
+    versions = {"before": old, "Whisper + fix": TOOLS / "transcribe_audio.py", "Zipformer": TOOLS / "transcribe_vietnamese.py"}
     with ProcessPoolExecutor(4) as pool:    # 2 threads each, as in the app
         truth = dict(zip(RECORDINGS, pool.map(build, RECORDINGS, [work] * len(RECORDINGS))))
         jobs = {(v, n): pool.submit(transcribe, code, n, work) for v, code in versions.items() for n in RECORDINGS}
         transcripts = {v: {n: jobs[v, n].result() for n in RECORDINGS} for v in versions}
 
-    result = {"rule": f"good = starts at most {EARLY:g} s before and {LATE:g} s after the answer sentence", "right_segment": {}, "searched": {}, "text_found": {}}
-    groups = {"tuned": TUNED, "held_out": HELD_OUT, "all": RECORDINGS}
+    result = {"rule": f"good = starts at most {EARLY:g} s before and {LATE:g} s after the answer sentence", "right_segment": {}, "every_sentence": {}, "searched": {}, "text_found": {}}
+    groups = {"tuned": TUNED, "held_out": HELD_OUT, "random": RANDOM, "all": RECORDINGS}
     starts = {(n, i): truth[n]["sentences"][s]["start"] for n, r in RECORDINGS.items() for i, (_, s) in enumerate(r["questions"])}
 
     def add(section, label, waits):
-        result[section][label] = {g: summary([w for (n, _), w in waits.items() if n in names]) for g, names in groups.items()}
+        found = {g: [w for (n, _), w in waits.items() if n in names] for g, names in groups.items()}
+        result[section][label] = {g: summary(w) for g, w in found.items() if w}
 
     add("right_segment", "always 0:00", starts)
     for version, found in transcripts.items():
@@ -168,7 +176,13 @@ def main(work):
                 holders[name, i] = (name, hit[0]) if hit else "rejected recording"
                 waits[name, i] = round(starts[name, i] - hit[0], 2) if hit else None
         add("right_segment", version, waits)
-        for method, tops in search(found).items():
+        every = {}
+        for name in RECORDINGS:
+            for i, sentence in enumerate(truth[name]["sentences"]):
+                hit = holder(sentence["text"], found[name]["segments"])
+                every[name, i] = round(sentence["start"] - hit[0], 2) if hit else None
+        add("every_sentence", version, every)
+        for method, tops in search({n: t for n, t in found.items() if RECORDINGS[n]["questions"]}).items():
             def wait(key, place):
                 return round(starts[key] - place[1], 2) if place and place[0] == key[0] else None
             add("searched", f"{version}, {method}, first result", {k: wait(k, (t or [None])[0]) for k, t in tops.items()})
@@ -177,7 +191,7 @@ def main(work):
                 "first": sum(t[:1] == [holders[k]] for k, t in tops.items()), "top_10": sum(holders[k] in t for k, t in tops.items()), "n": len(tops)}
     result["truth"], result["transcripts"] = truth, transcripts
     print(json.dumps(result, ensure_ascii=False, indent=1))
-    for section in ("right_segment", "searched"):
+    for section in ("right_segment", "every_sentence", "searched"):
         print(f"\n{section}: good jumps", file=sys.stderr)
         for label, s in result[section].items():
             print(f"  {label:44}" + "".join(f"{g} {x['good']}/{x['n']}  " for g, x in s.items())
