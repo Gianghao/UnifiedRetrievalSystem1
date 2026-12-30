@@ -1,0 +1,3484 @@
+{
+ "rule": "good = starts at most 5 s before and 1 s after the answer sentence",
+ "right_segment": {
+  "always 0:00": {
+   "tuned": {
+    "good": 2,
+    "n": 24,
+    "no_jump": 0,
+    "median_off_s": 24.5,
+    "worst_off_s": 56.8
+   },
+   "held_out": {
+    "good": 1,
+    "n": 26,
+    "no_jump": 0,
+    "median_off_s": 21.6,
+    "worst_off_s": 73.2
+   },
+   "all": {
+    "good": 3,
+    "n": 50,
+    "no_jump": 0,
+    "median_off_s": 22.7,
+    "worst_off_s": 73.2
+   }
+  },
+  "before": {
+   "tuned": {
+    "good": 11,
+    "n": 24,
+    "no_jump": 4,
+    "median_off_s": 2.8,
+    "worst_off_s": 19.9
+   },
+   "held_out": {
+    "good": 8,
+    "n": 26,
+    "no_jump": 0,
+    "median_off_s": 12.5,
+    "worst_off_s": 26.1
+   },
+   "all": {
+    "good": 19,
+    "n": 50,
+    "no_jump": 4,
+    "median_off_s": 9.1,
+    "worst_off_s": 26.1
+   }
+  },
+  "Whisper + fix": {
+   "tuned": {
+    "good": 23,
+    "n": 24,
+    "no_jump": 0,
+    "median_off_s": 0.3,
+    "worst_off_s": 4.6
+   },
+   "held_out": {
+    "good": 26,
+    "n": 26,
+    "no_jump": 0,
+    "median_off_s": 0.2,
+    "worst_off_s": 3.9
+   },
+   "all": {
+    "good": 49,
+    "n": 50,
+    "no_jump": 0,
+    "median_off_s": 0.2,
+    "worst_off_s": 4.6
+   }
+  },
+  "Zipformer": {
+   "tuned": {
+    "good": 23,
+    "n": 24,
+    "no_jump": 0,
+    "median_off_s": 0.6,
+    "worst_off_s": 4.8
+   },
+   "held_out": {
+    "good": 26,
+    "n": 26,
+    "no_jump": 0,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.3
+   },
+   "all": {
+    "good": 49,
+    "n": 50,
+    "no_jump": 0,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.8
+   }
+  }
+ },
+ "every_sentence": {
+  "before": {
+   "tuned": {
+    "good": 27,
+    "n": 60,
+    "no_jump": 10,
+    "median_off_s": 4.0,
+    "worst_off_s": 23.9
+   },
+   "held_out": {
+    "good": 24,
+    "n": 62,
+    "no_jump": 0,
+    "median_off_s": 8.9,
+    "worst_off_s": 26.1
+   },
+   "random": {
+    "good": 20,
+    "n": 48,
+    "no_jump": 8,
+    "median_off_s": 5.0,
+    "worst_off_s": 18.1
+   },
+   "all": {
+    "good": 71,
+    "n": 170,
+    "no_jump": 18,
+    "median_off_s": 6.5,
+    "worst_off_s": 26.1
+   }
+  },
+  "Whisper + fix": {
+   "tuned": {
+    "good": 58,
+    "n": 60,
+    "no_jump": 0,
+    "median_off_s": 0.2,
+    "worst_off_s": 5.7
+   },
+   "held_out": {
+    "good": 62,
+    "n": 62,
+    "no_jump": 0,
+    "median_off_s": 0.2,
+    "worst_off_s": 4.3
+   },
+   "random": {
+    "good": 48,
+    "n": 48,
+    "no_jump": 0,
+    "median_off_s": 0.3,
+    "worst_off_s": 4.4
+   },
+   "all": {
+    "good": 168,
+    "n": 170,
+    "no_jump": 0,
+    "median_off_s": 0.3,
+    "worst_off_s": 5.7
+   }
+  },
+  "Zipformer": {
+   "tuned": {
+    "good": 59,
+    "n": 60,
+    "no_jump": 0,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.8
+   },
+   "held_out": {
+    "good": 61,
+    "n": 62,
+    "no_jump": 0,
+    "median_off_s": 0.1,
+    "worst_off_s": 5.0
+   },
+   "random": {
+    "good": 47,
+    "n": 48,
+    "no_jump": 0,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.1
+   },
+   "all": {
+    "good": 167,
+    "n": 170,
+    "no_jump": 0,
+    "median_off_s": 0.1,
+    "worst_off_s": 5.0
+   }
+  }
+ },
+ "searched": {
+  "before, app (brute force), first result": {
+   "tuned": {
+    "good": 9,
+    "n": 24,
+    "no_jump": 9,
+    "median_off_s": 1.0,
+    "worst_off_s": 19.9
+   },
+   "held_out": {
+    "good": 8,
+    "n": 26,
+    "no_jump": 7,
+    "median_off_s": 9.9,
+    "worst_off_s": 25.3
+   },
+   "all": {
+    "good": 17,
+    "n": 50,
+    "no_jump": 16,
+    "median_off_s": 5.7,
+    "worst_off_s": 25.3
+   }
+  },
+  "before, app (brute force), any of top 10": {
+   "tuned": {
+    "good": 10,
+    "n": 24,
+    "no_jump": 14,
+    "median_off_s": 0.6,
+    "worst_off_s": 4.7
+   },
+   "held_out": {
+    "good": 8,
+    "n": 26,
+    "no_jump": 18,
+    "median_off_s": 0.3,
+    "worst_off_s": 4.1
+   },
+   "all": {
+    "good": 18,
+    "n": 50,
+    "no_jump": 32,
+    "median_off_s": 0.4,
+    "worst_off_s": 4.7
+   }
+  },
+  "before, GIN + BM25, first result": {
+   "tuned": {
+    "good": 9,
+    "n": 24,
+    "no_jump": 9,
+    "median_off_s": 1.0,
+    "worst_off_s": 19.9
+   },
+   "held_out": {
+    "good": 8,
+    "n": 26,
+    "no_jump": 7,
+    "median_off_s": 9.9,
+    "worst_off_s": 25.3
+   },
+   "all": {
+    "good": 17,
+    "n": 50,
+    "no_jump": 16,
+    "median_off_s": 5.7,
+    "worst_off_s": 25.3
+   }
+  },
+  "before, GIN + BM25, any of top 10": {
+   "tuned": {
+    "good": 10,
+    "n": 24,
+    "no_jump": 14,
+    "median_off_s": 0.6,
+    "worst_off_s": 4.7
+   },
+   "held_out": {
+    "good": 8,
+    "n": 26,
+    "no_jump": 18,
+    "median_off_s": 0.3,
+    "worst_off_s": 4.1
+   },
+   "all": {
+    "good": 18,
+    "n": 50,
+    "no_jump": 32,
+    "median_off_s": 0.4,
+    "worst_off_s": 4.7
+   }
+  },
+  "before, pg_textsearch, first result": {
+   "tuned": {
+    "good": 9,
+    "n": 24,
+    "no_jump": 9,
+    "median_off_s": 1.0,
+    "worst_off_s": 19.9
+   },
+   "held_out": {
+    "good": 8,
+    "n": 26,
+    "no_jump": 6,
+    "median_off_s": 9.9,
+    "worst_off_s": 25.3
+   },
+   "all": {
+    "good": 17,
+    "n": 50,
+    "no_jump": 15,
+    "median_off_s": 6.7,
+    "worst_off_s": 25.3
+   }
+  },
+  "before, pg_textsearch, any of top 10": {
+   "tuned": {
+    "good": 10,
+    "n": 24,
+    "no_jump": 14,
+    "median_off_s": 0.6,
+    "worst_off_s": 4.7
+   },
+   "held_out": {
+    "good": 8,
+    "n": 26,
+    "no_jump": 18,
+    "median_off_s": 0.3,
+    "worst_off_s": 4.1
+   },
+   "all": {
+    "good": 18,
+    "n": 50,
+    "no_jump": 32,
+    "median_off_s": 0.4,
+    "worst_off_s": 4.7
+   }
+  },
+  "Whisper + fix, app (brute force), first result": {
+   "tuned": {
+    "good": 19,
+    "n": 24,
+    "no_jump": 5,
+    "median_off_s": 0.3,
+    "worst_off_s": 4.6
+   },
+   "held_out": {
+    "good": 22,
+    "n": 26,
+    "no_jump": 4,
+    "median_off_s": 0.2,
+    "worst_off_s": 3.9
+   },
+   "all": {
+    "good": 41,
+    "n": 50,
+    "no_jump": 9,
+    "median_off_s": 0.3,
+    "worst_off_s": 4.6
+   }
+  },
+  "Whisper + fix, app (brute force), any of top 10": {
+   "tuned": {
+    "good": 20,
+    "n": 24,
+    "no_jump": 4,
+    "median_off_s": 0.3,
+    "worst_off_s": 4.6
+   },
+   "held_out": {
+    "good": 26,
+    "n": 26,
+    "no_jump": 0,
+    "median_off_s": 0.2,
+    "worst_off_s": 3.9
+   },
+   "all": {
+    "good": 46,
+    "n": 50,
+    "no_jump": 4,
+    "median_off_s": 0.2,
+    "worst_off_s": 4.6
+   }
+  },
+  "Whisper + fix, GIN + BM25, first result": {
+   "tuned": {
+    "good": 19,
+    "n": 24,
+    "no_jump": 5,
+    "median_off_s": 0.3,
+    "worst_off_s": 4.6
+   },
+   "held_out": {
+    "good": 22,
+    "n": 26,
+    "no_jump": 4,
+    "median_off_s": 0.2,
+    "worst_off_s": 3.9
+   },
+   "all": {
+    "good": 41,
+    "n": 50,
+    "no_jump": 9,
+    "median_off_s": 0.3,
+    "worst_off_s": 4.6
+   }
+  },
+  "Whisper + fix, GIN + BM25, any of top 10": {
+   "tuned": {
+    "good": 20,
+    "n": 24,
+    "no_jump": 4,
+    "median_off_s": 0.3,
+    "worst_off_s": 4.6
+   },
+   "held_out": {
+    "good": 26,
+    "n": 26,
+    "no_jump": 0,
+    "median_off_s": 0.2,
+    "worst_off_s": 3.9
+   },
+   "all": {
+    "good": 46,
+    "n": 50,
+    "no_jump": 4,
+    "median_off_s": 0.2,
+    "worst_off_s": 4.6
+   }
+  },
+  "Whisper + fix, pg_textsearch, first result": {
+   "tuned": {
+    "good": 19,
+    "n": 24,
+    "no_jump": 5,
+    "median_off_s": 0.3,
+    "worst_off_s": 4.6
+   },
+   "held_out": {
+    "good": 23,
+    "n": 26,
+    "no_jump": 3,
+    "median_off_s": 0.2,
+    "worst_off_s": 3.9
+   },
+   "all": {
+    "good": 42,
+    "n": 50,
+    "no_jump": 8,
+    "median_off_s": 0.2,
+    "worst_off_s": 4.6
+   }
+  },
+  "Whisper + fix, pg_textsearch, any of top 10": {
+   "tuned": {
+    "good": 20,
+    "n": 24,
+    "no_jump": 4,
+    "median_off_s": 0.3,
+    "worst_off_s": 4.6
+   },
+   "held_out": {
+    "good": 26,
+    "n": 26,
+    "no_jump": 0,
+    "median_off_s": 0.2,
+    "worst_off_s": 3.9
+   },
+   "all": {
+    "good": 46,
+    "n": 50,
+    "no_jump": 4,
+    "median_off_s": 0.2,
+    "worst_off_s": 4.6
+   }
+  },
+  "Zipformer, app (brute force), first result": {
+   "tuned": {
+    "good": 19,
+    "n": 24,
+    "no_jump": 3,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.8
+   },
+   "held_out": {
+    "good": 24,
+    "n": 26,
+    "no_jump": 2,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.3
+   },
+   "all": {
+    "good": 43,
+    "n": 50,
+    "no_jump": 5,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.8
+   }
+  },
+  "Zipformer, app (brute force), any of top 10": {
+   "tuned": {
+    "good": 20,
+    "n": 24,
+    "no_jump": 4,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.8
+   },
+   "held_out": {
+    "good": 26,
+    "n": 26,
+    "no_jump": 0,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.3
+   },
+   "all": {
+    "good": 46,
+    "n": 50,
+    "no_jump": 4,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.8
+   }
+  },
+  "Zipformer, GIN + BM25, first result": {
+   "tuned": {
+    "good": 19,
+    "n": 24,
+    "no_jump": 3,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.8
+   },
+   "held_out": {
+    "good": 24,
+    "n": 26,
+    "no_jump": 2,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.3
+   },
+   "all": {
+    "good": 43,
+    "n": 50,
+    "no_jump": 5,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.8
+   }
+  },
+  "Zipformer, GIN + BM25, any of top 10": {
+   "tuned": {
+    "good": 20,
+    "n": 24,
+    "no_jump": 4,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.8
+   },
+   "held_out": {
+    "good": 26,
+    "n": 26,
+    "no_jump": 0,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.3
+   },
+   "all": {
+    "good": 46,
+    "n": 50,
+    "no_jump": 4,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.8
+   }
+  },
+  "Zipformer, pg_textsearch, first result": {
+   "tuned": {
+    "good": 19,
+    "n": 24,
+    "no_jump": 3,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.8
+   },
+   "held_out": {
+    "good": 24,
+    "n": 26,
+    "no_jump": 2,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.3
+   },
+   "all": {
+    "good": 43,
+    "n": 50,
+    "no_jump": 5,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.8
+   }
+  },
+  "Zipformer, pg_textsearch, any of top 10": {
+   "tuned": {
+    "good": 20,
+    "n": 24,
+    "no_jump": 4,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.8
+   },
+   "held_out": {
+    "good": 26,
+    "n": 26,
+    "no_jump": 0,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.3
+   },
+   "all": {
+    "good": 46,
+    "n": 50,
+    "no_jump": 4,
+    "median_off_s": 0.1,
+    "worst_off_s": 4.8
+   }
+  }
+ },
+ "text_found": {
+  "before, app (brute force)": {
+   "first": 34,
+   "top_10": 37,
+   "n": 50
+  },
+  "before, GIN + BM25": {
+   "first": 34,
+   "top_10": 37,
+   "n": 50
+  },
+  "before, pg_textsearch": {
+   "first": 35,
+   "top_10": 38,
+   "n": 50
+  },
+  "Whisper + fix, app (brute force)": {
+   "first": 41,
+   "top_10": 45,
+   "n": 50
+  },
+  "Whisper + fix, GIN + BM25": {
+   "first": 41,
+   "top_10": 45,
+   "n": 50
+  },
+  "Whisper + fix, pg_textsearch": {
+   "first": 42,
+   "top_10": 45,
+   "n": 50
+  },
+  "Zipformer, app (brute force)": {
+   "first": 44,
+   "top_10": 47,
+   "n": 50
+  },
+  "Zipformer, GIN + BM25": {
+   "first": 44,
+   "top_10": 47,
+   "n": 50
+  },
+  "Zipformer, pg_textsearch": {
+   "first": 44,
+   "top_10": 47,
+   "n": 50
+  }
+ },
+ "truth": {
+  "hop-nhom": {
+   "duration": 50.04,
+   "sentences": [
+    {
+     "start": 6.0,
+     "end": 10.38,
+     "text": "Chào mọi người, hôm nay nhóm mình họp nhanh về tiến độ dự án."
+    },
+    {
+     "start": 11.18,
+     "end": 15.49,
+     "text": "Phần giao diện đã xong, bạn Hương sẽ gửi bản thiết kế cuối cùng."
+    },
+    {
+     "start": 16.29,
+     "end": 20.89,
+     "text": "Phần cơ sở dữ liệu thì anh Dũng phụ trách, hiện còn thiếu hai bảng."
+    },
+    {
+     "start": 21.69,
+     "end": 25.64,
+     "text": "Về ngân sách, chúng ta còn mười hai triệu đồng cho tháng này."
+    },
+    {
+     "start": 26.44,
+     "end": 29.32,
+     "text": "Tiền thuê máy chủ mỗi tháng là ba triệu đồng."
+    },
+    {
+     "start": 30.12,
+     "end": 33.44,
+     "text": "Khách hàng muốn xem bản thử nghiệm vào sáng thứ sáu."
+    },
+    {
+     "start": 34.24,
+     "end": 37.38,
+     "text": "Buổi thuyết trình sẽ diễn ra ở phòng họp tầng bảy."
+    },
+    {
+     "start": 38.18,
+     "end": 41.46,
+     "text": "Bạn Lan sẽ chuẩn bị tài liệu in cho khách hàng."
+    },
+    {
+     "start": 42.26,
+     "end": 45.4,
+     "text": "Nếu có lỗi nghiêm trọng thì gọi ngay cho anh Dũng."
+    },
+    {
+     "start": 46.2,
+     "end": 49.24,
+     "text": "Cảm ơn mọi người, cuộc họp kết thúc ở đây."
+    }
+   ]
+  },
+  "tin-nhan-thoai": {
+   "duration": 30.05,
+   "sentences": [
+    {
+     "start": 0.2,
+     "end": 3.15,
+     "text": "Alo em ơi, chị vừa ra khỏi nhà rồi nhé."
+    },
+    {
+     "start": 3.27,
+     "end": 5.59,
+     "text": "Chị để chìa khóa dưới chậu cây trước cửa."
+    },
+    {
+     "start": 5.71,
+     "end": 9.01,
+     "text": "Trong tủ lạnh có nồi canh chua, em hâm lại rồi ăn."
+    },
+    {
+     "start": 9.13,
+     "end": 11.43,
+     "text": "Nhớ cho con mèo ăn lúc sáu giờ chiều."
+    },
+    {
+     "start": 11.55,
+     "end": 14.99,
+     "text": "Chiều nay có người đến sửa máy giặt, em mở cửa giúp chị."
+    },
+    {
+     "start": 15.11,
+     "end": 18.03,
+     "text": "Tiền sửa máy giặt chị để trong ngăn kéo bàn làm việc."
+    },
+    {
+     "start": 18.15,
+     "end": 21.37,
+     "text": "Mẹ gọi điện bảo cuối tuần này cả nhà về quê ăn giỗ."
+    },
+    {
+     "start": 21.49,
+     "end": 24.44,
+     "text": "Em mua giúp chị hai ký cam sành ở chợ đầu ngõ."
+    },
+    {
+     "start": 24.56,
+     "end": 27.59,
+     "text": "Tối nay chị về muộn, khoảng mười giờ mới tới nhà."
+    },
+    {
+     "start": 27.71,
+     "end": 29.93,
+     "text": "Có gì gấp thì nhắn tin cho chị nhé."
+    }
+   ]
+  },
+  "phong-van": {
+   "duration": 65.66,
+   "sentences": [
+    {
+     "start": 1.0,
+     "end": 6.42,
+     "text": "Xin chào quý vị, hôm nay chúng ta trò chuyện với một người trồng cà phê ở Đắk Lắk."
+    },
+    {
+     "start": 7.62,
+     "end": 11.8,
+     "text": "Gia đình tôi trồng cà phê từ năm một nghìn chín trăm tám mươi lăm."
+    },
+    {
+     "start": 13.0,
+     "end": 15.89,
+     "text": "Vườn cà phê hiện nay rộng khoảng năm héc ta."
+    },
+    {
+     "start": 17.09,
+     "end": 19.79,
+     "text": "Mùa thu hoạch thường bắt đầu vào tháng mười một."
+    },
+    {
+     "start": 20.99,
+     "end": 23.82,
+     "text": "Chúng ta tạm nghỉ một chút rồi quay lại ngay."
+    },
+    {
+     "start": 41.82,
+     "end": 46.02,
+     "text": "Khó khăn lớn nhất của gia đình tôi là thiếu nước tưới vào mùa khô."
+    },
+    {
+     "start": 47.22,
+     "end": 50.53,
+     "text": "Năm ngoái giá cà phê tăng gấp đôi so với năm trước."
+    },
+    {
+     "start": 51.73,
+     "end": 55.6,
+     "text": "Chúng tôi bán phần lớn cà phê cho một công ty ở Buôn Ma Thuột."
+    },
+    {
+     "start": 56.8,
+     "end": 60.29,
+     "text": "Con gái tôi đang học ngành nông nghiệp để tiếp nối công việc."
+    },
+    {
+     "start": 61.49,
+     "end": 64.46,
+     "text": "Xin cảm ơn bác đã chia sẻ với chương trình."
+    }
+   ]
+  },
+  "bai-giang": {
+   "duration": 32.03,
+   "sentences": [
+    {
+     "start": 0.5,
+     "end": 3.29,
+     "text": "Hôm nay lớp mình học về vòng tuần hoàn của nước."
+    },
+    {
+     "start": 3.34,
+     "end": 6.66,
+     "text": "Nước ở biển và sông hồ bốc hơi nhờ nhiệt của mặt trời."
+    },
+    {
+     "start": 6.71,
+     "end": 10.15,
+     "text": "Hơi nước bay lên cao, gặp lạnh rồi ngưng tụ thành mây."
+    },
+    {
+     "start": 10.2,
+     "end": 13.47,
+     "text": "Khi các giọt nước đủ nặng thì chúng rơi xuống thành mưa."
+    },
+    {
+     "start": 13.52,
+     "end": 16.7,
+     "text": "Một phần nước mưa thấm xuống đất và trở thành nước ngầm."
+    },
+    {
+     "start": 16.75,
+     "end": 19.39,
+     "text": "Phần còn lại chảy ra sông rồi đổ về biển."
+    },
+    {
+     "start": 19.44,
+     "end": 22.76,
+     "text": "Khoảng chín mươi bảy phần trăm nước trên trái đất là nước mặn."
+    },
+    {
+     "start": 22.81,
+     "end": 26.05,
+     "text": "Bài tập về nhà là vẽ sơ đồ vòng tuần hoàn của nước."
+    },
+    {
+     "start": 26.1,
+     "end": 28.8,
+     "text": "Các em nộp bài tập vào thứ tư tuần sau."
+    },
+    {
+     "start": 28.85,
+     "end": 31.98,
+     "text": "Bài kiểm tra giữa kỳ sẽ có mười câu hỏi trắc nghiệm."
+    }
+   ]
+  },
+  "kho-hang": {
+   "duration": 38.13,
+   "sentences": [
+    {
+     "start": 2.0,
+     "end": 4.08,
+     "text": "Báo cáo kho hàng ngày hôm nay."
+    },
+    {
+     "start": 4.68,
+     "end": 7.36,
+     "text": "Sáng nay kho nhận về hai mươi thùng sữa."
+    },
+    {
+     "start": 7.96,
+     "end": 11.47,
+     "text": "Xe tải chở nước ngọt đến trễ một tiếng vì kẹt xe."
+    },
+    {
+     "start": 12.07,
+     "end": 15.8,
+     "text": "Có ba thùng trứng bị vỡ, đã chụp ảnh gửi nhà cung cấp."
+    },
+    {
+     "start": 16.4,
+     "end": 20.12,
+     "text": "Kệ số bốn bị lung lay, cần thợ sửa trong hôm nay."
+    },
+    {
+     "start": 20.72,
+     "end": 23.94,
+     "text": "Hàng đông lạnh phải giữ ở nhiệt độ âm mười tám độ."
+    },
+    {
+     "start": 24.54,
+     "end": 26.39,
+     "text": "Anh Tuấn giữ chìa khóa kho lạnh."
+    },
+    {
+     "start": 26.99,
+     "end": 30.02,
+     "text": "Ngày mai sẽ kiểm kê toàn bộ khu vực bánh kẹo."
+    },
+    {
+     "start": 30.62,
+     "end": 34.54,
+     "text": "Đơn hàng của siêu thị Hoa Mai cần giao trước chín giờ sáng."
+    },
+    {
+     "start": 35.14,
+     "end": 37.53,
+     "text": "Hết báo cáo, cảm ơn anh chị."
+    }
+   ]
+  },
+  "du-lich": {
+   "duration": 47.82,
+   "sentences": [
+    {
+     "start": 12.0,
+     "end": 15.52,
+     "text": "Mình tóm tắt lịch trình đi Đà Lạt cho cả nhóm nghe nhé."
+    },
+    {
+     "start": 15.92,
+     "end": 19.45,
+     "text": "Xe khởi hành lúc năm giờ sáng ở công viên Lê Văn Tám."
+    },
+    {
+     "start": 19.85,
+     "end": 23.54,
+     "text": "Khách sạn nằm trên đường Trần Phú, gần nhà thờ con gà."
+    },
+    {
+     "start": 23.94,
+     "end": 27.3,
+     "text": "Ngày đầu tiên cả nhóm đi hồ Tuyền Lâm và chèo thuyền."
+    },
+    {
+     "start": 27.7,
+     "end": 31.21,
+     "text": "Ngày thứ hai thì đi đồi chè Cầu Đất để ngắm bình minh."
+    },
+    {
+     "start": 31.61,
+     "end": 34.34,
+     "text": "Buổi tối ngày thứ hai ăn lẩu gà lá é."
+    },
+    {
+     "start": 34.74,
+     "end": 37.5,
+     "text": "Mỗi người đóng trước một triệu rưỡi cho bạn Khoa."
+    },
+    {
+     "start": 37.9,
+     "end": 41.23,
+     "text": "Nhớ mang áo khoác vì ban đêm chỉ khoảng mười hai độ."
+    },
+    {
+     "start": 41.63,
+     "end": 44.67,
+     "text": "Ngày cuối cùng mua dâu tây ở chợ đêm làm quà."
+    },
+    {
+     "start": 45.07,
+     "end": 47.42,
+     "text": "Ai không đi được thì báo trước thứ năm."
+    }
+   ]
+  },
+  "hoi-tro": {
+   "duration": 33.17,
+   "sentences": [
+    {
+     "start": 8.0,
+     "end": 11.33,
+     "text": "Cô chủ nhà nhắn mọi người trong khu trọ mấy việc sau đây."
+    },
+    {
+     "start": 11.83,
+     "end": 14.4,
+     "text": "Tiền điện tháng này tính bốn nghìn đồng một số."
+    },
+    {
+     "start": 14.9,
+     "end": 16.97,
+     "text": "Tiền nước mỗi phòng đóng một trăm nghìn."
+    },
+    {
+     "start": 17.47,
+     "end": 19.78,
+     "text": "Cổng chính sẽ khóa lúc mười một giờ đêm."
+    },
+    {
+     "start": 20.28,
+     "end": 23.25,
+     "text": "Xe máy để ở sân sau, đừng để trước cổng."
+    },
+    {
+     "start": 23.75,
+     "end": 26.56,
+     "text": "Thứ bảy này thợ đến thông cống ở phòng số ba."
+    },
+    {
+     "start": 27.06,
+     "end": 29.45,
+     "text": "Ai nuôi chó thì phải xích lại ban ngày."
+    },
+    {
+     "start": 29.95,
+     "end": 32.67,
+     "text": "Mật khẩu mạng mới dán ở cửa phòng bếp chung."
+    }
+   ]
+  },
+  "noi-lien-tuc": {
+   "duration": 31.09,
+   "sentences": [
+    {
+     "start": 0.3,
+     "end": 4.12,
+     "text": "Hôm nay mình kể cho các bạn nghe về chuyến leo núi Bà Đen tuần trước."
+    },
+    {
+     "start": 4.15,
+     "end": 7.21,
+     "text": "Tụi mình đi sáu người và bắt đầu leo từ bốn giờ sáng."
+    },
+    {
+     "start": 7.24,
+     "end": 9.96,
+     "text": "Đường lên khá trơn vì đêm hôm trước có mưa lớn."
+    },
+    {
+     "start": 9.99,
+     "end": 13.09,
+     "text": "Bạn Phúc bị trật chân ở lưng chừng núi nên phải quay lại."
+    },
+    {
+     "start": 13.12,
+     "end": 16.33,
+     "text": "Lên tới đỉnh thì trời vừa sáng và mây phủ kín bên dưới."
+    },
+    {
+     "start": 16.36,
+     "end": 19.2,
+     "text": "Tụi mình ăn bánh mì với chả lụa ngay trên đỉnh núi."
+    },
+    {
+     "start": 19.23,
+     "end": 22.57,
+     "text": "Lúc xuống thì đi cáp treo hết hai trăm năm mươi nghìn một người."
+    },
+    {
+     "start": 22.6,
+     "end": 25.25,
+     "text": "Tổng cộng cả chuyến đi mất khoảng chín tiếng đồng hồ."
+    },
+    {
+     "start": 25.28,
+     "end": 28.13,
+     "text": "Lần sau tụi mình định đi núi Chứa Chan ở Đồng Nai."
+    },
+    {
+     "start": 28.16,
+     "end": 31.06,
+     "text": "Bạn nào muốn đi chung thì đăng ký với chị Mai nhé."
+    }
+   ]
+  },
+  "nhieu-khoang-lang": {
+   "duration": 69.59,
+   "sentences": [
+    {
+     "start": 3.0,
+     "end": 5.87,
+     "text": "Bác sĩ dặn lại cách uống thuốc cho bà ngoại."
+    },
+    {
+     "start": 6.87,
+     "end": 9.55,
+     "text": "Thuốc huyết áp uống một viên vào buổi sáng."
+    },
+    {
+     "start": 23.55,
+     "end": 26.29,
+     "text": "Thuốc dạ dày uống trước bữa ăn ba mươi phút."
+    },
+    {
+     "start": 27.29,
+     "end": 30.22,
+     "text": "Không được uống chung thuốc với sữa hoặc nước bưởi."
+    },
+    {
+     "start": 31.22,
+     "end": 34.49,
+     "text": "Nếu bị chóng mặt thì ngồi nghỉ và đo huyết áp lại."
+    },
+    {
+     "start": 56.49,
+     "end": 59.15,
+     "text": "Lịch tái khám là ngày mười lăm tháng sau."
+    },
+    {
+     "start": 60.15,
+     "end": 64.52,
+     "text": "Khi đi khám nhớ mang theo sổ bảo hiểm và kết quả xét nghiệm cũ."
+    },
+    {
+     "start": 65.52,
+     "end": 68.59,
+     "text": "Phòng khám nằm ở lầu hai, bên cạnh nhà thuốc."
+    }
+   ]
+  },
+  "podcast-dai": {
+   "duration": 79.45,
+   "sentences": [
+    {
+     "start": 4.0,
+     "end": 7.4,
+     "text": "Chào các bạn đã quay lại với chương trình kể chuyện nghề."
+    },
+    {
+     "start": 7.65,
+     "end": 12.28,
+     "text": "Khách mời hôm nay là anh Sơn, thợ sửa đồng hồ ở phố cổ Hà Nội."
+    },
+    {
+     "start": 12.53,
+     "end": 15.47,
+     "text": "Anh học nghề từ ông nội khi mới mười bốn tuổi."
+    },
+    {
+     "start": 15.72,
+     "end": 19.32,
+     "text": "Chiếc đồng hồ đầu tiên anh sửa là của một thầy giáo già."
+    },
+    {
+     "start": 19.57,
+     "end": 22.59,
+     "text": "Mỗi ngày anh nhận khoảng năm chiếc đồng hồ để sửa."
+    },
+    {
+     "start": 22.84,
+     "end": 26.19,
+     "text": "Loại khó sửa nhất là đồng hồ quả quýt của Thụy Sĩ."
+    },
+    {
+     "start": 26.44,
+     "end": 29.56,
+     "text": "Có chiếc anh phải mất ba tháng mới tìm được linh kiện."
+    },
+    {
+     "start": 29.81,
+     "end": 33.36,
+     "text": "Vợ anh lo sổ sách và tiếp khách ở phía trước cửa hàng."
+    },
+    {
+     "start": 33.61,
+     "end": 36.78,
+     "text": "Trong đợt dịch, cửa hàng phải đóng cửa gần nửa năm."
+    },
+    {
+     "start": 37.03,
+     "end": 40.6,
+     "text": "Thời gian đó anh quay video dạy sửa đồng hồ trên mạng."
+    },
+    {
+     "start": 40.85,
+     "end": 43.78,
+     "text": "Kênh của anh hiện có tám mươi nghìn người theo dõi."
+    },
+    {
+     "start": 44.03,
+     "end": 46.51,
+     "text": "Sau đây là phần hỏi đáp với khán giả."
+    },
+    {
+     "start": 53.51,
+     "end": 56.71,
+     "text": "Bạn Trang hỏi làm sao để đồng hồ không bị vào nước."
+    },
+    {
+     "start": 56.96,
+     "end": 60.49,
+     "text": "Anh Sơn khuyên nên thay gioăng cao su mỗi hai năm một lần."
+    },
+    {
+     "start": 60.74,
+     "end": 63.19,
+     "text": "Bạn Minh hỏi học nghề này mất bao lâu."
+    },
+    {
+     "start": 63.44,
+     "end": 66.79,
+     "text": "Anh trả lời là cần ít nhất ba năm mới làm được việc."
+    },
+    {
+     "start": 67.04,
+     "end": 70.5,
+     "text": "Anh sẽ mở lớp dạy miễn phí vào mùa hè năm sau."
+    },
+    {
+     "start": 70.75,
+     "end": 72.94,
+     "text": "Lớp học chỉ nhận mười hai học viên."
+    },
+    {
+     "start": 73.19,
+     "end": 76.08,
+     "text": "Địa chỉ cửa hàng là số chín phố Hàng Bồ."
+    },
+    {
+     "start": 76.33,
+     "end": 79.2,
+     "text": "Cảm ơn các bạn đã lắng nghe và hẹn gặp lại."
+    }
+   ]
+  },
+  "ngoai-duong": {
+   "duration": 28.4,
+   "sentences": [
+    {
+     "start": 1.5,
+     "end": 5.22,
+     "text": "Em đang đứng ngoài đường nên hơi ồn, chị nghe rõ không?"
+    },
+    {
+     "start": 5.57,
+     "end": 8.41,
+     "text": "Em mới xem căn hộ ở quận Bình Thạnh xong."
+    },
+    {
+     "start": 8.76,
+     "end": 11.77,
+     "text": "Căn này có hai phòng ngủ và một ban công nhỏ."
+    },
+    {
+     "start": 12.12,
+     "end": 16.05,
+     "text": "Giá thuê là chín triệu một tháng, chưa tính phí quản lý."
+    },
+    {
+     "start": 16.4,
+     "end": 19.21,
+     "text": "Chủ nhà yêu cầu đặt cọc hai tháng tiền nhà."
+    },
+    {
+     "start": 19.56,
+     "end": 22.17,
+     "text": "Điểm trừ là không có chỗ đậu xe hơi."
+    },
+    {
+     "start": 22.52,
+     "end": 24.93,
+     "text": "Trạm xe buýt cách nhà khoảng ba trăm mét."
+    },
+    {
+     "start": 25.28,
+     "end": 28.05,
+     "text": "Chiều mai em xem thêm một căn ở Phú Nhuận."
+    }
+   ]
+  },
+  "nau-an": {
+   "duration": 32.12,
+   "sentences": [
+    {
+     "start": 0.0,
+     "end": 3.22,
+     "text": "Hôm nay mẹ chỉ con nấu món thịt kho trứng."
+    },
+    {
+     "start": 4.12,
+     "end": 8.22,
+     "text": "Thịt ba chỉ cắt miếng vuông, ướp với nước mắm và tỏi."
+    },
+    {
+     "start": 9.12,
+     "end": 11.94,
+     "text": "Trứng vịt luộc chín rồi bóc vỏ để riêng."
+    },
+    {
+     "start": 12.84,
+     "end": 16.26,
+     "text": "Thắng nước màu bằng hai muỗng đường, để lửa nhỏ."
+    },
+    {
+     "start": 17.16,
+     "end": 19.73,
+     "text": "Đổ nước dừa tươi vào cho ngập mặt thịt."
+    },
+    {
+     "start": 20.63,
+     "end": 23.41,
+     "text": "Kho khoảng một tiếng rưỡi thì thịt mềm."
+    },
+    {
+     "start": 24.31,
+     "end": 27.14,
+     "text": "Cho trứng vào lúc còn ba mươi phút cuối."
+    },
+    {
+     "start": 28.04,
+     "end": 31.22,
+     "text": "Ăn kèm với dưa giá và cơm trắng là ngon nhất."
+    }
+   ]
+  },
+  "ngau-nhien-0": {
+   "duration": 99.28,
+   "sentences": [
+    {
+     "start": 14.7,
+     "end": 17.29,
+     "text": "Các em nộp bài tập vào thứ tư tuần sau."
+    },
+    {
+     "start": 29.18,
+     "end": 31.26,
+     "text": "Đổ nước dừa tươi vào cho ngập mặt thịt."
+    },
+    {
+     "start": 31.83,
+     "end": 33.97,
+     "text": "Hết báo cáo, cảm ơn anh chị."
+    },
+    {
+     "start": 45.99,
+     "end": 48.29,
+     "text": "Nhớ cho con mèo ăn lúc sáu giờ chiều."
+    },
+    {
+     "start": 63.27,
+     "end": 65.97,
+     "text": "Thứ bảy này thợ đến thông cống ở phòng số ba."
+    },
+    {
+     "start": 76.97,
+     "end": 80.15,
+     "text": "Khoảng chín mươi bảy phần trăm nước trên trái đất là nước mặn."
+    },
+    {
+     "start": 90.56,
+     "end": 93.43,
+     "text": "Hàng đông lạnh phải giữ ở nhiệt độ âm mười tám độ."
+    },
+    {
+     "start": 93.81,
+     "end": 96.83,
+     "text": "Lần sau tụi mình định đi núi Chứa Chan ở Đồng Nai."
+    }
+   ]
+  },
+  "ngau-nhien-1": {
+   "duration": 72.35,
+   "sentences": [
+    {
+     "start": 1.6,
+     "end": 4.53,
+     "text": "Mật khẩu mạng mới dán ở cửa phòng bếp chung."
+    },
+    {
+     "start": 4.65,
+     "end": 7.77,
+     "text": "Thắng nước màu bằng hai muỗng đường, để lửa nhỏ."
+    },
+    {
+     "start": 15.36,
+     "end": 17.43,
+     "text": "Báo cáo kho hàng ngày hôm nay."
+    },
+    {
+     "start": 20.31,
+     "end": 23.34,
+     "text": "Ngày mai sẽ kiểm kê toàn bộ khu vực bánh kẹo."
+    },
+    {
+     "start": 33.39,
+     "end": 36.07,
+     "text": "Thuốc huyết áp uống một viên vào buổi sáng."
+    },
+    {
+     "start": 36.54,
+     "end": 40.12,
+     "text": "Anh sẽ mở lớp dạy miễn phí vào mùa hè năm sau."
+    },
+    {
+     "start": 41.22,
+     "end": 44.6,
+     "text": "Bài kiểm tra giữa kỳ sẽ có mười câu hỏi trắc nghiệm."
+    },
+    {
+     "start": 58.82,
+     "end": 62.65,
+     "text": "Khách sạn nằm trên đường Trần Phú, gần nhà thờ con gà."
+    }
+   ]
+  },
+  "ngau-nhien-2": {
+   "duration": 60.17,
+   "sentences": [
+    {
+     "start": 15.4,
+     "end": 18.96,
+     "text": "Khó khăn lớn nhất của gia đình tôi là thiếu nước tưới vào mùa khô."
+    },
+    {
+     "start": 19.5,
+     "end": 21.68,
+     "text": "Nhớ cho con mèo ăn lúc sáu giờ chiều."
+    },
+    {
+     "start": 26.12,
+     "end": 28.29,
+     "text": "Trứng vịt luộc chín rồi bóc vỏ để riêng."
+    },
+    {
+     "start": 28.58,
+     "end": 30.98,
+     "text": "Chúng ta tạm nghỉ một chút rồi quay lại ngay."
+    },
+    {
+     "start": 31.56,
+     "end": 36.14,
+     "text": "Xin chào quý vị, hôm nay chúng ta trò chuyện với một người trồng cà phê ở Đắk Lắk."
+    },
+    {
+     "start": 44.75,
+     "end": 47.79,
+     "text": "Cô chủ nhà nhắn mọi người trong khu trọ mấy việc sau đây."
+    },
+    {
+     "start": 53.38,
+     "end": 56.92,
+     "text": "Gia đình tôi trồng cà phê từ năm một nghìn chín trăm tám mươi lăm."
+    },
+    {
+     "start": 57.46,
+     "end": 60.04,
+     "text": "Anh học nghề từ ông nội khi mới mười bốn tuổi."
+    }
+   ]
+  },
+  "ngau-nhien-3": {
+   "duration": 83.02,
+   "sentences": [
+    {
+     "start": 18.1,
+     "end": 20.91,
+     "text": "Ngày mai sẽ kiểm kê toàn bộ khu vực bánh kẹo."
+    },
+    {
+     "start": 28.62,
+     "end": 30.55,
+     "text": "Báo cáo kho hàng ngày hôm nay."
+    },
+    {
+     "start": 38.42,
+     "end": 41.68,
+     "text": "Xe tải chở nước ngọt đến trễ một tiếng vì kẹt xe."
+    },
+    {
+     "start": 54.24,
+     "end": 57.88,
+     "text": "Đơn hàng của siêu thị Hoa Mai cần giao trước chín giờ sáng."
+    },
+    {
+     "start": 58.19,
+     "end": 61.3,
+     "text": "Tụi mình ăn bánh mì với chả lụa ngay trên đỉnh núi."
+    },
+    {
+     "start": 63.25,
+     "end": 66.69,
+     "text": "Trong tủ lạnh có nồi canh chua, em hâm lại rồi ăn."
+    },
+    {
+     "start": 66.88,
+     "end": 69.19,
+     "text": "Có gì gấp thì nhắn tin cho chị nhé."
+    },
+    {
+     "start": 79.42,
+     "end": 82.17,
+     "text": "Cảm ơn các bạn đã lắng nghe và hẹn gặp lại."
+    }
+   ]
+  },
+  "ngau-nhien-4": {
+   "duration": 66.07,
+   "sentences": [
+    {
+     "start": 4.7,
+     "end": 7.98,
+     "text": "Bạn Lan sẽ chuẩn bị tài liệu in cho khách hàng."
+    },
+    {
+     "start": 14.95,
+     "end": 18.9,
+     "text": "Về ngân sách, chúng ta còn mười hai triệu đồng cho tháng này."
+    },
+    {
+     "start": 31.31,
+     "end": 34.98,
+     "text": "Bạn Phúc bị trật chân ở lưng chừng núi nên phải quay lại."
+    },
+    {
+     "start": 41.17,
+     "end": 43.85,
+     "text": "Thuốc huyết áp uống một viên vào buổi sáng."
+    },
+    {
+     "start": 44.02,
+     "end": 48.61,
+     "text": "Phần cơ sở dữ liệu thì anh Dũng phụ trách, hiện còn thiếu hai bảng."
+    },
+    {
+     "start": 49.55,
+     "end": 52.91,
+     "text": "Tụi mình ăn bánh mì với chả lụa ngay trên đỉnh núi."
+    },
+    {
+     "start": 53.08,
+     "end": 56.11,
+     "text": "Thứ bảy này thợ đến thông cống ở phòng số ba."
+    },
+    {
+     "start": 62.41,
+     "end": 66.0,
+     "text": "Cô chủ nhà nhắn mọi người trong khu trọ mấy việc sau đây."
+    }
+   ]
+  },
+  "ngau-nhien-5": {
+   "duration": 90.68,
+   "sentences": [
+    {
+     "start": 11.0,
+     "end": 13.87,
+     "text": "Phần còn lại chảy ra sông rồi đổ về biển."
+    },
+    {
+     "start": 14.5,
+     "end": 17.07,
+     "text": "Cho trứng vào lúc còn ba mươi phút cuối."
+    },
+    {
+     "start": 17.9,
+     "end": 20.98,
+     "text": "Phòng khám nằm ở lầu hai, bên cạnh nhà thuốc."
+    },
+    {
+     "start": 26.14,
+     "end": 28.97,
+     "text": "Buổi tối ngày thứ hai ăn lẩu gà lá é."
+    },
+    {
+     "start": 43.61,
+     "end": 47.34,
+     "text": "Chiếc đồng hồ đầu tiên anh sửa là của một thầy giáo già."
+    },
+    {
+     "start": 55.46,
+     "end": 59.16,
+     "text": "Trong tủ lạnh có nồi canh chua, em hâm lại rồi ăn."
+    },
+    {
+     "start": 69.59,
+     "end": 72.56,
+     "text": "Xin cảm ơn bác đã chia sẻ với chương trình."
+    },
+    {
+     "start": 72.9,
+     "end": 77.27,
+     "text": "Khi đi khám nhớ mang theo sổ bảo hiểm và kết quả xét nghiệm cũ."
+    }
+   ]
+  }
+ },
+ "transcripts": {
+  "before": {
+   "hop-nhom": {
+    "seconds": 17.405,
+    "segments": [
+     [
+      0.0,
+      21.0,
+      "Chào mọi người, hôm nay nhóm mình hợp nhanh về tiến độ dự án. Phần giao diện đã xong, bạn hương sẽ gửi bản thiết kế cuối cùng. Phần cơ sở giữ liệu thì anh dũng phụ trách, hiện còn thiếu hai bảng."
+     ],
+     [
+      21.0,
+      26.0,
+      "Vì ngân sách, chúng ta còn 12 triệu đồng cho tháng này."
+     ],
+     [
+      26.0,
+      29.72,
+      "Tiền thuê mái chủ mỗi tháng là 3 triệu đồng."
+     ],
+     [
+      29.72,
+      33.88,
+      "Khác hàng muốn xem bản thử nghiệm vào sáng thứ 6."
+     ],
+     [
+      33.88,
+      37.8,
+      "Bùi thuết trình sẽ diễn ra ở phòng hợp tầng bài."
+     ],
+     [
+      37.8,
+      41.84,
+      "Bạn lan sẽ chuẩn bị tài liệu in cho khách hàng."
+     ],
+     [
+      41.84,
+      45.76,
+      "Nếu có lỗi nghiêm trọng thì gọi ngay cho anh Dũng."
+     ],
+     [
+      45.76,
+      49.84,
+      "Cảm ơn mọi người, cuộc hợp kết thuốc ở đây."
+     ]
+    ]
+   },
+   "tin-nhan-thoai": {
+    "error": "Invalid source timestamps in segment 2.",
+    "segments": []
+   },
+   "phong-van": {
+    "seconds": 23.624,
+    "segments": [
+     [
+      0.0,
+      7.0,
+      "Xin chào quý vị, hôm nay chúng ta chỏ chuyện với một người chồng cà phê ở Đắc Lắc."
+     ],
+     [
+      7.0,
+      12.0,
+      "Gia đình tôi chồng cà phê từ năm 1985."
+     ],
+     [
+      12.0,
+      16.0,
+      "Vườn cà phê hiện nay rộng khoảng năm hét ta."
+     ],
+     [
+      16.0,
+      20.0,
+      "Mùa thu hoạch thường bắt đầu vào tháng 11."
+     ],
+     [
+      20.0,
+      24.0,
+      "Chúng ta tạm nghỉ một chút rồi quay lại ngay."
+     ],
+     [
+      30.0,
+      36.0,
+      "Kho khăn lớn nhất của gia đình tôi là thiếu nước tới vào mùa khô."
+     ],
+     [
+      36.0,
+      41.0,
+      "Năm ngoái giả cà phê tăng gấp đôi so với năm trước."
+     ],
+     [
+      41.0,
+      46.0,
+      "Chúng tôi bán phần lớn cà phê cho một công ty ở Buôn Ma thuật."
+     ],
+     [
+      46.0,
+      56.0,
+      "Năm ngoại giả cà phê tăng gấp đôi so với năm trước, chúng tôi bán phần lớn cà phê cho một công ty ở Buôn Ma thuật."
+     ],
+     [
+      56.0,
+      65.0,
+      "Con gái tôi đang học ngành nông nghiệp để tiếp nối công việc. Xin cảm ơn bác đã chia sẻ với chương trình."
+     ]
+    ]
+   },
+   "bai-giang": {
+    "seconds": 15.822,
+    "segments": [
+     [
+      0.0,
+      19.36,
+      "Hôm nay lớp miệng học về vòng tuần hoàn của nước ở biển và sông hổ bốc hơi nhờ nhiệt của mặt trời. Hơi nước bay lên cao, gặp lạnh rồi ngưng tụ thành mây. Khi các giọt nước đủ nặng thì chúng rơi xuống thành mưa. Một phần nước mưa thấm xuống đất và trở thành nước ngầm. Phần còn lại trải ra sông rồi đồ về biển."
+     ],
+     [
+      19.36,
+      31.96,
+      "khoảng 90 bài phần trăm nước trên trái đất là nước mặt bài tập về nhà là vẽ sơ đồ vòng tuần hoàn của nước các em nộp bài tập vào thứ 4 tuần sau, bài kiểm tra giữa kỳ sẽ có 10 câu hỏi chắc nghiệm."
+     ]
+    ]
+   },
+   "kho-hang": {
+    "seconds": 17.511,
+    "segments": [
+     [
+      0.0,
+      16.0,
+      "Báo cáo kho hàng ngày hôm nay, sáng nay kho nhận về 20 thùng sữa, xe tải trở nước ngọt đến chế 1 tiếng vì kẹp xe, có 3 thùng chứng bị vỡ, đã chụp ảnh gửi nhà cung cấp."
+     ],
+     [
+      16.0,
+      20.34,
+      "Kể số 4 bị lung lai, cần thở sửa trong hôm nay."
+     ],
+     [
+      20.34,
+      24.1,
+      "Hàng Đông Lạnh phải giữ ở nghiệt độ âm 18 độ."
+     ],
+     [
+      24.1,
+      26.68,
+      "Anh tuấn giữ trìa khoa khó lạnh."
+     ],
+     [
+      26.68,
+      30.22,
+      "Ngày mai sẽ kiểm kế toàn bộ hư vực bánh kẹo."
+     ],
+     [
+      30.22,
+      34.72,
+      "Đơn hàng của siêu thị hoa mai cần giao trước 9 giờ sáng."
+     ],
+     [
+      34.72,
+      37.82,
+      "Hết báo cáo, cảm ơn anh chị."
+     ]
+    ]
+   },
+   "du-lich": {
+    "seconds": 16.035,
+    "segments": [
+     [
+      0.0,
+      27.0,
+      "Mình tóm tác lịch trìm đi đà lạp cho cả nhóm nghe nhé, xe khởi hành lúc 5 giờ sáng ở công viên Le Van Tam, khác sạn nằm trên đường Trần Phú, gần nhà Thờ Con Gà. Ngày đầu tiên cả nhóm đi hồ piền lâm và trèo thuyền."
+     ],
+     [
+      27.0,
+      47.0,
+      "Ngày thứ 2 thì đi đổi trẻ cầu đất để ngắm bình minh. Bùi tối ngày thứ 2 ăn lầu gà lá é. Mỗi người đóng trước 1 triệu dưới cho bạn khoa, nhớ mang áo khoác vì ban đêm chỉ khoảng 12 độ. Ngày cuối cùng mua râu tay ở chợ đêm làm quà. Ai không đi được thì báo trước thứ 5."
+     ]
+    ]
+   },
+   "hoi-tro": {
+    "seconds": 13.597,
+    "segments": [
+     [
+      0.0,
+      20.0,
+      "Cô chủ nhà nhắn mọi người trong khu chọn mấy việc sau đây. Tiền điện tháng này tiếng 4.000 đồng 1 số. Tiền nước mỗi phòng đóng 100.000. Cổng chiếm sẽ khóa lúc 11h đêm."
+     ],
+     [
+      20.0,
+      33.0,
+      "Xe máy để ở sân sao, đừng để trước cổng. Thứ bài này thợ đến thông cống ở phòng số 3. Ai nuôi chó thì phải xích lại 3 ngày. Mật khẩu mạng mới gián ở cửa phòng bếp chung."
+     ]
+    ]
+   },
+   "noi-lien-tuc": {
+    "seconds": 17.41,
+    "segments": [
+     [
+      0.0,
+      28.08,
+      "Hôm nay mình kể cho các bạn nghe về chuyến leo núi bà Den tuần trước. Tụi mình đi 6 người và bắt đầu leo từ 4 giờ sáng. Đường lên khá trơn vì đêm hôm trước có mưa lớn. Bạn phúc bị chật chân ở lưng trừng núi nên phải quay lại. Lên tới đỉnh thì trời vừa sáng và mây phủ kín bên dưới. Tụi mình ăn bánh mì với trả luận ngay trên đỉnh núi. Lúc xuống thì đi các treo hết 250.000 một người. Tổng cộng cả chuyến đi mất khoảng 9 tiếng đồng hổ. Lần sau tụi mình đi núi chứa chân ở đồng nay."
+     ],
+     [
+      28.08,
+      31.08,
+      "Bạn nào muốn đi chung thì đăng ký với chị Mai nhé!"
+     ]
+    ]
+   },
+   "nhieu-khoang-lang": {
+    "seconds": 17.261,
+    "segments": [
+     [
+      0.0,
+      6.0,
+      "Bác sĩ giận lại cách uống thuốc cho bà ngoại."
+     ],
+     [
+      6.0,
+      10.0,
+      "Thuốc huyết ác uống một viên vào buổi sáng."
+     ],
+     [
+      23.0,
+      27.0,
+      "Thuốc giả dài uống trước bữa ăn 30 phút."
+     ],
+     [
+      27.0,
+      35.0,
+      "Không được uống trung thuốc với sữa hoặc nước bự. Nếu bị chóng mặt thì ngồi nghỉ và đo huyết ác lại."
+     ],
+     [
+      35.0,
+      64.0,
+      "Lịch tài khám là ngày 15 tháng sau khi đi khám nhớ mang theo số bảo hiểm và kết quả xét nghiệm cũ."
+     ],
+     [
+      64.0,
+      69.0,
+      "Phòng khám nằm ở lâu 2 bên cạnh nhà thuốc."
+     ]
+    ]
+   },
+   "podcast-dai": {
+    "seconds": 29.363,
+    "segments": [
+     [
+      0.0,
+      7.52,
+      "Chào các bạn đã quay lại với chương trình kể chuyện nghề."
+     ],
+     [
+      7.52,
+      12.36,
+      "Khác 10 hôm nay là anh Sơn, thở sửa đồng hồ ở phố Cô Hà Nội."
+     ],
+     [
+      12.36,
+      19.4,
+      "Anh học nghề từ ông Nội khi mới 14 buổi, chiếc đồng hồ đầu tiên anh sửa là của một thầy giáo già."
+     ],
+     [
+      19.4,
+      22.68,
+      "Mỗi ngày anh nhận khoảng 5 chiếc đồng hồ để sửa."
+     ],
+     [
+      22.68,
+      26.28,
+      "Loại khó sửa nhất là đồng hồ quả quyết của thủy sĩ."
+     ],
+     [
+      26.28,
+      47.08,
+      "Có chiếc anh phải mất 3 tháng mới tìm được liên kiện, vợ anh lo số sách và tiếp khách ở phía trước cửa hàng, trong đột dịch, cửa hàng phải đóng cửa gần nửa năm, thời gian đó anh quay video giải sửa đồng hồ trên mạc, kem của anh hiện có 80.000 người theo dõi, sau đây là phần hỏi đác với khán giả."
+     ],
+     [
+      47.08,
+      72.08,
+      "Bạn trang hỏi làm sao để đồng hồ không bị vào nước? Anh sơn khuyên nên thay doang cao su mỗi 2 năm 1 lần. Bạn minh hỏi học nghề này mất bao lâu? Anh trả lời là cần ít nhất 3 năm mới làm được việc. Anh sẽ mở lớp dạy miễn phí vào mùa hè năm sau. Lớp học chỉ nhận 12 học viên, địa chỉ cửa hàng là số chín phố hàng bộ. Cảm ơn các bạn."
+     ],
+     [
+      77.08,
+      79.08,
+      "Bạn đã lắng nghe và hẹn gặp lại."
+     ]
+    ]
+   },
+   "ngoai-duong": {
+    "seconds": 10.619,
+    "segments": [
+     [
+      0.0,
+      28.402,
+      "Em đang đứng ngoài đường lên hơi ổn, chị nghe do không? Em mới xem căn hộ ở Quận Bình Thạng Xong, căn này có 2 phòng ngủ và 1 mang công nhỏ, giá thuê là 9 triệu 1 tháng, chưa tiếng phí quản lý, chủ nhà yêu cầu đặt cập 2 tháng tiền nhà, điểm trừ là không có chỗ đậu xe hơi, chạm xe mít cách nhà khoảng 300 mét, chiều may em xem thêm 1 căn ở Phú Nhật."
+     ]
+    ]
+   },
+   "nau-an": {
+    "seconds": 12.859,
+    "segments": [
+     [
+      0.0,
+      27.68,
+      "Hôm nay mẹ chỉ con nấu món thịt kho trứng, thịt ba chỉ cắt miếng vuông ước với nước mắm và tỏi, trứng vịt luộc chín rồi bóp vỏ để riêng, thắng nước màu bằng hai muỗng đường để lửa nhỏ, đổ nước dừa tươi vào cho ngập mặt thịt, kho khoảng 1 tiếng dưới thì thịt mềm, cho trứng vào lúc còn 30 phút cuối."
+     ],
+     [
+      27.68,
+      31.68,
+      "Ăn kèm với dua giá và cơm chẳng là ngon nhất."
+     ]
+    ]
+   },
+   "ngau-nhien-0": {
+    "segments": [
+     [
+      0.0,
+      18.0,
+      "Các em nột bài tập vào thứ 4 tuần sau."
+     ],
+     [
+      18.0,
+      34.0,
+      "Đủ nước dừa tươi vào cho ngập mặt thịt. Hết báo cáo, cảm ơn anh chị."
+     ],
+     [
+      34.0,
+      49.0,
+      "Nhớ cho con mèo ăn lúc 6 giờ chiều."
+     ],
+     [
+      49.0,
+      66.0,
+      "Thứ bài này thợ đến thông cống ở phòng số 3."
+     ],
+     [
+      66.0,
+      80.0,
+      "Khoảng 90 bài phần chăm nước trên trái đất là nước mặt."
+     ],
+     [
+      80.0,
+      93.0,
+      "Hàng Đông Lạnh phải giữ ở nhiệt độ âm 18 độ,"
+     ],
+     [
+      93.0,
+      97.0,
+      "lần sau tụi mình điểm đi núi chứa chan ở đồng nay."
+     ]
+    ]
+   },
+   "ngau-nhien-1": {
+    "segments": [
+     [
+      0.0,
+      8.0,
+      "Mật khẩu mạng mới gián ở cửa phòng bếp trung thắng nước màu bằng 2 muỗng đường để lừa nhỏ."
+     ],
+     [
+      15.0,
+      18.0,
+      "Báo cáo kho hàng ngày hôm nay."
+     ],
+     [
+      20.0,
+      24.0,
+      "Ngày mai sẽ kiểm kế toàn bộ khu vực bánh kèo."
+     ],
+     [
+      30.0,
+      40.0,
+      "Thuốt huyết ác uống một viên vào buổi sáng, anh sẽ mở lớp dạy miễn phí vào mùa hè năm sau."
+     ],
+     [
+      40.0,
+      45.0,
+      "Bài kiểm tra dựa kỳ sẽ có 10 câu hỏi chắc nghiệm."
+     ],
+     [
+      45.0,
+      63.0,
+      "Các sạn nằm trên đường Trần Phú, gần nhà Thở Con Gà."
+     ]
+    ]
+   },
+   "ngau-nhien-2": {
+    "error": "Invalid source timestamps in segment 4.",
+    "segments": []
+   },
+   "ngau-nhien-3": {
+    "segments": [
+     [
+      0.0,
+      21.0,
+      "Ngày mai sẽ kiểm kế toàn bộ hư vực bánh kèo."
+     ],
+     [
+      21.0,
+      31.0,
+      "Báo cáo kho hàng ngày hôm nay."
+     ],
+     [
+      31.0,
+      42.0,
+      "Xe tại chợ nước ngọt đến trễ 1 tiếng vì kẹp xe."
+     ],
+     [
+      42.0,
+      62.0,
+      "Đơn hàng của siêu thị Hoa Mai cần giao trước 9h sáng, tụi miệng ăn bánh mì với trả luận ngay trên điểm núi."
+     ],
+     [
+      62.0,
+      71.0,
+      "Trong tủ lạnh có nồi canh chua, em hâm lại rồi ăn, có gì vấp thì nhắn tin cho chị nhé."
+     ],
+     [
+      71.0,
+      83.0,
+      "Cảm ơn các bạn đã lắng nghe và hẹn gặp lại."
+     ]
+    ]
+   },
+   "ngau-nhien-4": {
+    "segments": [
+     [
+      0.0,
+      8.0,
+      "Mạn Lan sẽ chuẩn bị tài liệu in cho khách hàng."
+     ],
+     [
+      8.0,
+      19.0,
+      "Vì ngân sách, chúng ta còn 12 triệu đồng cho tháng này."
+     ],
+     [
+      30.0,
+      36.0,
+      "Mạn phúc bị chật chân ở lưng trường núi nên phải quay lại."
+     ],
+     [
+      40.0,
+      48.0,
+      "Thuốt huyết ác uống một biên vào buổi sáng, phần cơ sở giữ liệu thì anh dũng phụ trách, hiện còn thiếu hai bảng."
+     ],
+     [
+      48.0,
+      56.0,
+      "Tội miệng ăn bánh mì với trả luộng ngay trên điểm núi, thứ bài này thợ đến thông cống ở phòng số 3."
+     ],
+     [
+      60.0,
+      66.0,
+      "Cô chủ nhà nhắn mọi người trong khu chọn mấy việc sau đây."
+     ]
+    ]
+   },
+   "ngau-nhien-5": {
+    "segments": [
+     [
+      0.0,
+      22.0,
+      "Phần còn lại trải ra xong rồi đồ về biển. Cho chứng vào lúc còn 30 phút cuối. Phòng khám nằm ở lâu 2, bên cạnh nhà thuốc."
+     ],
+     [
+      22.0,
+      29.0,
+      "Bùi tối ngày thứ 2 ăn lầu gà lá é."
+     ],
+     [
+      43.0,
+      47.0,
+      "Chiếc đồng hồ đầu tiên anh sửa là của một thầy giáo già."
+     ],
+     [
+      52.0,
+      60.0,
+      "Trong tủ lạnh có nồi canh chua, em hâm lại rồi ăn."
+     ],
+     [
+      68.0,
+      78.0,
+      "Xin cảm ơn Bác đã chia sẻ với chương trình khi đi khám nhớ mang theo sổ bảo hiểm và kết quả xét nghiệm cũ."
+     ],
+     [
+      82.0,
+      90.0,
+      "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+     ]
+    ]
+   }
+  },
+  "Whisper + fix": {
+   "hop-nhom": {
+    "segments": [
+     [
+      5.6,
+      10.34,
+      "Chào mọi người, hôm nay nhóm mình hợp nhanh về tiến độ dự án."
+     ],
+     [
+      11.08,
+      15.32,
+      "Phần giao diện đã xong, bạn hương sẽ gửi bản thiết kế cuối cùng."
+     ],
+     [
+      16.22,
+      20.76,
+      "Phần cơ sở giữ liệu thì anh dũng phụ trách, hiện còn thiếu hai bảng."
+     ],
+     [
+      21.38,
+      25.52,
+      "Vì ngân sách, chúng ta còn 12 triệu đồng cho tháng này."
+     ],
+     [
+      26.34,
+      29.22,
+      "Tiền thuê mái chủ mỗi tháng là 3 triệu đồng."
+     ],
+     [
+      30.04,
+      33.36,
+      "Khác hàng muốn xem bản thử nghiệm vào sáng thứ 6."
+     ],
+     [
+      34.18,
+      37.28,
+      "Buổi thuyết trình sẽ diễn ra ở phòng hợp tầng bài."
+     ],
+     [
+      38.18,
+      41.32,
+      "Bạn lan sẽ chuẩn bị tài liệu in cho khách hàng."
+     ],
+     [
+      42.12,
+      45.32,
+      "Nếu có lỗi nghiêm trọng thì gọi ngay cho anh dũng."
+     ],
+     [
+      46.16,
+      49.12,
+      "Cảm ơn mọi người, cuộc hợp kết thuốc ở đây."
+     ]
+    ]
+   },
+   "tin-nhan-thoai": {
+    "segments": [
+     [
+      0.0,
+      7.44,
+      "À lo em ơi, chị vừa ra khỏi nhà rồi nhé, chị để chia hóa dưới chậu cây trước cửa, trong tủ lạnh có nồi canh chua,"
+     ],
+     [
+      7.72,
+      13.52,
+      "em hâm lại rồi ăn, nhớ cho con mèo ăn lúc 6 giờ chiều, chiều nay có người đến sửa mái giặt,"
+     ],
+     [
+      13.76,
+      21.26,
+      "em mở cửa giúp chị, tiền sửa mái giặt chị để trong ngăn kéo bàn làm việc, mẹ gọi điện bảo cuối tuần này cả nhà về quay ăn rỗ,"
+     ],
+     [
+      21.48,
+      25.7,
+      "em mua giúp chị 2 ký cam sành ở chợ Đâu Ngọ, tối nay chị về muộn,"
+     ],
+     [
+      25.94,
+      29.84,
+      "khoảng 10 giờ mới tới nhà, có gì gấp thì nhắn tin cho chị nhé."
+     ]
+    ]
+   },
+   "phong-van": {
+    "segments": [
+     [
+      0.62,
+      6.44,
+      "Xin chào quý vị, hôm nay chúng ta chỏ chuyện với một người chồng cà phê ở Đắc Lắc."
+     ],
+     [
+      7.54,
+      10.8,
+      "Gia đình tôi chồng cà phê từ năm 1985."
+     ],
+     [
+      12.72,
+      15.8,
+      "Vườn cà phê hiện nay rộng khoảng năm hét ta."
+     ],
+     [
+      17.0,
+      19.7,
+      "Mùa thu hoạch thường bắt đầu vào tháng 11."
+     ],
+     [
+      20.88,
+      23.74,
+      "Chúng ta tạm nghỉ một chút rồi quay lại ngay."
+     ],
+     [
+      41.48,
+      45.94,
+      "Kho khăn lớn nhất của gia đình tôi là thiếu nước tới vào mùa khô."
+     ],
+     [
+      47.08,
+      50.48,
+      "Năm ngoái giả cà phê tăng gấp đôi so với năm trước."
+     ],
+     [
+      51.34,
+      55.62,
+      "Chúng tôi bán phần lớn cà phê cho một công ty ở Buôn Ma thuật."
+     ],
+     [
+      56.36,
+      60.26,
+      "Con gái tôi đang học ngành nông nghiệp để tiếp nối công việc."
+     ],
+     [
+      61.08,
+      64.38,
+      "Xin cảm ơn bác đã chia sẻ với trương trình."
+     ]
+    ]
+   },
+   "bai-giang": {
+    "segments": [
+     [
+      0.0,
+      6.56,
+      "Hôm nay lớp miệng học về vòng tuần hoàn của nước ở biển và sông hổ bốc hơi nhờ nhiệt của mặt trời."
+     ],
+     [
+      6.74,
+      10.06,
+      "Hơi nước bay lên cao, gặp lạnh rồi ngưng tụ thành mây."
+     ],
+     [
+      10.24,
+      13.4,
+      "Khi các giọt nước đủ nặng thì chúng rơi xuống thành mưa."
+     ],
+     [
+      13.56,
+      19.32,
+      "Một phần nước mưa thấm xuống đất và trở thành nước ngầm. Phần còn lại trải ra sông rồi đồ về biển."
+     ],
+     [
+      19.32,
+      21.46,
+      "khoảng 90 bài phần trăm nước trên"
+     ],
+     [
+      21.46,
+      28.64,
+      "trái đất là nước mặt bài tập về nhà là vẽ sơ đồ vòng tuần hoàn của nước các em nộp bài tập vào thứ 4 tuần sau."
+     ],
+     [
+      28.88,
+      32.0,
+      "Bài kiểm tra rữa kỳ sẽ có 10 câu hỏi chắc nghiệm."
+     ]
+    ]
+   },
+   "kho-hang": {
+    "segments": [
+     [
+      1.64,
+      7.24,
+      "Báo cáo kho hàng ngày hôm nay, sáng nay kho nhận về 20 thùng sữa,"
+     ],
+     [
+      7.94,
+      15.8,
+      "xe tải trở nước ngọt đến chế 1 tiếng vì kẹp xe, có 3 thùng chứng bị vỡ, đã chụp ảnh gửi nhà cung cấp."
+     ],
+     [
+      15.8,
+      20.02,
+      "Kể số 4 bị lung lai, cần thở sửa trong hôm nay."
+     ],
+     [
+      20.66,
+      23.86,
+      "Hàng Đông Lạnh phải giữ ở nhiệt độ âm 18 độ."
+     ],
+     [
+      24.46,
+      26.36,
+      "Anh tuấn giữ trìa khoa khó lạnh."
+     ],
+     [
+      26.96,
+      30.02,
+      "Ngày mai sẽ kiểm kế toàn bộ khu vực bánh kẹo."
+     ],
+     [
+      30.58,
+      34.44,
+      "Đơn hàng của siêu thị Hoa Mai cần giao trước 9 giờ sáng."
+     ],
+     [
+      35.12,
+      37.44,
+      "Hết báo cáo, cảm ơn anh chị."
+     ]
+    ]
+   },
+   "du-lich": {
+    "segments": [
+     [
+      11.62,
+      15.44,
+      "Mình tóm tác lịch trìm đi đà lạp cho cả nhóm nghe nhé,"
+     ],
+     [
+      15.96,
+      23.46,
+      "xe khởi hành lúc 5 giờ sáng ở công viên Le Van Tam, khác sạn nằm trên đường Trần Phú, gần nhà Thờ Con Gà."
+     ],
+     [
+      23.88,
+      27.2,
+      "Ngày đầu tiên cả nhóm đi hồ piền lâm và trèo thuyền."
+     ],
+     [
+      27.2,
+      34.24,
+      "Ngày thứ 2 thì đi đổi trẻ cầu đất để ngắm bình minh, buổi tối ngày thứ 2 ăn lầu gà lá é,"
+     ],
+     [
+      34.68,
+      41.14,
+      "mỗi người đóng trước 1 triệu dưới cho bạn khoa, nhớ mang áo khoác vì ban đêm chỉ khoảng 12 độ,"
+     ],
+     [
+      41.56,
+      44.58,
+      "ngày cuối cùng mua râu tay ở chợ đêm làm quà."
+     ],
+     [
+      45.02,
+      47.32,
+      "Ai không đi được thì báo trước thứ 5."
+     ]
+    ]
+   },
+   "hoi-tro": {
+    "segments": [
+     [
+      7.6,
+      14.28,
+      "Cô chủ nhà nhắn mọi người trong khu chọn mấy việc sau đây. Tiền điện tháng này tiếng 4.000 đồng 1 số."
+     ],
+     [
+      14.82,
+      19.72,
+      "Tiền nước mỗi phòng đóng 100.000. Cổng chiếm sẽ khóa lúc 11h đêm."
+     ],
+     [
+      19.72,
+      26.44,
+      "Xe máy để ở sân sao, đừng để trước cọng. Thứ bài này thợ đến thông cống ở phòng số 3."
+     ],
+     [
+      27.04,
+      29.28,
+      "Ai nuôi chó thì phải xích lại 3 ngày."
+     ],
+     [
+      29.9,
+      32.54,
+      "Mật khẩu mạng mới gián ở cửa phòng bếp chung."
+     ]
+    ]
+   },
+   "noi-lien-tuc": {
+    "segments": [
+     [
+      0.0,
+      7.12,
+      "Hôm nay mình kể cho các bạn nghe về chuyến leo núi bà Den tuần trước. Tụi mình đi 6 người và bắt đầu leo từ 4 giờ sáng."
+     ],
+     [
+      7.3,
+      13.04,
+      "Đường lên khá trơn vì đêm hôm trước có mưa lớn. Bạn phúc bị chật chân ở lưng trừng núi nên phải quay lại."
+     ],
+     [
+      13.18,
+      19.16,
+      "Lên tới đỉnh thì trời vừa sáng và mây phủ kín bên dưới. Tụi mình ăn bánh mì với trả luận ngay trên đỉnh núi."
+     ],
+     [
+      19.28,
+      22.46,
+      "Lúc xuống thì đi các treo hết 250.000 một người."
+     ],
+     [
+      22.6,
+      25.18,
+      "Tổng cộng cả chuyến đi mất khoảng 9 tiếng đồng hổ."
+     ],
+     [
+      25.34,
+      28.02,
+      "Lần sau tụi mình đi núi chứa chân ở đồng nay."
+     ],
+     [
+      28.02,
+      31.0,
+      "Bạn nào muốn đi chung thì đăng ký với chị May nhé."
+     ]
+    ]
+   },
+   "nhieu-khoang-lang": {
+    "segments": [
+     [
+      2.64,
+      5.86,
+      "Bác sĩ giận lại cách uống thuốc cho bà ngoại."
+     ],
+     [
+      6.52,
+      9.42,
+      "Thuốc huyết ác uống một viên vào buổi sáng."
+     ],
+     [
+      23.2,
+      26.28,
+      "Thuốc giả dài uống trước bữa ăn 30 phút."
+     ],
+     [
+      26.94,
+      34.4,
+      "Không được uống trung thuốc với sữa hoặc nước bười. Nếu bị chóng mặt thì ngồi nghỉ và đo huyết ác lại."
+     ],
+     [
+      56.28,
+      58.3,
+      "Lịch tài khám là ngày 15"
+     ],
+     [
+      58.3,
+      65.34,
+      "tháng sau khi đi khám nhớ mang theo sổ bảo hiểm và kết quả xét nghiệm cũ,"
+     ],
+     [
+      65.34,
+      68.62,
+      "phòng khám nằm ở lâu 2 bên cạnh nhà thuốc."
+     ]
+    ]
+   },
+   "podcast-dai": {
+    "segments": [
+     [
+      3.64,
+      7.28,
+      "Chào các bạn đã quay lại với chương trình kể chuyện nghề."
+     ],
+     [
+      7.64,
+      12.24,
+      "Khác 10 hôm nay là anh Sơn, thở sửa đồng hồ ở phố Cô Hà Nội."
+     ],
+     [
+      12.5,
+      19.16,
+      "Anh học nghề từ ông Nội khi mới 14 buổi, chiếc đồng hồ đầu tiên anh sửa là của một thầy giáo già."
+     ],
+     [
+      19.5,
+      22.58,
+      "Mỗi ngày anh nhận khoảng 5 chiếc đồng hồ để sửa."
+     ],
+     [
+      22.8,
+      26.06,
+      "Loại khó sửa nhất là đồng hồ quả quyết của thủy sĩ."
+     ],
+     [
+      26.06,
+      33.2,
+      "Có chiếc anh phải mất 3 tháng mới tìm được liên kiện, vợ anh lo số sách và tiếp khách ở phía trước cửa hàng,"
+     ],
+     [
+      33.58,
+      36.68,
+      "trong đột dịch, cửa hàng phải đóng cửa gần nửa năm."
+     ],
+     [
+      37.0,
+      43.76,
+      "Thời ran đó anh quay video giải sửa đồng hồ trên mạc, kênh của anh hiện có 80.000 người theo dõi,"
+     ],
+     [
+      44.02,
+      46.42,
+      "sau đây là phần hỏi đáp với khán giả."
+     ],
+     [
+      53.18,
+      56.68,
+      "Bạn trang hỏi làm sao để đồng hồ không bị vào nước?"
+     ],
+     [
+      56.96,
+      63.08,
+      "Anh Sơn khuyên nên thay doang cao xu mỗi 2 năm 1 lần. Bạn minh hỏi học ngày này mất bao lâu?"
+     ],
+     [
+      63.42,
+      70.32,
+      "Anh trả lời là cần ít nhất 3 năm mới làm được việc, anh sẽ mở lớp dạy miễn phí vào mùa hè năm sau."
+     ],
+     [
+      70.72,
+      76.0,
+      "Lớp học chỉ nhận 12 học viên, địa chỉ cửa hàng là số 9 phố hàng bộ,"
+     ],
+     [
+      76.0,
+      79.1,
+      "Cảm ơn các bạn đã lắng nghe và hẹn gặp lại."
+     ]
+    ]
+   },
+   "ngoai-duong": {
+    "segments": [
+     [
+      1.12,
+      5.06,
+      "Em đang đứng ngoài đường lên hơi ổn, chị nghe do không?"
+     ],
+     [
+      5.58,
+      8.32,
+      "Em mới xem căn hộ ở Quận Bình Thạng Xong,"
+     ],
+     [
+      8.72,
+      15.96,
+      "căn này có 2 phòng ngủ và 1 mang công nhỏ, giá thuê là 9 triệu 1 tháng, chưa tiếng phí quản lý,"
+     ],
+     [
+      16.4,
+      19.1,
+      "chủ nhà yêu cầu đặt cập 2 tháng tiền nhà,"
+     ],
+     [
+      19.56,
+      22.08,
+      "điểm trừ là không có chỗ đậu xe hơi,"
+     ],
+     [
+      22.54,
+      27.98,
+      "chạm xe mít cách nhà khoảng 300 mét, chiều may em xem thêm 1 căn ở Phú Nhật."
+     ]
+    ]
+   },
+   "nau-an": {
+    "segments": [
+     [
+      0.0,
+      3.12,
+      "Hôm nay mẹ chỉ con nấu món thịt kho trứng,"
+     ],
+     [
+      3.94,
+      8.12,
+      "thịt ba chỉ cắt miếng vuông ước với nước mắm và tỏi,"
+     ],
+     [
+      8.96,
+      11.9,
+      "trứng vịt luộc chín rồi bóp vỏ để riêng,"
+     ],
+     [
+      12.8,
+      16.18,
+      "thắng nước màu bằng hai muỗng đường để lửa nhỏ,"
+     ],
+     [
+      17.18,
+      23.38,
+      "đổ nước dừa tươi vào cho ngập mặt thịt, kho khoảng 1 tiếng dưới thì thịt mềm,"
+     ],
+     [
+      24.04,
+      27.08,
+      "cho trứng vào lúc còn 30 phút cuối."
+     ],
+     [
+      27.08,
+      31.22,
+      "Ăn kèm với dua giá và cơm chẳng là ngon nhất."
+     ]
+    ]
+   },
+   "ngau-nhien-0": {
+    "segments": [
+     [
+      14.34,
+      17.16,
+      "Các em nột bài tập vào thứ 4 tuần sau."
+     ],
+     [
+      28.86,
+      33.9,
+      "Đổ nước dừa tươi vào cho ngập mặt thịt. Hết báo cáo, cảm ơn anh chị."
+     ],
+     [
+      45.7,
+      48.22,
+      "Nhớ cho con mèo ăn lúc 6 giờ chiều."
+     ],
+     [
+      62.94,
+      65.82,
+      "Thứ bài này thợ đến thông cống ở phòng số ma."
+     ],
+     [
+      76.66,
+      80.16,
+      "Khoảng 90 bài phần trăm nước trên trái đất là nước mặt."
+     ],
+     [
+      90.26,
+      96.72,
+      "Hàng đông lạnh phải giữ ở nhiệt độ âm 18 độ, lần sau tuổi miệng đi núi chứa chan ở đồng Nai."
+     ]
+    ]
+   },
+   "ngau-nhien-1": {
+    "segments": [
+     [
+      1.18,
+      7.74,
+      "Mật khẩu mạng mới gián ở cửa phòng bếp trung thắng nước màu bằng 2 muỗng đường để lừa nhỏ."
+     ],
+     [
+      14.96,
+      17.36,
+      "Báo cáo kho hàng ngày hôm nay."
+     ],
+     [
+      19.9,
+      23.34,
+      "Ngày mai sẽ kiểm kế toàn bộ khu vực bánh kèo."
+     ],
+     [
+      33.04,
+      39.98,
+      "Thuốt huyết ác uống một viên vào buổi sáng, anh sẽ mở lớp dạy miễn phí vào mùa hè năm sau."
+     ],
+     [
+      40.88,
+      44.68,
+      "Bài kiểm tra dựa kỳ sẽ có 10 câu hỏi chắc nghiệm."
+     ],
+     [
+      58.5,
+      62.56,
+      "Khác sạn nằm trên đường Trần Phú, gần nhà Thở Con Gà."
+     ],
+     [
+      65.62,
+      71.64,
+      "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+     ]
+    ]
+   },
+   "ngau-nhien-2": {
+    "segments": [
+     [
+      15.1,
+      21.62,
+      "Kho khăn lớn nhất của gia đình tôi là thiếu nước tới vào mùa hô, nhớ cho con mèo ăn lúc 6 giờ chiều."
+     ],
+     [
+      25.82,
+      30.92,
+      "Chứng vịt buộc chính rồi bóc vỏ để riêng, chúng ta tạm nghỉ một chút rồi quay lại ngay."
+     ],
+     [
+      31.5,
+      36.18,
+      "Xin chào quý vị, hôm nay chúng ta chỏ chuyện với một người chồng cà phê ở Đắc Lắc."
+     ],
+     [
+      44.42,
+      47.7,
+      "Cô chủ nhà nhắn mọi người trong khu chọn mấy việc sau đây."
+     ],
+     [
+      53.08,
+      60.0,
+      "Giá điểm tôi chồng cà phê từ năm 1985. Anh học mề từ ông nội khi mới 14 cuổi."
+     ]
+    ]
+   },
+   "ngau-nhien-3": {
+    "segments": [
+     [
+      17.78,
+      20.9,
+      "Ngày mai sẽ kiểm kế toàn bộ hư vực bánh kèo."
+     ],
+     [
+      28.26,
+      30.5,
+      "Báo cáo kho hàng ngày hôm nay."
+     ],
+     [
+      38.08,
+      41.6,
+      "Xe tại chợ nước ngọt đến chế 1 tiếng vì kẹp xe."
+     ],
+     [
+      53.94,
+      61.32,
+      "Đơn hàng của siêu thị hoa mai cần giao trước 9h sáng, tụi miệng ăn bánh mì với trả luận ngay trên điểm núi."
+     ],
+     [
+      62.9,
+      69.12,
+      "Trong tủ lạnh có nồi canh chua, em hâm lại rồi ăn, có gì vấp thị nhắn tin cho chị nhé."
+     ],
+     [
+      79.14,
+      82.12,
+      "Cảm ơn các bạn đã lắng nghe và hẹn gặp lại."
+     ]
+    ]
+   },
+   "ngau-nhien-4": {
+    "segments": [
+     [
+      4.36,
+      7.86,
+      "Mạn Lan sẽ chuẩn bị tài liệu in cho khách hàng."
+     ],
+     [
+      14.62,
+      18.78,
+      "Vì ngân sách, chúng ta còn 12 triệu đồng cho tháng này."
+     ],
+     [
+      30.98,
+      35.1,
+      "Mạn phúc bị chật chân ở lưng trường núi nên phải quay lại."
+     ],
+     [
+      40.86,
+      48.48,
+      "Thuốt huyết ác uống một biên vào buổi sáng, phần cơ sở giữ liệu thì anh dũng phụ trách, hiện còn thiếu hai bảng."
+     ],
+     [
+      49.48,
+      55.94,
+      "Tội miệng ăn bánh mì với trả luộng ngay trên điểm núi, thứ bài này thợ đến thông cống ở phòng số 3."
+     ],
+     [
+      62.04,
+      65.88,
+      "Cô chủ nhà nhắn mọi người trong khu chọn mấy việc sau đây."
+     ]
+    ]
+   },
+   "ngau-nhien-5": {
+    "segments": [
+     [
+      10.62,
+      17.0,
+      "Phần còn lại trải ra xong rồi đồ về biển. Cho chứng vào lúc còn 30 phút cuối."
+     ],
+     [
+      17.78,
+      21.02,
+      "Phòng khám nằm ở lâu 2, bên cạnh nhà thuốc."
+     ],
+     [
+      25.84,
+      28.88,
+      "Bùi tối ngày thứ 2 ăn lầu gà lá é."
+     ],
+     [
+      43.3,
+      47.18,
+      "Chiếc đồng hồ đầu tiên anh sửa là của một thầy giáo già."
+     ],
+     [
+      55.04,
+      59.06,
+      "Trong tủ lạnh có nồi canh chua, em hôm lại rồi ăn."
+     ],
+     [
+      69.2,
+      77.18,
+      "Xin cảm ơn Bác đã chia sẻ với chương trình khi đi khám nhớ mang theo sổ bảo hiểm và kết quả xét nghiệm cũ."
+     ],
+     [
+      89.24,
+      90.64,
+      "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+     ]
+    ]
+   }
+  },
+  "Zipformer": {
+   "hop-nhom": {
+    "segments": [
+     [
+      6.02,
+      10.42,
+      "chào mọi người hôm nay nhóm mình họp nhanh về tiến độ dự án"
+     ],
+     [
+      10.84,
+      15.58,
+      "một phần giao diện đã xong bạn hương sẽ gửi bản thiết kế cuối cùng"
+     ],
+     [
+      16.28,
+      20.86,
+      "phần cơ sở dữ liệu thì anh dũng phụ trách hiện còn thiếu hai bảng"
+     ],
+     [
+      21.69,
+      29.33,
+      "xét về ngân sách chúng ta còn mười hai triệu đồng cho tháng này tiền thuê máy chủ mỗi tháng là ba triệu đồng"
+     ],
+     [
+      30.11,
+      33.45,
+      "khách hàng muốn xem bản thử nghiệm vào sáng thứ sáu"
+     ],
+     [
+      34.23,
+      37.41,
+      "buổi thuyết trình sẽ diễn ra ở phòng họp tầng bảy"
+     ],
+     [
+      38.11,
+      41.49,
+      "bạn lan sẽ chuẩn bị tài liệu in cho khách hàng"
+     ],
+     [
+      42.19,
+      49.37,
+      "nếu có lỗi nghiêm trọng thì gọi ngay cho anh dũng xin cảm ơn mọi người cuộc họp kết thúc ở đây"
+     ]
+    ]
+   },
+   "tin-nhan-thoai": {
+    "segments": [
+     [
+      0.2,
+      5.62,
+      "alo em ơi chị vừa ra khỏi nhà rồi nhé chị để chìa khóa dưới chậu cây trước cửa"
+     ],
+     [
+      5.64,
+      9.02,
+      "trong tủ lạnh có nồi canh chua em hâm lại rồi ăn"
+     ],
+     [
+      9.08,
+      11.34,
+      "nhớ cho con mèo ăn lúc sáu giờ chiều"
+     ],
+     [
+      11.48,
+      17.26,
+      "chiều nay có người đến sửa mái giặt em mở cửa giúp chị tiền sửa mái giặt chị để trong ngăn kéo"
+     ],
+     [
+      17.32,
+      21.1,
+      "bàn làm việc mẹ gọi điện bảo cuối tuần này cả nhà về quê ăn"
+     ],
+     [
+      21.12,
+      27.65,
+      "dỗ em mua giúp chị hai ký cam sành ở chợ đầu ngõ tối nay chị về muộn khoảng mười giờ mới tới nhà"
+     ],
+     [
+      27.71,
+      29.95,
+      "có gì gấp thì nhắn tin cho chị nhé"
+     ]
+    ]
+   },
+   "phong-van": {
+    "segments": [
+     [
+      1.1,
+      6.66,
+      "xin chào quý vị hôm nay chúng ta trò chuyện với một người trồng cà phê ở đắk lắk"
+     ],
+     [
+      7.0,
+      11.82,
+      "lắp tôi trồng cà phê từ năm một nghìn chín trăm tám mươi lăm"
+     ],
+     [
+      12.96,
+      19.9,
+      "vườn cà phê hiện nay rộng khoảng năm hecta và mùa thu hoạch thường bắt đầu vào tháng mười một"
+     ],
+     [
+      20.99,
+      23.91,
+      "chúng ta tạm nghỉ một chút rồi quay lại ngay"
+     ],
+     [
+      41.92,
+      46.04,
+      "khó khăn lớn nhất của gia đình tôi là thiếu nước tưới vào mùa khô"
+     ],
+     [
+      47.14,
+      50.64,
+      "năm ngoái giá cà phê tăng gấp đôi so với năm trước"
+     ],
+     [
+      51.66,
+      55.8,
+      "chúng tôi bán phần lớn cà phê cho một công ty ở buôn ma thuột"
+     ],
+     [
+      56.7,
+      64.36,
+      "con gái tôi đang học ngành nông nghiệp để tiếp nối công việc cho xin cảm ơn bác đã chia sẻ với chương trình"
+     ]
+    ]
+   },
+   "bai-giang": {
+    "segments": [
+     [
+      0.54,
+      8.1,
+      "hôm nay lớp mình học về vòng tuần hoàn của nước nước ở biển và sông hồ bốc hơi nhờ nhiệt của mặt trời hơi nước bay lên cao"
+     ],
+     [
+      8.2,
+      12.54,
+      "gặp lạnh rồi ngưng tụ thành mây khi các giọt nước đủ nặng thì chúng rơi"
+     ],
+     [
+      12.6,
+      18.3,
+      "xuống thành mưa một phần nước mưa thấm xuống đất và trở thành nước ngầm phần còn lại trải ra sông"
+     ],
+     [
+      18.36,
+      21.25,
+      "rồi đổ về biển khoảng chín mươi bảy phần trăm nước"
+     ],
+     [
+      21.35,
+      28.71,
+      "trên trái đất là nước mặn bài tập về nhà là vẽ sơ đồ vòng tuần hoàn của nước các em nộp bài tập vào thứ tư tuần sau"
+     ],
+     [
+      28.81,
+      32.029,
+      "bài kiểm tra giữa kỳ sẽ có mười câu hỏi trắc nghiệm"
+     ]
+    ]
+   },
+   "kho-hang": {
+    "segments": [
+     [
+      2.0,
+      7.34,
+      "báo cáo kho hàng ngày hôm nay sáng nay kho nhận về hai mươi thùng sữa"
+     ],
+     [
+      7.88,
+      11.54,
+      "xe tải chở nước ngọt đến trễ một tiếng vì kẹp xe"
+     ],
+     [
+      11.88,
+      15.98,
+      "có ba thùng trứng bị vỡ đã chụp ảnh gửi nhà cung cấp"
+     ],
+     [
+      16.28,
+      20.26,
+      "kệ số bốn bị lung lay cần thợ sửa trong hôm nay"
+     ],
+     [
+      20.6,
+      26.54,
+      "hàng đông lạnh phải giữ ở nhiệt độ âm mười tám độ anh tuấn giữ chìa khóa kho lạnh"
+     ],
+     [
+      26.99,
+      34.49,
+      "ngày mai sẽ kiểm kê toàn bộ khu vực bánh kẹo đơn hàng của siêu thị hoa mai cần giao trước chín giờ sáng"
+     ],
+     [
+      34.99,
+      37.73,
+      "hết báo cáo cảm ơn anh chị"
+     ]
+    ]
+   },
+   "du-lich": {
+    "segments": [
+     [
+      12.0,
+      19.38,
+      "mình tóm tắt lịch chìm đi đà lạt cho cả nhóm nghe nhé xe khởi hành lúc năm giờ sáng ở công viên lê văn tám"
+     ],
+     [
+      19.8,
+      23.55,
+      "khách sạn nằm trên đường trần phú gần nhà thờ con gà"
+     ],
+     [
+      23.81,
+      27.39,
+      "ngày đầu tiên cả nhóm đi hồ tuyền lâm và chèo thuyền"
+     ],
+     [
+      27.61,
+      34.35,
+      "ngày thứ hai thì đi đổi chè cầu đất để ngắm bìm ming buổi tối ngày thứ hai ăn lẩu gà lá é"
+     ],
+     [
+      34.61,
+      41.31,
+      "mỗi người đóng trước một triệu rưỡi cho bạn khoa nhớ mang áo khoác vì ban đêm chỉ khoảng mười hai độ"
+     ],
+     [
+      41.53,
+      47.59,
+      "ngày cuối cùng mua dâu tây ở chợ đêm làm quà ai không đi được thì báo trước thứ năm"
+     ]
+    ]
+   },
+   "hoi-tro": {
+    "segments": [
+     [
+      8.0,
+      11.46,
+      "cô chủ nhà nhắn mọi người trong khu trọ mấy việc sau đây"
+     ],
+     [
+      11.72,
+      16.98,
+      "tiền điện tháng này tính bốn nghìn đồng một số tiền nước mỗi phòng đóng một trăm nghìn"
+     ],
+     [
+      17.4,
+      19.86,
+      "cổng chính sẽ khóa lúc mười một giờ đêm"
+     ],
+     [
+      20.37,
+      23.59,
+      "xe máy để ở sân sao đừng để trước cổng thứ"
+     ],
+     [
+      23.97,
+      29.55,
+      "bảy này thợ đến thông cống ở phòng số ba ai nuôi chó thì phải xít lại ban ngày"
+     ],
+     [
+      29.85,
+      32.71,
+      "mật khẩu mạng mới dán ở cửa phòng bếp chung"
+     ]
+    ]
+   },
+   "noi-lien-tuc": {
+    "segments": [
+     [
+      0.34,
+      7.14,
+      "hôm nay mình kể cho các bạn nghe về chuyến leo núi bà đen tuần trước tụi mình đi sáu người và bắt đầu leo từ bốn giờ sáng"
+     ],
+     [
+      7.2,
+      13.1,
+      "đường lên khá trơn vì đêm hôm trước có mưa lớn bạn phúc bị trật chân ở lưng chừng núi nên phải quay lại"
+     ],
+     [
+      13.12,
+      19.18,
+      "lên tới đỉnh thì trời vừa sáng và mây phủ kín bên dưới tụi mình ăn bánh mì với chả lụa ngay trên đỉnh núi"
+     ],
+     [
+      19.2,
+      23.95,
+      "lúc xuống thì đi các treo hết hai trăm năm mươi nghìn một người tổng cộng cả chuyến đi mất"
+     ],
+     [
+      24.01,
+      31.089,
+      "khoảng chín tiếng đồng hồ lần sau tụi mình định đi núi trớ chăn ở đồng nai bạn nào muốn đi chung thì đăng ký với chị mai nhé"
+     ]
+    ]
+   },
+   "nhieu-khoang-lang": {
+    "segments": [
+     [
+      3.0,
+      9.54,
+      "bác sĩ dặn lại cách uống thuốc cho bà ngoại thuốc huyết áp uống một viên vào buổi sáng"
+     ],
+     [
+      23.59,
+      26.43,
+      "thuốc dạ dài uống trước bữa ăn ba mươi phút"
+     ],
+     [
+      27.09,
+      34.71,
+      "không được uống chung thuốc với sữa hoặc nước bưởi nếu bị chóng mặt thì ngồi nghỉ và đo huyết áp lại"
+     ],
+     [
+      56.48,
+      59.16,
+      "lịch tái khám là ngày mười lăm tháng sau"
+     ],
+     [
+      59.94,
+      64.6,
+      "khi đi khám nhớ mang theo sổ bảo hiểm và kết quả xét nghiệm cũ"
+     ],
+     [
+      65.34,
+      68.76,
+      "phòng khám nằm ở lầu hai bên cạnh nhà thuốc"
+     ]
+    ]
+   },
+   "podcast-dai": {
+    "segments": [
+     [
+      4.04,
+      7.42,
+      "chào các bạn đã quay lại với chương trình kể chuyện nghề"
+     ],
+     [
+      7.6,
+      9.66,
+      "khác mời hôm nay là anh sơn"
+     ],
+     [
+      9.8,
+      15.5,
+      "thợ sửa đồng hồ ở phố cổ hà nội anh học nghề từ ông nội khi mới mười bốn tuổi"
+     ],
+     [
+      15.64,
+      19.3,
+      "chiếc đồng hồ đầu tiên anh sửa là của một thầy giáo già"
+     ],
+     [
+      19.48,
+      22.62,
+      "mỗi ngày anh nhận khoảng năm chiếc đồng hồ để sửa"
+     ],
+     [
+      22.85,
+      29.59,
+      "loại khó sửa nhất là đồng hồ quả quýt của thụy sĩ có chiếc anh phải mất ba tháng mới tìm được linh kiện"
+     ],
+     [
+      29.77,
+      33.35,
+      "vợ anh lo sổ sách và tiếp khách ở phía trước cửa hàng"
+     ],
+     [
+      33.53,
+      38.63,
+      "trong đợt dịch cửa hàng phải đóng cửa gần nửa năm thời gian đó anh quay video"
+     ],
+     [
+      39.05,
+      46.56,
+      "dạy sửa đồng hồ trên mạng kênh của anh hiện có tám mươi nghìn người theo dõi sau đây là phần hỏi đáp với khán giả"
+     ],
+     [
+      53.46,
+      60.56,
+      "bạn trang hỏi làm sao để đồng hồ không bị vào nước anh sơn khuyên nên thay răng cao su mỗi hai năm một lần"
+     ],
+     [
+      60.66,
+      66.85,
+      "bạn minh hỏi học nghề này mất bao lâu anh trả lời là cần ít nhất ba năm mới làm được việc"
+     ],
+     [
+      67.05,
+      70.51,
+      "anh sẽ mở lớp dạy miễn phí vào mùa hè năm sau"
+     ],
+     [
+      70.69,
+      72.99,
+      "lớp học chỉ nhận mười hai học viên"
+     ],
+     [
+      73.17,
+      79.35,
+      "địa chỉ cửa hàng là số chín phố hàng bồ cảm ơn các bạn đã lắng nghe và hẹn gặp lại"
+     ]
+    ]
+   },
+   "ngoai-duong": {
+    "segments": [
+     [
+      1.52,
+      8.42,
+      "em đang đứng ngoài đường nên hơi ồn chị nghe rõ không em mới xem căn hộ ở quận bình thạnh xong"
+     ],
+     [
+      8.68,
+      11.82,
+      "căn này có hai phòng ngủ và một ban công nhỏ"
+     ],
+     [
+      12.08,
+      19.22,
+      "giá thuê là chín triệu một tháng chưa tính phí quản lý chủ nhà yêu cầu đặt cọc hai tháng tiền nhà"
+     ],
+     [
+      19.48,
+      22.18,
+      "điểm trừ là không có chỗ đậu xe hơi"
+     ],
+     [
+      22.44,
+      28.38,
+      "trạm xe buýt cách nhà khoảng ba trăm mét chiều nay em xem thêm một căn ở phú nhuận"
+     ]
+    ]
+   },
+   "nau-an": {
+    "segments": [
+     [
+      0.06,
+      3.5,
+      "hôm nay mẹ chỉ con nấu món thịt kho trứng"
+     ],
+     [
+      4.0,
+      8.42,
+      "thịt ba chỉ cắt miếng vuông ướp với nước mắm và tỏi"
+     ],
+     [
+      9.04,
+      11.9,
+      "trứng vịt luộc chín rồi bóc vỏ để riêng"
+     ],
+     [
+      12.76,
+      19.82,
+      "tháng nước màu bằng hai muỗng đường để lửa nhỏ đổ nước dừa tươi vào cho ngập mặt thịt"
+     ],
+     [
+      20.75,
+      23.35,
+      "kho khoảng một tiếng rưỡi thì thịt mềm"
+     ],
+     [
+      24.25,
+      31.39,
+      "cho trứng vào lúc còn ba mươi phút cuối ăn kèm với dưa giá và cơm trắng là ngon nhất"
+     ]
+    ]
+   },
+   "ngau-nhien-0": {
+    "segments": [
+     [
+      14.72,
+      17.38,
+      "các em nộp bài tập vào thứ tư tuần sau"
+     ],
+     [
+      29.19,
+      34.19,
+      "đổ nước dừa tươi vào cho ngập mặt thịt hết báo cáo cảm ơn anh chị"
+     ],
+     [
+      46.09,
+      48.35,
+      "cho con mèo ăn lúc sáu giờ chiều"
+     ],
+     [
+      63.3,
+      66.12,
+      "thứ bảy này thợ đến thông cống ở phòng số ba"
+     ],
+     [
+      77.05,
+      80.47,
+      "hàng chín mươi bảy phần trăm nước trên trái đất là nước mặ"
+     ],
+     [
+      82.01,
+      82.31,
+      "n"
+     ],
+     [
+      90.61,
+      97.11,
+      "đông lạnh phải giữ ở nhiệt độ âm mười tám độ lần sau tụi mình định đi núi chứa chan ở đồng nai"
+     ]
+    ]
+   },
+   "ngau-nhien-1": {
+    "segments": [
+     [
+      1.6,
+      7.9,
+      "mật khẩu mạng mới dán ở cửa phòng bếp chung thắng nước màu bằng hai muỗng đường để lửa nhỏ"
+     ],
+     [
+      15.92,
+      17.62,
+      "kho hàng ngày hôm nay"
+     ],
+     [
+      20.08,
+      23.86,
+      "ngày mai sẽ kiểm kê toàn bộ khu vực bánh kẹo"
+     ],
+     [
+      33.45,
+      40.17,
+      "thuốc huyết áp uống một viên vào buổi sáng anh sẽ mở lớp dạy miễn phí vào mùa hè năm sau"
+     ],
+     [
+      41.07,
+      44.77,
+      "bài kiểm tra giữa kỳ sẽ có mười câu hỏi trắc nghiệm"
+     ],
+     [
+      58.92,
+      62.72,
+      "khách sạn nằm trên đường trần phú gần nhà thờ con gà"
+     ]
+    ]
+   },
+   "ngau-nhien-2": {
+    "segments": [
+     [
+      15.48,
+      21.74,
+      "khó khăn lớn nhất của gia đình tôi là thiếu nước tưới vào mùa khô nhớ cho con mèo ăn lúc sáu giờ chiều"
+     ],
+     [
+      26.15,
+      31.07,
+      "trứng vịt luộc chín rồi bóc vỏ để riêng chúng ta tạm nghỉ một chút rồi quay lại ngay"
+     ],
+     [
+      31.37,
+      36.79,
+      "xin chào quý vị hôm nay chúng ta trò chuyện với một người trồng cà phê ở đắk lắk"
+     ],
+     [
+      44.81,
+      48.03,
+      "chủ nhà nhắn mọi người trong khu trọ mấy việc sau đây"
+     ],
+     [
+      53.38,
+      60.12,
+      "gia đình tôi trồng cà phê từ năm một nghìn chín trăm tám mươi lăm anh học nghề từ ông nội khi mới mười bốn tuổi"
+     ]
+    ]
+   },
+   "ngau-nhien-3": {
+    "segments": [
+     [
+      18.1,
+      21.46,
+      "ngày mai sẽ kiểm kê toàn bộ khu vực bánh kẹo"
+     ],
+     [
+      28.63,
+      30.79,
+      "báo cáo kho hàng ngày hôm nay"
+     ],
+     [
+      38.57,
+      41.83,
+      "tải chở nước ngọt đến trễ một tiếng vì kẹp xe"
+     ],
+     [
+      54.24,
+      61.36,
+      "đơn hàng của siêu thị hoa mai cần giao trước chín giờ sáng tụi mình ăn bánh mì với chả lụa ngay trên đỉnh núi"
+     ],
+     [
+      62.94,
+      69.28,
+      "trong tủ lạnh có nồi canh chua em hâm lại rồi ăn có gì gấp thì nhắn tin cho chị nhé"
+     ],
+     [
+      79.43,
+      82.37,
+      "cảm ơn các bạn đã lắng nghe và hẹn gặp lại"
+     ]
+    ]
+   },
+   "ngau-nhien-4": {
+    "segments": [
+     [
+      4.7,
+      8.1,
+      "bạn lan sẽ chuẩn bị tài liệu in cho khách hàng"
+     ],
+     [
+      15.12,
+      19.02,
+      "ngân sách chúng ta còn mười hai triệu đồng cho tháng này"
+     ],
+     [
+      31.31,
+      35.23,
+      "bạn phúc bị trật chân ở lưng chừng núi nên phải quay lại"
+     ],
+     [
+      41.33,
+      48.67,
+      "huyết áp uống một viên vào buổi sáng phần cơ sở dữ liệu thì anh dũng phụ trách hiện còn thiếu hai bảng"
+     ],
+     [
+      49.56,
+      56.2,
+      "tụi mình ăn bánh mì với chả lụa ngay trên đỉnh núi thứ bảy này thợ đến thông cống ở phòng số ba"
+     ],
+     [
+      62.14,
+      66.073,
+      "cô chủ nhà nhắn mọi người trong khu trọ mấy việc sau đây"
+     ]
+    ]
+   },
+   "ngau-nhien-5": {
+    "segments": [
+     [
+      11.08,
+      17.1,
+      "phần còn lại trải ra sông rồi đổ về biển cho trứng vào lúc còn ba mươi phút cuối"
+     ],
+     [
+      17.76,
+      21.14,
+      "phòng khám nằm ở lầu hai bên cạnh nhà thuốc"
+     ],
+     [
+      26.13,
+      29.03,
+      "chiếc ngày thứ hai ăn lẩu gà lá é"
+     ],
+     [
+      43.81,
+      47.39,
+      "o đầu tiên anh sửa là của một thầy giáo già"
+     ],
+     [
+      55.48,
+      59.28,
+      "trong tủ lạnh có nồi canh chua em hâm lại rồi ăn"
+     ],
+     [
+      70.7,
+      78.25,
+      "đã chia sẻ với chương trình khi đi khám nhớ mang theo sổ bảo hiểm và kết quả xét nghiệm cũ <"
+     ]
+    ]
+   }
+  }
+ }
+}

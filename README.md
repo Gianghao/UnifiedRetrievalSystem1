@@ -52,8 +52,12 @@ Compose runs SQL files in `db/migrations` automatically only when PostgreSQL ini
 ```powershell
 docker compose up -d db
 Get-Content -Raw db/migrations/003_retrieval.sql | docker compose exec -T db psql -v ON_ERROR_STOP=1 -U app -d messaging
+docker compose cp db/migrations/005_keyword_search.sql db:/tmp/005.sql
+docker compose exec -T db psql -v ON_ERROR_STOP=1 -U app -d messaging -f /tmp/005.sql
 docker compose up -d --build
 ```
+
+The API needs `005_keyword_search.sql` to answer questions. The file is copied instead of piped because PowerShell can corrupt its Vietnamese letters. It fills the search text of existing messages, which locks the tables briefly.
 
 ### Run services from VS Code for development
 
@@ -87,7 +91,7 @@ npm test
 npm audit --omit=dev
 ```
 
-The PostgreSQL concurrency test uses `TEST_DATABASE_URL` if set. The attachment integration test also requires `TEST_REDIS_URL` and a built API. Both tests create and remove isolated schemas; use a disposable local test database. Never point them at a database with valuable data.
+The PostgreSQL concurrency and keyword search tests use `TEST_DATABASE_URL` if set. The attachment integration test also requires `TEST_REDIS_URL` and a built API. The database needs pgvector, as in the Compose image. The tests create and remove isolated schemas; use a disposable local test database. Never point them at a database with valuable data.
 
 ## Contributing
 
@@ -99,11 +103,11 @@ The five member-specific research briefs and their shared experimental rules are
 
 The [PDF page extraction experiment](tools/pdf-extraction/README.md) is a standalone local processing tool for Tài's workstream. The application uses it in its background processor to index page-numbered text and source metadata; it reports pages with no extractable text, which may need OCR.
 
-The [audio and video transcription experiment](tools/audio-transcription/README.md) produces timestamped ASR segments using a pinned multilingual Whisper small model on CPU. Pass `--video` to transcribe a video's first audio track and get JSON with timestamps relative to the original video. Both input types support fixed language codes, automatic language detection, and mixed-language decoding. The JSON records source IDs, language mode, processing settings, and review status.
+The app transcribes with [`transcribe_vietnamese.py`](tools/audio-transcription/transcribe_vietnamese.py). The separate [audio and video transcription experiment](tools/audio-transcription/README.md) produces timestamped ASR segments using a pinned multilingual Whisper small model on CPU. Pass `--video` to transcribe a video's first audio track and get JSON with timestamps relative to the original video. Both input types support fixed language codes, automatic language detection, and mixed-language decoding. The JSON records source IDs, language mode, processing settings, and review status.
 
 ### Ask questions about a conversation
 
-The conversation view has a right-side assistant. It embeds text with OpenRouter, combines PostgreSQL full-text and vector rankings with reciprocal-rank fusion, then sends the top 10 text candidates as JSON to the configured chat model. This JSON is an internal API payload generated from retrieved text; the user does not select or upload a JSON file. The earlier file control was for manually importing standalone extraction output and has been removed now that attachment extraction runs in the background. The model returns one answer and one candidate ID; the API validates that citation and maps it back to the message, PDF page, or audio/video timecode. Ask “Summarize the last 15 days” to summarize persisted text messages from that window with a message citation. Attachment bytes are never sent to OpenRouter.
+The conversation view has a right-side assistant. It embeds text with OpenRouter, combines BM25 keyword and vector rankings with reciprocal-rank fusion, then sends the top 10 text candidates as JSON to the configured chat model. This JSON is an internal API payload generated from retrieved text; the user does not select or upload a JSON file. The earlier file control was for manually importing standalone extraction output and has been removed now that attachment extraction runs in the background. The model returns one answer and one candidate ID; the API validates that citation and maps it back to the message, PDF page, or audio/video timecode. Ask “Summarize the last 15 days” to summarize persisted text messages from that window with a message citation. Attachment bytes are never sent to OpenRouter.
 
 Add this entry to the root `.env` file, without quotes:
 
@@ -117,13 +121,36 @@ Compose reads that setting and passes it to the API and background processor. Ke
 docker compose up -d --build api processor web
 ```
 
-The answer model defaults to `openai/gpt-4.1-mini` and can be changed with `OPENROUTER_MODEL` in `.env`. Embeddings use `openai/text-embedding-3-small`. For an existing database, apply `db/migrations/003_retrieval.sql` once before asking a question. Fresh databases receive it during initialization.
+The answer model defaults to `openai/gpt-4.1-mini` and can be changed with `OPENROUTER_MODEL` in `.env`. Embeddings use `openai/text-embedding-3-small`. For an existing database, apply `db/migrations/003_retrieval.sql` and `db/migrations/005_keyword_search.sql` once before asking a question. Fresh databases receive it during initialization.
+
+### Keyword search
+
+Keyword search finds messages and attachment text that share any word with the question and ranks them with BM25 inside that conversation.
+
+- **Numbers:** spelled-out numbers also match digits, in both directions (`hai mươi` and `20`). Not covered: `20tr`, `2 triệu rưỡi`, and `năm` alone, which also means "year".
+- **No accents:** a question typed without accents (`mat khau wifi`) matches accented text. Known gap: an accented question can miss a message that was typed without accents.
+
+Measurements are in [the keyword search report](agenda-bench/keyword-search-report.md).
+
+### Recording timestamps
+
+An audio or video citation opens at the start of the segment that supports the answer. Segment times come from word times, and speech longer than 8 seconds is cut into shorter segments, so playback starts close to the answer. Measurements are in [the timestamp report](agenda-bench/timestamp-report.md).
+
+The processor transcribes with [Zipformer-30M-RNNT-6000h](https://huggingface.co/hynt/Zipformer-30M-RNNT-6000h) by hynt, in the [sherpa-onnx int8 version](https://huggingface.co/csukuangfj2/sherpa-onnx-zipformer-vi-30M-int8-2026-02-09). It only knows Vietnamese: speech in other languages becomes nonsense text. Its license is CC BY-NC-ND 4.0, so the app cannot be used commercially with this model.
+
+Recordings processed before this change keep their old text and times. To process them again, rebuild the processor and run this once. It sends their text to OpenRouter for new embeddings, and they cannot be searched until the processor finishes:
+
+```powershell
+docker compose up -d --build processor
+docker compose cp tools/processing-worker/reprocess_recordings.sql db:/tmp/reprocess.sql
+docker compose exec -T db psql -v ON_ERROR_STOP=1 -U app -d messaging -f /tmp/reprocess.sql
+```
 
 ### How answer generation runs
 
 1. Upload a PDF, audio file, or video to a conversation as usual. No JSON import is needed.
-2. The API queues the attachment in PostgreSQL. The background `processor` extracts PDF page text or transcribes audio/video, embeds the extracted text, and stores source locations. Audio transcription uses the local Whisper small model on CPU; its first run downloads the model into `D:\DockerData\models`.
-3. Type a question in the conversation's right-side assistant. It embeds unindexed message text, fuses full-text and vector candidates with RRF, and sends the question and top retrieved text excerpts as JSON to OpenRouter.
+2. The API queues the attachment in PostgreSQL. The background `processor` extracts PDF page text or transcribes audio/video, embeds the extracted text, and stores source locations. Audio transcription uses a local Vietnamese Zipformer model on CPU; its first run downloads the model (about 33 MB) into `D:\DockerData\models`.
+3. Type a question in the conversation's right-side assistant. It embeds unindexed message text, fuses keyword and vector candidates with RRF, and sends the question and top retrieved text excerpts as JSON to OpenRouter.
 4. The assistant returns an answer with one validated source. Click a message citation to jump to it, a PDF citation to open its page, or an audio/video citation to open at its timecode.
 
 The uploaded attachment bytes stay in PostgreSQL and are processed locally. Only the question and retrieved text excerpts are sent to OpenRouter for embeddings and answer generation. If an attachment is still processing, the assistant says to retry shortly. If you run the API directly instead of Compose, set `OPEN_ROUTER_KEY` in that PowerShell session before `npm run dev:api`; direct API startup does not load the root `.env` automatically.

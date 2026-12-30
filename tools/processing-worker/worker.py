@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools" / "pdf-extraction"))
 sys.path.insert(0, str(ROOT / "tools" / "audio-transcription"))
 from extract_pdf import extract_pages
-from transcribe_audio import transcribe_audio
+from transcribe_vietnamese import transcribe_vietnamese
 
 EMBEDDING_MODEL = "openai/text-embedding-3-small"
 MAX_CHUNK_CHARS = 5000
@@ -144,11 +144,9 @@ def process_job(conn, job):
         if source_type == "pdf":
             document = extract_pages(path, source_id, conversation_id)
         else:
-            document = transcribe_audio(
+            document = transcribe_vietnamese(
                 path,
                 source_id=source_id,
-                conversation_id=conversation_id,
-                language="auto",
                 cache_dir=Path(os.environ.get("PROCESSING_MODEL_CACHE", "/models/processing")),
                 video=source_type == "video",
             )

@@ -2,7 +2,21 @@
 
 This local experiment converts an audio or video recording into timestamped text
 with source IDs. It is a processing handoff for Tài, Quân, Thiện, and Xuân Ngân.
-Automatic processing after uploads remains planned application integration.
+The app processes uploads automatically with the transcriber below.
+
+## The app's transcriber
+
+The background processor does not use the Whisper command described below. It uses
+`transcribe_vietnamese.py`, which runs the Vietnamese Zipformer model through
+sherpa-onnx on CPU. Compared with Whisper small it makes fewer mistakes in Vietnamese
+and is faster, but it does not understand other languages.
+
+- Recordings longer than 30 seconds are cut at the quietest moment between 20 and 30
+  seconds, because the model reads a whole piece at once.
+- The model puts the first word at the start of a piece even when silence comes first,
+  so words are never placed before the sound starts.
+- Text is lowercased and has no punctuation. A new segment starts after a pause of more
+  than 1 second, and long segments are cut as described under "Read the result".
 
 ## Pilot configuration
 
@@ -120,6 +134,12 @@ relative to the complete original recording. Fixed/automatic modes process the
 recording directly. Mixed mode restores each speech region's original offset.
 Small timestamp overshoots up to 0.1 seconds are clipped to the audio interval's
 actual duration.
+
+Segment times come from Whisper's word times. A segment longer than 8 seconds is
+cut at a sentence end, else a comma, else the longest pause, with at least 2
+seconds on each side. Text with more than 15 words a second is dropped, because
+Whisper invents such text at the end of a recording. The lengths are recorded
+under `processor.segment_split_seconds`.
 
 Video exports use `source_type: "video"`, the original video filename and
 checksum, and the same `segments` format as audio. `audio_stream_index` identifies

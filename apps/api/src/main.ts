@@ -14,7 +14,7 @@ import { z, ZodError } from 'zod';
 import { codeHash, hashToken, newCode, newToken, normalizePhone, safeEqual } from './core';
 import { issueVerification, lockVerification } from './verification';
 import { attachmentHash, identifyAttachment, MAX_ATTACHMENT_BYTES } from './attachments';
-import { answerFromCandidates, embedTexts, RetrievedCandidate, summarizeConversationHistory, vectorLiteral } from './retrieval';
+import { answerFromCandidates, embedTexts, RetrievedCandidate, RetrievedRow, searchKeywords, summarizeConversationHistory, vectorLiteral } from './retrieval';
 
 const origin = process.env.WEB_ORIGIN || 'http://localhost:3000';
 const secret = process.env.OTP_SECRET;
@@ -187,15 +187,8 @@ class Api {
       }
       const [questionVector]=await embedTexts([data.question]);
       const vector=vectorLiteral(questionVector);
-      const lexical=await pool.query(`SELECT * FROM (
-        SELECT 'message:'||m.id::text AS id,m.id AS message_id,m.body AS content,'message'::text AS source_type,NULL::text AS source_file,NULL::integer AS page,NULL::float8 AS start_seconds,NULL::float8 AS end_seconds,m.sent_at,ts_rank_cd(to_tsvector('simple',m.body),plainto_tsquery('simple',$2)) AS score
-        FROM messages m LEFT JOIN attachments a ON a.message_id=m.id WHERE m.conversation_id=$1 AND m.deleted_at IS NULL AND a.message_id IS NULL AND to_tsvector('simple',m.body) @@ plainto_tsquery('simple',$2)
-        UNION ALL
-        SELECT 'chunk:'||c.id::text,c.source_message_id,c.content,c.source_type,a.filename,c.page,c.start_seconds,c.end_seconds,m.sent_at,ts_rank_cd(to_tsvector('simple',c.content),plainto_tsquery('simple',$2))
-        FROM retrieval_chunks c JOIN messages m ON m.id=c.source_message_id JOIN attachments a ON a.message_id=m.id
-        WHERE c.conversation_id=$1 AND m.deleted_at IS NULL AND a.content IS NOT NULL AND a.expires_at>now() AND to_tsvector('simple',c.content) @@ plainto_tsquery('simple',$2)
-      ) matches ORDER BY score DESC LIMIT 50`,[id,data.question]);
-      const dense=await pool.query(`SELECT * FROM (
+      const lexical=await searchKeywords(pool,id,data.question);
+      const dense=await pool.query<RetrievedRow>(`SELECT * FROM (
         SELECT 'message:'||m.id::text AS id,m.id AS message_id,m.body AS content,'message'::text AS source_type,NULL::text AS source_file,NULL::integer AS page,NULL::float8 AS start_seconds,NULL::float8 AS end_seconds,m.sent_at,m.embedding <=> $2::vector AS distance
         FROM messages m LEFT JOIN attachments a ON a.message_id=m.id WHERE m.conversation_id=$1 AND m.deleted_at IS NULL AND a.message_id IS NULL AND m.embedding IS NOT NULL
         UNION ALL
@@ -204,8 +197,8 @@ class Api {
         WHERE c.conversation_id=$1 AND m.deleted_at IS NULL AND a.content IS NOT NULL AND a.expires_at>now()
       ) matches ORDER BY distance LIMIT 50`,[id,vector]);
       const byId=new Map<string,{candidate:RetrievedCandidate;score:number}>();
-      for(const rows of [lexical.rows,dense.rows]){for(let index=0;index<rows.length;index++){
-        const row=rows[index] as {id:string;message_id:string;content:string;source_type:'message'|'pdf'|'audio'|'video';source_file:string|null;page:number|null;start_seconds:number|null;end_seconds:number|null;sent_at:Date|string};
+      for(const rows of [lexical,dense.rows]){for(let index=0;index<rows.length;index++){
+        const row=rows[index];
         const score=1/(60+index+1);const existing=byId.get(row.id);
         const candidate:RetrievedCandidate={id:row.id,text:row.content,source:{message_id:row.message_id,source_type:row.source_type,filename:row.source_file,page:row.page,start_seconds:row.start_seconds,end_seconds:row.end_seconds,sent_at:new Date(row.sent_at).toISOString()}};
         byId.set(row.id,{candidate,score:(existing?.score||0)+score});
@@ -238,8 +231,8 @@ class Api {
   @Post('conversations/:id/messages') async send(@Req() req:Request,@Param('id') id:string,@Body() input:unknown) {
     const user=await this.store.user(req.cookies?.session); parse(uuid,id); await this.store.member(user.id,id);
     const data=parse(z.object({client_id:uuid,body:z.string().trim().min(1).max(5000)}),input);
-    const r=await pool.query('INSERT INTO messages(conversation_id,sender_id,client_id,body) VALUES($1,$2,$3,$4) ON CONFLICT(sender_id,client_id) DO NOTHING RETURNING *',[id,user.id,data.client_id,data.body]);
-    const m=r.rows[0] || (await pool.query('SELECT * FROM messages WHERE sender_id=$1 AND client_id=$2',[user.id,data.client_id])).rows[0];
+    const r=await pool.query('INSERT INTO messages(conversation_id,sender_id,client_id,body) VALUES($1,$2,$3,$4) ON CONFLICT(sender_id,client_id) DO NOTHING RETURNING id,conversation_id,sender_id,client_id,body,sent_at,edited_at,deleted_at',[id,user.id,data.client_id,data.body]);
+    const m=r.rows[0] || (await pool.query('SELECT id,conversation_id,sender_id,client_id,body,sent_at,edited_at,deleted_at FROM messages WHERE sender_id=$1 AND client_id=$2',[user.id,data.client_id])).rows[0];
     if(m.conversation_id!==id || m.body!==data.body) throw new HttpException('Client message ID already used.',409);
     await this.events.changed(id); return m;
   }
