@@ -22,6 +22,26 @@ MIXED_VAD_SETTINGS = {
     "speech_pad_ms": 100,
     "max_speech_duration_s": 30,
 }
+# A citation jumps to the start of a segment, so long speech is cut into pieces of about this length.
+SEGMENT_SPLIT_SECONDS = {"max": 8, "min": 2}
+
+
+def split_segment(words, start: float, end: float) -> list[tuple]:
+    """Cut long speech at a sentence end, else a comma, else the longest pause."""
+    cuts = [
+        i for i in range(1, len(words))
+        if words[i - 1].end - start >= SEGMENT_SPLIT_SECONDS["min"]
+        and end - words[i].start >= SEGMENT_SPLIT_SECONDS["min"]
+    ]
+    if end - start <= SEGMENT_SPLIT_SECONDS["max"] or not cuts:
+        return [(words, start, end)]
+
+    def strength(i):
+        text = words[i - 1].word.strip()
+        return text.endswith((".", "?", "!", "…")), text.endswith((",", ";", ":")), words[i].start - words[i - 1].end
+
+    cut = max(cuts, key=strength)
+    return split_segment(words[:cut], start, words[cut - 1].end) + split_segment(words[cut:], words[cut].start, end)
 
 
 def segment_records(raw_segments, source_id: str, duration: float) -> list[dict]:
@@ -44,15 +64,19 @@ def segment_records(raw_segments, source_id: str, duration: float) -> list[dict]
             or end > duration + 0.1
         ):
             raise ValueError(f"Invalid source timestamps in segment {index}.")
-        records.append(
-            {
-                "source_id": source_id,
-                "segment_id": f"{source_id}:segment:{index:04d}",
-                "start_seconds": round(start, 3),
-                "end_seconds": round(min(end, duration), 3),
-                "text": text,
-            }
-        )
+        words = getattr(segment, "words", None) or []
+        if len(words) >= 5 and len(words) > 15 * (end - start):
+            continue  # Nobody says 15 words a second: Whisper invents such text at the end of a recording.
+        for piece, piece_start, piece_end in split_segment(words, start, end):
+            records.append(
+                {
+                    "source_id": source_id,
+                    "segment_id": f"{source_id}:segment:{len(records) + 1:04d}",
+                    "start_seconds": round(float(piece_start), 3),
+                    "end_seconds": round(min(float(piece_end), duration), 3),
+                    "text": "".join(word.word for word in piece).strip() or text,
+                }
+            )
     return records
 
 
@@ -173,7 +197,7 @@ def transcribe_audio(
         "temperature": 0.0,
         "condition_on_previous_text": False,
         "vad_filter": False,
-        "word_timestamps": False,
+        "word_timestamps": True,
     }
     speech_regions = []
     if language_mode == "mixed":
@@ -224,6 +248,7 @@ def transcribe_audio(
             "cpu_threads": cpu_threads,
             "num_workers": 1,
             "settings": settings,
+            "segment_split_seconds": SEGMENT_SPLIT_SECONDS.copy(),
             "software_versions": {
                 package: version(package)
                 for package in (

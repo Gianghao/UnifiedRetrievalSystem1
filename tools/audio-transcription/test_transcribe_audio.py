@@ -58,6 +58,7 @@ class AudioTranscriptionTests(unittest.TestCase):
         self.assertEqual(settings["task"], "transcribe")
         self.assertFalse(settings["multilingual"])
         self.assertFalse(settings["vad_filter"])
+        self.assertTrue(settings["word_timestamps"])
         self.assertEqual(document["source_id"], "attachment-123")
         self.assertEqual(document["conversation_id"], "conversation-456")
         self.assertEqual(
@@ -234,6 +235,37 @@ class AudioTranscriptionTests(unittest.TestCase):
             [SimpleNamespace(start=0.0, end=2.02, text="Xin chào")], "source", 2.0
         )
         self.assertEqual(records[0]["end_seconds"], 2.0)
+
+    def test_long_speech_is_cut_where_a_listener_would_pause(self):
+        def segment(text, seconds_per_word=0.5, pause_after=()):
+            words, at = [], 10.0
+            for token in text.split():
+                words.append(SimpleNamespace(start=at, end=at + seconds_per_word, word=f" {token}"))
+                at += seconds_per_word + (0.4 if token in pause_after else 0)
+            return SimpleNamespace(start=10.0, end=words[-1].end, text=text, words=words)
+
+        def pieces(*args, **kwargs):
+            return [(r["start_seconds"], r["text"]) for r in segment_records([segment(*args, **kwargs)], "source", 60.0)]
+
+        # A sentence end wins over a comma, and each piece keeps its own start time.
+        self.assertEqual(
+            pieces("a b c, d e f g h. i j k l m, n o p q r"),
+            [(10.0, "a b c, d e f g h."), (14.0, "i j k l m, n o p q r")],
+        )
+        # Without punctuation the longest pause wins.
+        self.assertEqual(
+            pieces("a b c d e f g h i j k l m n o p q r", pause_after=("g",)),
+            [(10.0, "a b c d e f g"), (13.9, "h i j k l m n o p q r")],
+        )
+        # Short speech stays whole, and no piece is a one-second fragment.
+        self.assertEqual(len(pieces("a b. c d e f")), 1)
+        self.assertEqual(pieces("a. b c d e f g h i j k l m n o p, q r s t")[0][1], "a. b c d e f g h i j k l m n o p,")
+
+    def test_text_faster_than_speech_is_dropped(self):
+        words = [SimpleNamespace(start=1.8, end=1.98, word=f" w{i}") for i in range(17)]
+        real = SimpleNamespace(start=0.0, end=0.1, text="Ừ.", words=[SimpleNamespace(start=0.0, end=0.1, word=" Ừ.")])
+        invented = SimpleNamespace(start=1.8, end=1.98, text="Hãy subscribe", words=words)
+        self.assertEqual([r["text"] for r in segment_records([real, invented], "source", 2.0)], ["Ừ."])
 
     def test_empty_segments_are_explicitly_empty(self):
         self.assertEqual(segment_records([], "source", 2.0), [])

@@ -121,6 +121,12 @@ recording directly. Mixed mode restores each speech region's original offset.
 Small timestamp overshoots up to 0.1 seconds are clipped to the audio interval's
 actual duration.
 
+Segment times come from Whisper's word times. A segment longer than 8 seconds is
+cut at a sentence end, else a comma, else the longest pause, with at least 2
+seconds on each side. Text with more than 15 words a second is dropped, because
+Whisper invents such text at the end of a recording. The lengths are recorded
+under `processor.segment_split_seconds`.
+
 Video exports use `source_type: "video"`, the original video filename and
 checksum, and the same `segments` format as audio. `audio_stream_index` identifies
 the selected container stream, and `audio_start_seconds` gives the start of the

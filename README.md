@@ -132,6 +132,18 @@ Keyword search finds messages and attachment text that share any word with the q
 
 Measurements are in [the keyword search report](agenda-bench/keyword-search-report.md).
 
+### Recording timestamps
+
+An audio or video citation opens at the start of the segment that supports the answer. Segment times come from word times, and speech longer than 8 seconds is cut into shorter segments, so playback starts close to the answer. Measurements are in [the timestamp report](agenda-bench/timestamp-report.md).
+
+Recordings processed before this change keep their old times. To process them again, rebuild the processor and run this once. It sends their text to OpenRouter for new embeddings, and they cannot be searched until the processor finishes:
+
+```powershell
+docker compose up -d --build processor
+docker compose cp tools/processing-worker/reprocess_recordings.sql db:/tmp/reprocess.sql
+docker compose exec -T db psql -v ON_ERROR_STOP=1 -U app -d messaging -f /tmp/reprocess.sql
+```
+
 ### How answer generation runs
 
 1. Upload a PDF, audio file, or video to a conversation as usual. No JSON import is needed.
